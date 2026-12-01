@@ -1,121 +1,104 @@
-# 🤖 Business Insights Agent
+# Business Insights Agent
 
-> 🌐 **[View Live Interactive Dashboard](https://megghasharma.github.io/business-insights-agent/)** — Try the agent demo, explore the architecture & dataset overview
+> **[Interactive walkthrough](https://megghasharma.github.io/business-insights-agent/)**: a scripted demo of the agent answering three questions, with tool outputs computed from the sample data, plus an overview of the dataset.
 
+A data analysis agent that answers plain-English business questions about a CSV file. Claude decides which analysis tools to call (inspect, query, metrics, anomaly detection), the tools run locally in pandas, and the results go back to Claude until it can answer.
 
-> An AI-powered data analysis agent that answers natural-language business questions using Claude's tool-use capabilities.
+![Python](https://img.shields.io/badge/Python-3-blue)
+![Claude API](https://img.shields.io/badge/Claude_API-Tool_Use-blueviolet)
+![Licence](https://img.shields.io/badge/Licence-MIT-green)
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue)
-![Claude AI](https://img.shields.io/badge/Claude_AI-Tool_Use-blueviolet)
-![MCP](https://img.shields.io/badge/MCP-Inspired-purple)
-
-## 📌 Overview
-
-Drop in any CSV file, ask a business question in plain English, and the agent autonomously inspects the data, runs the right analyses, detects anomalies, and delivers an executive summary — all powered by Claude's tool-use (function calling) capabilities.
-
-This project demonstrates practical AI agent development inspired by the **Model Context Protocol (MCP)** architecture, where the LLM orchestrates tools to complete complex analytical tasks.
-
-## 💡 What It Does
+## What it does
 
 ```bash
-python src/agent.py data/sales_data.csv "Which region has the highest profit margin and why?"
+python src/agent.py data/sales_data.csv "Which region has the highest profit margin?"
 ```
 
-The agent will:
-1. **Inspect** the dataset structure and statistics
-2. **Query** the data with auto-generated Pandas code
-3. **Calculate** relevant metrics (margins, growth rates, correlations)
-4. **Detect** anomalies in key columns
-5. **Summarise** findings in an executive report
+The agent typically:
+1. **Inspects** the dataset structure and statistics
+2. **Queries** the data with pandas code it writes
+3. **Calculates** metrics such as means, correlations, percentiles and month-on-month growth
+4. **Detects** outliers in numeric columns
+5. **Summarises** what it found
 
-All tool calls are decided and orchestrated by Claude — the agent loop runs until the question is fully answered.
+Claude chooses the tools and their order. The loop ends when Claude replies without calling a tool, or after 10 turns.
 
-## 🏗️ Architecture
+## Architecture
 
-```
-┌─────────────┐     ┌──────────────┐     ┌─────────────────┐
-│  User Query  │────▶│  Claude API   │────▶│  Tool Execution  │
-│ (plain text) │     │  (tool use)   │     │  (Python/Pandas) │
-└─────────────┘     └──────┬───────┘     └────────┬────────┘
-                           │                       │
-                           ◀───────────────────────┘
-                        (results fed back into context)
-```
+1. The question goes to the Claude API together with the tool definitions.
+2. Claude replies with tool calls, which run locally in Python and pandas.
+3. The tool results go back to Claude, and the loop repeats until Claude answers without calling a tool.
 
-### Available Tools
+### Tools
 
-| Tool | Description |
+| Tool | What it does |
 |------|-------------|
-| `inspect_data` | Dataset overview: shape, types, stats, sample rows |
-| `query_data` | Execute arbitrary Pandas queries on the dataset |
-| `calculate_metric` | Compute metrics: mean, sum, correlation, growth_rate, percentile |
-| `detect_anomalies` | Find statistical outliers using IQR or Z-score |
-| `generate_summary` | Produce structured executive summary |
+| `inspect_data` | Shape, column types, null counts, summary statistics and sample rows |
+| `query_data` | Runs a pandas expression on the data (no imports, a short list of safe built-ins) |
+| `calculate_metric` | mean, median, sum, count, std, min, max, correlation, percentile or growth_rate, with optional group_by and filter |
+| `detect_anomalies` | Flags outliers with the IQR rule or a z-score above 3 |
+| `generate_summary` | Packages the findings into a structured summary |
 
-## 🚀 Quick Start
+## Quick start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/business-insights-agent.git
+git clone https://github.com/megghasharma/business-insights-agent.git
 cd business-insights-agent
 pip install -r requirements.txt
 
-# Generate sample data
+# Optional: regenerate the sample data (the same file is already committed)
 python data/generate_data.py
 
-# Set API key
+# Set your API key
 export ANTHROPIC_API_KEY=your_key_here
 
 # Ask questions
 python src/agent.py data/sales_data.csv "What are the top 5 products by profit?"
 python src/agent.py data/sales_data.csv "Is there seasonality in our revenue?"
-python src/agent.py data/sales_data.csv "Which sales reps are underperforming?"
-python src/agent.py data/sales_data.csv "Detect anomalies in discount patterns"
+python src/agent.py data/sales_data.csv "Which sales reps have the lowest average order value?"
+python src/agent.py data/sales_data.csv "Are there unusual orders in revenue?"
 ```
 
-### Demo Mode (No API Key)
+The model defaults to `claude-opus-5-5`. Set `CLAUDE_MODEL` to use another one. Requests use the API's server-side fallback (beta): if the primary model's safety classifier declines a request, the API retries it on a fallback model. To turn this off, remove the `betas` and `fallbacks` arguments in `run_agent` in `src/agent.py`.
 
-Without an API key, the agent runs in demo mode showing dataset statistics and instructions for full usage.
+### Demo mode (no API key)
 
-## 📊 Sample Questions
+Without an API key the script prints basic dataset statistics and explains how to run the full agent.
 
-- "What is our overall profit margin and how does it vary by region?"
-- "Which customer type generates the most revenue per transaction?"
-- "Are there any anomalies in our discount patterns?"
-- "Compare online vs in-store channel performance"
-- "What's the correlation between satisfaction scores and revenue?"
-- "Give me a full executive summary of this dataset"
+## Sample data
 
-## 🔗 MCP Connection
+`data/sales_data.csv` is synthetic. `data/generate_data.py` creates it with a fixed random seed: 2,000 orders across 2024, 7 products, 6 UK regions, 4 channels and 15 sales reps. Cost is drawn at random as 35% to 65% of revenue and satisfaction scores are random integers from 1 to 10, so margin and satisfaction differences between groups are mostly noise. The data is for showing how the agent works, not for drawing business conclusions.
 
-This project is architecturally aligned with Anthropic's **Model Context Protocol** — the agent follows the same pattern of tool discovery, selection, and execution that MCP servers implement. The tool definitions follow the MCP-compatible JSON schema format, making this easily extensible into a full MCP server.
+## Walkthrough page
 
-## 🛠️ Tech Stack
+`docs/index.html` is a static page, so it does not call Claude. The three questions and the agent's wording are written by hand. The tool calls shown are real calls to the agent's tools, and their outputs and every figure on the page are produced by `docs/build_demo_data.py` from `data/sales_data.csv`. After changing the data or the tools, run:
 
-**Core:** Python, Pandas, NumPy
-**AI:** Anthropic Claude API (tool use / function calling)
-**Architecture:** Agentic loop with tool orchestration
-
-## 🔮 Extending the Agent
-
-Add new tools by:
-1. Adding a tool definition to `TOOLS` list (JSON schema)
-2. Adding the implementation method to `DataTools` class
-3. Claude will automatically discover and use the new tool
-
-Example — adding a chart tool:
-```python
-# In TOOLS list:
-{"name": "create_chart", "description": "Generate a chart specification", ...}
-
-# In DataTools class:
-def create_chart(self, chart_type, x_col, y_col): ...
+```bash
+python docs/build_demo_data.py
 ```
 
-## 👩‍💻 Author
+## Limitations
 
-**Megha Sharma** — MSc Management (Business Analytics), Swansea University
-- Certified: Claude Code in Action, MCP Advanced Topics, AI Fluency (Anthropic)
+- `query_data` runs model-written Python with `exec`. Imports are blocked and only a few built-ins are available, but this is not a security sandbox. Use it only on data and machines you trust.
+- The agent sends the tool outputs (including sample rows) to the Claude API. Do not use it on data you are not allowed to share.
+- `growth_rate` needs a date column and compares monthly totals.
 
-## 📄 Licence
+## Extending the agent
 
-MIT
+Add a tool by:
+1. Adding its definition (name, description, JSON schema) to the `TOOLS` list
+2. Adding a method with the same name to the `DataTools` class
+
+Claude sees the new tool on the next request. The tool definitions are plain JSON schemas, so the same functions could be exposed through an MCP server; that is not implemented here.
+
+## Tech stack
+
+Python, pandas, NumPy, Anthropic Claude API (tool use)
+
+## Author
+
+**Megha Sharma**, MSc Management (Business Analytics), Swansea University
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
