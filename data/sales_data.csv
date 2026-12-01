@@ -1,0 +1,2001 @@
+date,product,region,channel,sales_rep,unit_price,quantity,discount_pct,revenue,cost,profit,customer_type,satisfaction_score
+2024-01-01,Service Plan B,North,Partner,Rep-08,88.05,6,20.0,422.64,254.3,168.33999999999997,New,1
+2024-01-01,Widget Basic,Midlands,In-Store,Rep-07,86.67,3,10.0,234.01,111.15,122.85999999999999,Returning,9
+2024-01-01,Widget Basic,London,Phone,Rep-13,79.39,2,5.0,150.84,64.58,86.26,Returning,3
+2024-01-01,Premium Bundle,London,Partner,Rep-10,354.6,4,0.0,1418.4,778.46,639.94,Returning,3
+2024-01-01,Starter Kit,London,Partner,Rep-07,53.33,4,0.0,213.32,109.77,103.55,New,1
+2024-01-01,Widget Pro,South,Partner,Rep-14,220.34,6,0.0,1322.04,819.5,502.53999999999996,New,7
+2024-01-01,Premium Bundle,London,In-Store,Rep-11,346.46,6,15.0,1766.95,764.99,1001.96,Returning,8
+2024-01-02,Starter Kit,Scotland,Online,Rep-13,56.54,5,5.0,268.56,162.43,106.13,New,6
+2024-01-02,Service Plan A,Midlands,Online,Rep-03,133.18,6,0.0,799.08,452.46,346.62000000000006,Returning,5
+2024-01-02,Widget Basic,Midlands,In-Store,Rep-05,79.4,2,0.0,158.8,62.21,96.59,Returning,4
+2024-01-02,Service Plan B,Midlands,Online,Rep-11,112.81,7,15.0,671.22,311.83,359.39000000000004,Returning,1
+2024-01-02,Accessory Pack,Wales,Online,Rep-09,37.88,4,20.0,121.22,49.25,71.97,New,10
+2024-01-02,Premium Bundle,London,In-Store,Rep-04,327.74,3,15.0,835.74,407.35,428.39,New,7
+2024-01-02,Widget Pro,Wales,Online,Rep-06,227.78,5,20.0,911.12,559.2,351.91999999999996,New,4
+2024-01-02,Premium Bundle,London,Online,Rep-15,357.53,3,0.0,1072.59,627.12,445.4699999999999,Returning,3
+2024-01-02,Service Plan A,Midlands,Phone,Rep-14,128.96,4,0.0,515.84,253.87,261.97,Returning,6
+2024-01-02,Widget Basic,Midlands,Partner,Rep-10,89.65,2,20.0,143.44,90.6,52.84,New,5
+2024-01-02,Accessory Pack,Wales,Online,Rep-04,40.78,3,0.0,122.34,47.68,74.66,Enterprise,4
+2024-01-03,Service Plan A,Midlands,Online,Rep-03,164.2,5,0.0,821.0,386.45,434.55,New,5
+2024-01-03,Widget Basic,North,Phone,Rep-10,84.74,2,0.0,169.48,106.74,62.739999999999995,Returning,1
+2024-01-03,Premium Bundle,London,In-Store,Rep-12,393.06,10,10.0,3537.54,2130.51,1407.0299999999997,New,2
+2024-01-03,Widget Basic,Midlands,Phone,Rep-14,73.45,2,0.0,146.9,51.6,95.30000000000001,Returning,4
+2024-01-03,Service Plan A,Scotland,Partner,Rep-07,147.71,6,10.0,797.63,287.52,510.11,Enterprise,5
+2024-01-03,Accessory Pack,London,Online,Rep-11,33.2,1,0.0,33.2,17.14,16.060000000000002,Enterprise,3
+2024-01-04,Service Plan A,London,Online,Rep-13,159.73,4,0.0,638.92,306.52,332.4,Returning,4
+2024-01-04,Service Plan B,London,Online,Rep-07,94.68,4,20.0,302.98,167.75,135.23000000000002,Returning,3
+2024-01-04,Service Plan B,North,In-Store,Rep-01,108.92,3,0.0,326.76,157.19,169.57,Enterprise,8
+2024-01-04,Premium Bundle,Midlands,Online,Rep-15,354.88,3,20.0,851.71,324.71,527.0,New,5
+2024-01-04,Starter Kit,London,Online,Rep-08,61.83,4,5.0,234.95,124.98,109.96999999999998,Returning,9
+2024-01-04,Starter Kit,South,Online,Rep-12,62.16,3,15.0,158.51,101.08,57.42999999999999,New,4
+2024-01-04,Widget Pro,Scotland,Online,Rep-15,192.16,5,0.0,960.8,566.43,394.37,New,1
+2024-01-05,Widget Basic,North,Online,Rep-01,73.13,4,0.0,292.52,162.28,130.23999999999998,New,6
+2024-01-05,Widget Pro,London,Online,Rep-12,198.59,4,15.0,675.21,364.59,310.62000000000006,New,1
+2024-01-05,Widget Basic,Midlands,Partner,Rep-05,73.97,4,15.0,251.5,96.96,154.54000000000002,Returning,1
+2024-01-05,Service Plan A,London,Online,Rep-12,153.87,3,10.0,415.45,178.03,237.42,Returning,7
+2024-01-05,Service Plan A,Wales,In-Store,Rep-14,127.79,2,0.0,255.58,136.83,118.75,New,3
+2024-01-06,Premium Bundle,Wales,In-Store,Rep-12,355.6,5,0.0,1778.0,782.95,995.05,Returning,6
+2024-01-06,Starter Kit,Midlands,Online,Rep-13,59.68,7,0.0,417.76,165.62,252.14,Enterprise,5
+2024-01-07,Widget Basic,Scotland,In-Store,Rep-04,71.68,7,0.0,501.76,242.81,258.95,Enterprise,8
+2024-01-07,Service Plan B,Scotland,Partner,Rep-04,105.36,10,10.0,948.24,551.92,396.32000000000005,Returning,1
+2024-01-07,Widget Pro,South,In-Store,Rep-04,182.99,2,5.0,347.68,169.35,178.33,Returning,3
+2024-01-08,Starter Kit,Midlands,Online,Rep-12,50.94,2,0.0,101.88,40.06,61.81999999999999,Returning,4
+2024-01-08,Service Plan A,Scotland,In-Store,Rep-05,150.5,5,0.0,752.5,381.9,370.6,New,9
+2024-01-08,Starter Kit,North,Phone,Rep-08,66.01,2,0.0,132.02,49.29,82.73000000000002,Returning,8
+2024-01-08,Accessory Pack,London,Online,Rep-02,42.89,6,15.0,218.74,117.58,101.16000000000001,Returning,1
+2024-01-08,Widget Basic,London,Online,Rep-06,75.03,3,5.0,213.84,79.8,134.04000000000002,Returning,2
+2024-01-09,Premium Bundle,Midlands,Partner,Rep-05,377.52,4,0.0,1510.08,722.4,787.68,New,9
+2024-01-09,Service Plan B,North,Online,Rep-03,85.86,4,10.0,309.1,187.85,121.25000000000003,New,2
+2024-01-09,Widget Basic,Scotland,Online,Rep-12,81.32,2,15.0,138.24,64.99,73.25000000000001,Returning,9
+2024-01-09,Widget Basic,North,Online,Rep-04,90.67,6,5.0,516.82,333.51,183.31000000000006,Returning,10
+2024-01-09,Premium Bundle,South,Online,Rep-13,397.17,3,10.0,1072.36,602.39,469.9699999999999,Enterprise,9
+2024-01-09,Widget Basic,Scotland,Online,Rep-11,79.27,7,0.0,554.89,344.09,210.8,Returning,4
+2024-01-09,Premium Bundle,Midlands,In-Store,Rep-07,311.85,7,20.0,1746.36,917.45,828.9099999999999,Enterprise,5
+2024-01-10,Premium Bundle,Scotland,Phone,Rep-08,319.1,6,0.0,1914.6,1156.68,757.9199999999998,New,7
+2024-01-10,Starter Kit,North,Online,Rep-03,59.79,3,10.0,161.43,75.35,86.08000000000001,Returning,3
+2024-01-10,Premium Bundle,North,Partner,Rep-10,321.47,4,15.0,1093.0,710.08,382.91999999999996,New,5
+2024-01-10,Premium Bundle,Midlands,In-Store,Rep-07,344.56,2,0.0,689.12,334.14,354.98,Returning,1
+2024-01-10,Accessory Pack,Scotland,Online,Rep-14,35.8,3,15.0,91.29,33.62,57.67000000000001,Returning,9
+2024-01-10,Starter Kit,Midlands,Online,Rep-05,52.55,5,5.0,249.61,144.3,105.31,Returning,8
+2024-01-11,Widget Pro,North,Online,Rep-14,185.15,3,0.0,555.45,253.19,302.26000000000005,New,10
+2024-01-11,Widget Pro,North,Partner,Rep-13,192.32,7,5.0,1278.93,620.09,658.84,Enterprise,3
+2024-01-11,Widget Pro,Midlands,Phone,Rep-02,222.19,4,15.0,755.45,296.16,459.29,Enterprise,7
+2024-01-11,Premium Bundle,London,Online,Rep-03,330.48,2,0.0,660.96,425.34,235.62000000000006,Returning,2
+2024-01-11,Service Plan A,North,Online,Rep-13,170.02,5,0.0,850.1,500.67,349.43,New,8
+2024-01-11,Accessory Pack,Wales,Online,Rep-06,39.81,3,15.0,101.52,62.08,39.44,Returning,4
+2024-01-11,Premium Bundle,South,Online,Rep-06,314.54,3,0.0,943.62,508.79,434.83,Enterprise,10
+2024-01-11,Accessory Pack,Scotland,Online,Rep-03,36.55,4,5.0,138.89,78.66,60.22999999999999,Returning,6
+2024-01-11,Accessory Pack,South,In-Store,Rep-02,40.62,2,5.0,77.18,37.57,39.61000000000001,Returning,5
+2024-01-11,Widget Basic,North,Online,Rep-09,84.15,7,5.0,559.6,245.98,313.62,New,8
+2024-01-12,Widget Basic,Midlands,Phone,Rep-07,78.47,4,20.0,251.1,130.86,120.23999999999998,New,2
+2024-01-12,Service Plan B,London,Online,Rep-03,84.23,3,0.0,252.69,160.01,92.68,Returning,4
+2024-01-12,Widget Pro,Scotland,Partner,Rep-13,222.41,4,5.0,845.16,486.2,358.96,New,1
+2024-01-12,Service Plan A,North,In-Store,Rep-03,149.32,2,0.0,298.64,110.81,187.82999999999998,New,8
+2024-01-12,Service Plan B,Midlands,Partner,Rep-10,112.88,2,0.0,225.76,120.77,104.99,New,2
+2024-01-12,Service Plan B,Wales,Phone,Rep-11,91.95,5,10.0,413.78,225.2,188.57999999999998,Returning,4
+2024-01-12,Accessory Pack,Midlands,Online,Rep-12,37.43,5,5.0,177.79,111.93,65.85999999999999,Enterprise,2
+2024-01-12,Premium Bundle,Scotland,Partner,Rep-02,349.37,1,0.0,349.37,180.64,168.73000000000002,New,4
+2024-01-12,Accessory Pack,Scotland,In-Store,Rep-15,36.57,4,20.0,117.02,45.62,71.4,Enterprise,3
+2024-01-12,Premium Bundle,Midlands,Online,Rep-08,328.07,5,0.0,1640.35,758.27,882.0799999999999,New,7
+2024-01-13,Accessory Pack,Midlands,Online,Rep-03,42.64,5,20.0,170.56,87.77,82.79,New,10
+2024-01-13,Premium Bundle,North,Phone,Rep-01,344.77,3,15.0,879.16,556.41,322.75,Returning,3
+2024-01-13,Starter Kit,Wales,In-Store,Rep-01,60.75,1,5.0,57.71,23.99,33.72,Returning,8
+2024-01-13,Service Plan B,Midlands,Partner,Rep-13,91.51,5,20.0,366.04,198.48,167.56000000000003,New,3
+2024-01-13,Widget Pro,London,In-Store,Rep-15,181.0,4,15.0,615.4,283.97,331.42999999999995,New,3
+2024-01-13,Service Plan B,London,Online,Rep-11,108.17,8,15.0,735.56,472.59,262.96999999999997,New,4
+2024-01-13,Starter Kit,Midlands,In-Store,Rep-03,67.69,5,0.0,338.45,163.14,175.31,Enterprise,7
+2024-01-13,Accessory Pack,South,Online,Rep-13,35.02,6,0.0,210.12,76.14,133.98000000000002,Returning,1
+2024-01-14,Widget Basic,Wales,Online,Rep-12,69.62,2,0.0,139.24,83.47,55.77000000000001,New,4
+2024-01-14,Starter Kit,London,Online,Rep-02,50.82,2,0.0,101.64,59.15,42.49,Enterprise,5
+2024-01-15,Service Plan B,North,Partner,Rep-13,97.45,1,0.0,97.45,46.93,50.52,Enterprise,10
+2024-01-15,Starter Kit,South,Online,Rep-07,51.15,3,20.0,122.76,58.02,64.74000000000001,Returning,6
+2024-01-15,Widget Basic,Wales,Phone,Rep-13,73.96,6,15.0,377.2,208.62,168.57999999999998,Enterprise,5
+2024-01-15,Accessory Pack,South,Partner,Rep-07,36.47,4,20.0,116.7,47.29,69.41,Enterprise,5
+2024-01-15,Accessory Pack,South,Partner,Rep-15,36.18,3,0.0,108.54,46.79,61.75000000000001,Enterprise,6
+2024-01-15,Service Plan B,Wales,Online,Rep-02,108.28,2,5.0,205.73,75.01,130.71999999999997,Enterprise,5
+2024-01-16,Service Plan B,Midlands,Phone,Rep-10,88.84,1,15.0,75.51,43.79,31.720000000000006,Enterprise,6
+2024-01-16,Starter Kit,London,Online,Rep-13,66.15,2,0.0,132.3,82.43,49.870000000000005,Enterprise,9
+2024-01-16,Widget Basic,North,In-Store,Rep-07,74.66,6,0.0,447.96,244.17,203.79,Returning,8
+2024-01-16,Service Plan A,Midlands,Phone,Rep-02,155.11,6,0.0,930.66,598.05,332.61,Returning,9
+2024-01-16,Accessory Pack,Midlands,In-Store,Rep-06,37.34,4,0.0,149.36,54.85,94.51000000000002,Enterprise,3
+2024-01-17,Premium Bundle,Scotland,In-Store,Rep-07,343.42,3,10.0,927.23,486.77,440.46000000000004,New,4
+2024-01-17,Widget Basic,South,Partner,Rep-02,85.62,6,5.0,488.03,248.2,239.82999999999998,New,4
+2024-01-17,Premium Bundle,Scotland,In-Store,Rep-09,355.62,6,0.0,2133.72,1089.79,1043.9299999999998,Enterprise,5
+2024-01-18,Widget Basic,North,Phone,Rep-02,79.68,2,5.0,151.39,85.09,66.29999999999998,New,7
+2024-01-18,Widget Basic,Midlands,Online,Rep-15,86.4,3,0.0,259.2,127.97,131.23,Returning,3
+2024-01-19,Widget Pro,Midlands,Online,Rep-14,214.06,5,20.0,856.24,379.49,476.75,Enterprise,1
+2024-01-19,Premium Bundle,North,Partner,Rep-03,363.26,3,5.0,1035.29,560.79,474.5,New,7
+2024-01-19,Premium Bundle,South,Online,Rep-09,354.6,3,5.0,1010.61,507.26,503.35,New,4
+2024-01-19,Widget Basic,Midlands,Online,Rep-12,82.51,2,5.0,156.77,83.64,73.13000000000001,Returning,5
+2024-01-19,Widget Pro,Midlands,Online,Rep-10,169.37,6,0.0,1016.22,410.6,605.62,New,9
+2024-01-20,Starter Kit,London,Phone,Rep-13,61.51,3,5.0,175.3,107.11,68.19000000000001,Returning,6
+2024-01-20,Service Plan B,Midlands,In-Store,Rep-03,101.48,3,0.0,304.44,162.38,142.06,New,10
+2024-01-20,Accessory Pack,Midlands,In-Store,Rep-12,37.68,6,20.0,180.86,69.14,111.72000000000001,Returning,4
+2024-01-20,Widget Basic,Wales,Phone,Rep-13,87.07,1,15.0,74.01,32.16,41.85000000000001,Returning,3
+2024-01-20,Widget Pro,London,Online,Rep-03,224.86,7,0.0,1574.02,743.76,830.26,New,3
+2024-01-20,Starter Kit,Midlands,Online,Rep-12,65.73,1,0.0,65.73,26.46,39.27,Returning,5
+2024-01-21,Service Plan B,North,Phone,Rep-04,93.18,2,0.0,186.36,76.37,109.99000000000001,New,6
+2024-01-21,Premium Bundle,London,Phone,Rep-02,317.47,6,10.0,1714.34,727.67,986.67,New,7
+2024-01-21,Starter Kit,Midlands,In-Store,Rep-06,52.61,3,20.0,126.26,54.67,71.59,Enterprise,1
+2024-01-21,Premium Bundle,London,Phone,Rep-09,297.39,4,20.0,951.65,440.09,511.56,Returning,9
+2024-01-21,Service Plan B,Wales,In-Store,Rep-10,95.25,3,0.0,285.75,179.38,106.37,Returning,1
+2024-01-21,Starter Kit,South,Online,Rep-06,52.92,2,20.0,84.67,43.17,41.5,Returning,2
+2024-01-21,Widget Pro,Wales,In-Store,Rep-07,228.18,6,0.0,1369.08,827.91,541.17,Returning,7
+2024-01-21,Service Plan B,London,In-Store,Rep-11,101.41,6,0.0,608.46,248.05,360.41,New,7
+2024-01-21,Accessory Pack,South,In-Store,Rep-12,34.54,5,0.0,172.7,105.27,67.42999999999999,New,8
+2024-01-21,Widget Basic,Wales,Online,Rep-15,67.47,4,0.0,269.88,135.68,134.2,New,7
+2024-01-22,Premium Bundle,Wales,In-Store,Rep-01,317.98,4,5.0,1208.32,601.28,607.04,New,3
+2024-01-22,Widget Pro,Midlands,Online,Rep-15,211.03,4,0.0,844.12,359.98,484.14,Returning,5
+2024-01-22,Premium Bundle,North,Online,Rep-04,344.49,3,10.0,930.12,580.7,349.41999999999996,Returning,4
+2024-01-22,Premium Bundle,London,Online,Rep-02,367.44,2,0.0,734.88,305.89,428.99,Returning,2
+2024-01-22,Widget Pro,Scotland,Partner,Rep-13,178.93,6,5.0,1019.9,483.0,536.9,Returning,10
+2024-01-22,Widget Basic,London,In-Store,Rep-04,69.15,6,0.0,414.9,250.31,164.58999999999997,Enterprise,1
+2024-01-22,Service Plan A,Scotland,Online,Rep-06,155.56,6,20.0,746.69,274.9,471.7900000000001,Enterprise,1
+2024-01-23,Service Plan B,London,In-Store,Rep-15,109.4,5,0.0,547.0,231.98,315.02,Returning,1
+2024-01-23,Service Plan B,North,Online,Rep-11,91.4,3,10.0,246.78,108.5,138.28,Returning,6
+2024-01-23,Widget Pro,London,In-Store,Rep-08,177.78,5,0.0,888.9,368.35,520.55,Enterprise,4
+2024-01-23,Premium Bundle,South,In-Store,Rep-03,389.64,5,0.0,1948.2,1095.83,852.3700000000001,Returning,8
+2024-01-23,Widget Basic,London,Online,Rep-07,81.67,4,0.0,326.68,165.42,161.26000000000002,Enterprise,2
+2024-01-23,Widget Basic,London,Online,Rep-14,69.52,7,5.0,462.31,298.47,163.83999999999997,Returning,10
+2024-01-23,Accessory Pack,London,Online,Rep-05,41.22,5,15.0,175.18,104.98,70.2,New,4
+2024-01-24,Widget Pro,Scotland,Partner,Rep-13,217.74,1,15.0,185.08,96.45,88.63000000000001,New,6
+2024-01-24,Service Plan B,Midlands,Partner,Rep-03,93.29,3,0.0,279.87,121.82,158.05,Returning,5
+2024-01-24,Accessory Pack,Scotland,Online,Rep-05,42.22,9,10.0,341.98,172.15,169.83,Returning,8
+2024-01-24,Service Plan B,London,Partner,Rep-15,88.18,3,20.0,211.63,96.69,114.94,New,10
+2024-01-25,Premium Bundle,Wales,Partner,Rep-06,391.13,4,10.0,1408.07,712.86,695.2099999999999,New,2
+2024-01-25,Starter Kit,Midlands,In-Store,Rep-11,56.18,2,15.0,95.51,49.83,45.68000000000001,New,1
+2024-01-25,Widget Basic,North,Phone,Rep-12,76.85,5,5.0,365.04,172.17,192.87000000000003,New,2
+2024-01-25,Starter Kit,Midlands,Phone,Rep-06,66.26,5,15.0,281.6,172.1,109.50000000000003,New,9
+2024-01-25,Widget Basic,North,Partner,Rep-05,85.52,3,20.0,205.25,76.7,128.55,Returning,4
+2024-01-25,Premium Bundle,Wales,Partner,Rep-14,400.1,3,0.0,1200.3,547.42,652.88,Returning,8
+2024-01-25,Widget Pro,Wales,In-Store,Rep-06,193.56,5,0.0,967.8,593.91,373.89,New,8
+2024-01-25,Service Plan B,Wales,Partner,Rep-05,105.33,5,0.0,526.65,203.27,323.38,Returning,3
+2024-01-25,Service Plan A,London,Partner,Rep-02,135.79,4,15.0,461.69,165.88,295.81,Returning,6
+2024-01-26,Widget Basic,Wales,In-Store,Rep-15,85.55,5,0.0,427.75,227.85,199.9,Returning,7
+2024-01-26,Accessory Pack,London,Phone,Rep-13,35.29,6,0.0,211.74,122.32,89.42000000000002,New,3
+2024-01-26,Service Plan B,Midlands,Phone,Rep-01,101.84,3,0.0,305.52,135.83,169.68999999999997,New,8
+2024-01-26,Widget Pro,Midlands,Partner,Rep-08,225.89,5,0.0,1129.45,685.36,444.09000000000003,New,1
+2024-01-26,Premium Bundle,South,Partner,Rep-03,335.17,3,0.0,1005.51,612.45,393.05999999999995,Returning,7
+2024-01-26,Widget Basic,Midlands,In-Store,Rep-14,74.92,3,15.0,191.05,84.49,106.56000000000002,New,1
+2024-01-27,Starter Kit,Wales,In-Store,Rep-15,50.84,4,0.0,203.36,99.0,104.36000000000001,Enterprise,8
+2024-01-27,Widget Basic,Wales,In-Store,Rep-12,73.73,4,0.0,294.92,184.08,110.84,New,1
+2024-01-27,Widget Basic,South,Online,Rep-02,78.67,3,0.0,236.01,112.0,124.00999999999999,Enterprise,2
+2024-01-27,Service Plan A,London,Online,Rep-01,166.2,3,15.0,423.81,232.68,191.13,Returning,9
+2024-01-27,Accessory Pack,Wales,In-Store,Rep-11,34.71,4,0.0,138.84,83.37,55.47,Returning,5
+2024-01-27,Widget Pro,London,Phone,Rep-02,181.5,6,5.0,1034.55,662.31,372.24,Enterprise,1
+2024-01-27,Service Plan A,Midlands,In-Store,Rep-14,136.25,3,15.0,347.44,143.78,203.66,Returning,4
+2024-01-28,Starter Kit,London,Phone,Rep-09,56.99,2,20.0,91.18,36.61,54.57000000000001,Enterprise,10
+2024-01-28,Service Plan A,South,Partner,Rep-10,139.64,3,5.0,397.97,226.29,171.68000000000004,Returning,8
+2024-01-28,Widget Pro,South,Online,Rep-12,196.73,6,0.0,1180.38,501.86,678.5200000000001,Returning,10
+2024-01-28,Service Plan A,London,Online,Rep-02,144.44,5,0.0,722.2,412.49,309.71000000000004,Returning,7
+2024-01-29,Widget Pro,Midlands,Phone,Rep-15,174.75,4,0.0,699.0,417.53,281.47,Enterprise,2
+2024-01-29,Widget Basic,Scotland,Online,Rep-08,74.06,4,20.0,236.99,145.09,91.9,Returning,4
+2024-01-29,Service Plan A,London,Online,Rep-09,153.5,6,0.0,921.0,424.19,496.81,Returning,9
+2024-01-30,Premium Bundle,Scotland,In-Store,Rep-01,401.01,6,15.0,2045.15,991.63,1053.52,Returning,8
+2024-01-30,Widget Pro,Scotland,In-Store,Rep-12,220.02,3,0.0,660.06,357.28,302.78,Enterprise,1
+2024-01-30,Accessory Pack,London,Partner,Rep-06,43.94,5,0.0,219.7,138.65,81.04999999999998,Returning,9
+2024-01-30,Widget Basic,London,In-Store,Rep-08,71.62,5,0.0,358.1,198.06,160.04000000000002,Enterprise,4
+2024-01-30,Widget Basic,Scotland,Online,Rep-01,90.22,6,0.0,541.32,338.72,202.60000000000002,Returning,5
+2024-01-30,Service Plan A,North,Phone,Rep-09,167.7,4,15.0,570.18,290.29,279.88999999999993,Returning,8
+2024-01-31,Starter Kit,Wales,Online,Rep-05,51.28,4,15.0,174.35,70.24,104.11,Returning,9
+2024-01-31,Widget Basic,South,Online,Rep-05,82.99,3,5.0,236.52,87.93,148.59,Returning,6
+2024-01-31,Widget Pro,Scotland,Online,Rep-04,192.64,7,15.0,1146.21,409.77,736.44,New,4
+2024-01-31,Service Plan B,North,In-Store,Rep-09,84.78,5,0.0,423.9,156.52,267.38,Enterprise,5
+2024-02-01,Service Plan A,South,In-Store,Rep-04,138.92,5,0.0,694.6,438.1,256.5,Returning,6
+2024-02-01,Premium Bundle,Midlands,Online,Rep-09,367.64,4,20.0,1176.45,501.75,674.7,New,6
+2024-02-01,Widget Basic,Wales,In-Store,Rep-02,88.4,2,0.0,176.8,96.89,79.91000000000001,Returning,2
+2024-02-01,Widget Basic,North,Online,Rep-13,69.37,5,0.0,346.85,197.18,149.67000000000002,New,2
+2024-02-01,Service Plan A,South,In-Store,Rep-07,156.06,6,0.0,936.36,353.71,582.6500000000001,Enterprise,2
+2024-02-02,Accessory Pack,Midlands,Partner,Rep-01,43.76,9,20.0,315.07,162.56,152.51,New,6
+2024-02-02,Service Plan B,South,Online,Rep-09,111.94,2,0.0,223.88,113.76,110.11999999999999,New,9
+2024-02-02,Starter Kit,Scotland,Phone,Rep-10,59.18,7,0.0,414.26,176.39,237.87,Enterprise,6
+2024-02-02,Widget Pro,Scotland,Partner,Rep-09,200.79,6,0.0,1204.74,680.41,524.33,Returning,6
+2024-02-02,Widget Basic,London,Partner,Rep-10,85.62,2,0.0,171.24,76.1,95.14000000000001,Returning,6
+2024-02-02,Starter Kit,North,Online,Rep-05,51.82,3,20.0,124.37,70.88,53.49000000000001,Returning,8
+2024-02-02,Widget Pro,London,Phone,Rep-02,199.36,4,0.0,797.44,492.52,304.9200000000001,New,1
+2024-02-03,Accessory Pack,London,Phone,Rep-13,41.33,4,5.0,157.05,65.02,92.03000000000002,New,4
+2024-02-03,Starter Kit,London,In-Store,Rep-09,65.48,5,0.0,327.4,169.99,157.40999999999997,Enterprise,3
+2024-02-03,Service Plan B,Midlands,Online,Rep-02,104.6,6,0.0,627.6,227.83,399.77,Enterprise,2
+2024-02-03,Starter Kit,Midlands,Online,Rep-08,51.38,5,0.0,256.9,107.43,149.46999999999997,Returning,5
+2024-02-03,Widget Basic,Midlands,Online,Rep-04,78.06,2,15.0,132.7,77.72,54.97999999999999,Returning,1
+2024-02-04,Starter Kit,Midlands,Online,Rep-08,57.96,5,0.0,289.8,165.96,123.84,Returning,8
+2024-02-04,Service Plan B,North,In-Store,Rep-10,87.7,6,20.0,420.96,162.78,258.17999999999995,New,8
+2024-02-04,Widget Pro,London,Phone,Rep-15,186.61,4,0.0,746.44,345.79,400.65000000000003,New,6
+2024-02-04,Service Plan B,North,In-Store,Rep-14,98.37,1,10.0,88.53,31.46,57.07,Returning,2
+2024-02-04,Widget Pro,North,Phone,Rep-14,202.85,3,10.0,547.69,258.85,288.84000000000003,Returning,3
+2024-02-05,Premium Bundle,London,Online,Rep-03,327.39,5,15.0,1391.41,534.59,856.82,New,2
+2024-02-05,Accessory Pack,Midlands,Online,Rep-06,40.61,2,15.0,69.04,44.7,24.340000000000003,Enterprise,6
+2024-02-05,Widget Pro,North,Online,Rep-12,228.3,5,10.0,1027.35,436.87,590.4799999999999,Returning,1
+2024-02-05,Premium Bundle,London,In-Store,Rep-13,303.66,4,0.0,1214.64,425.95,788.69,Returning,1
+2024-02-05,Accessory Pack,South,In-Store,Rep-15,35.12,3,0.0,105.36,51.52,53.839999999999996,Enterprise,7
+2024-02-05,Premium Bundle,Midlands,Online,Rep-05,363.21,4,10.0,1307.56,760.98,546.5799999999999,Returning,5
+2024-02-06,Widget Pro,North,Online,Rep-02,181.94,6,0.0,1091.64,640.57,451.07000000000005,New,9
+2024-02-06,Premium Bundle,Midlands,In-Store,Rep-03,301.73,6,0.0,1810.38,1089.54,720.8400000000001,Enterprise,1
+2024-02-06,Service Plan B,Scotland,Online,Rep-08,103.98,3,0.0,311.94,123.11,188.82999999999998,New,2
+2024-02-06,Widget Basic,North,In-Store,Rep-14,75.52,6,0.0,453.12,277.47,175.64999999999998,Returning,6
+2024-02-06,Accessory Pack,London,Online,Rep-12,37.66,7,0.0,263.62,165.14,98.48000000000002,New,8
+2024-02-06,Accessory Pack,South,Online,Rep-08,39.13,4,0.0,156.52,86.22,70.30000000000001,New,9
+2024-02-06,Service Plan B,Scotland,In-Store,Rep-12,103.02,5,20.0,412.08,244.21,167.86999999999998,Returning,3
+2024-02-06,Service Plan B,London,Partner,Rep-14,91.0,3,10.0,245.7,99.46,146.24,Enterprise,10
+2024-02-07,Widget Basic,Scotland,Online,Rep-08,72.38,5,20.0,289.52,165.72,123.79999999999998,New,6
+2024-02-07,Widget Basic,London,Online,Rep-11,77.2,4,15.0,262.48,91.93,170.55,Returning,2
+2024-02-07,Starter Kit,Midlands,In-Store,Rep-07,56.21,4,0.0,224.84,106.62,118.22,Returning,6
+2024-02-07,Widget Pro,London,In-Store,Rep-08,213.44,10,0.0,2134.4,833.57,1300.83,New,1
+2024-02-08,Widget Pro,North,Online,Rep-01,227.38,6,10.0,1227.85,460.77,767.0799999999999,Enterprise,6
+2024-02-08,Starter Kit,South,Online,Rep-06,63.7,4,0.0,254.8,100.61,154.19,New,2
+2024-02-09,Accessory Pack,London,Phone,Rep-05,42.1,1,0.0,42.1,18.81,23.290000000000003,Returning,7
+2024-02-09,Service Plan B,Wales,Online,Rep-10,101.31,7,0.0,709.17,350.27,358.9,Returning,1
+2024-02-09,Accessory Pack,Wales,Online,Rep-15,39.24,3,5.0,111.83,62.75,49.08,Returning,5
+2024-02-09,Service Plan A,South,Partner,Rep-10,148.91,3,20.0,357.38,182.86,174.51999999999998,Enterprise,6
+2024-02-10,Service Plan A,Midlands,Online,Rep-04,160.49,5,5.0,762.33,337.97,424.36,Returning,7
+2024-02-10,Service Plan A,London,In-Store,Rep-12,153.33,2,0.0,306.66,179.49,127.17000000000002,New,10
+2024-02-10,Widget Basic,South,Online,Rep-14,70.11,4,20.0,224.35,102.08,122.27,New,6
+2024-02-10,Accessory Pack,South,In-Store,Rep-01,42.37,4,5.0,161.01,75.12,85.88999999999999,Returning,3
+2024-02-11,Widget Pro,London,In-Store,Rep-08,179.43,1,0.0,179.43,88.15,91.28,Returning,8
+2024-02-11,Widget Basic,South,Phone,Rep-08,75.29,3,5.0,214.58,122.03,92.55000000000001,Returning,2
+2024-02-12,Service Plan B,North,In-Store,Rep-10,86.38,1,5.0,82.06,49.42,32.64,Returning,9
+2024-02-12,Service Plan B,London,Online,Rep-04,107.65,3,0.0,322.95,141.15,181.79999999999998,Enterprise,3
+2024-02-12,Service Plan B,South,Partner,Rep-10,104.16,4,10.0,374.98,172.94,202.04000000000002,Returning,4
+2024-02-12,Widget Pro,South,Partner,Rep-12,180.18,2,20.0,288.29,130.4,157.89000000000001,Enterprise,6
+2024-02-12,Widget Basic,Scotland,Online,Rep-07,86.16,4,20.0,275.71,99.68,176.02999999999997,New,2
+2024-02-12,Premium Bundle,South,Partner,Rep-03,342.64,6,10.0,1850.26,709.31,1140.95,New,7
+2024-02-12,Widget Basic,London,In-Store,Rep-11,81.66,5,0.0,408.3,186.49,221.81,New,2
+2024-02-13,Starter Kit,Scotland,Phone,Rep-13,64.66,3,5.0,184.28,108.12,76.16,Returning,5
+2024-02-13,Starter Kit,South,Partner,Rep-08,54.17,4,10.0,195.01,80.89,114.11999999999999,Returning,9
+2024-02-13,Widget Pro,London,Partner,Rep-12,207.17,3,5.0,590.43,223.4,367.03,Returning,2
+2024-02-13,Service Plan A,Scotland,Phone,Rep-02,151.91,8,0.0,1215.28,511.53,703.75,Returning,8
+2024-02-13,Widget Pro,London,Online,Rep-15,196.94,7,0.0,1378.58,755.65,622.93,New,5
+2024-02-13,Service Plan A,South,Online,Rep-15,142.95,5,0.0,714.75,290.36,424.39,Enterprise,5
+2024-02-13,Widget Basic,North,In-Store,Rep-12,71.0,6,0.0,426.0,187.92,238.08,New,4
+2024-02-14,Widget Pro,North,In-Store,Rep-01,221.17,6,10.0,1194.32,524.01,670.31,Enterprise,8
+2024-02-14,Starter Kit,London,Partner,Rep-06,57.01,4,0.0,228.04,113.91,114.13,New,8
+2024-02-14,Service Plan B,London,Online,Rep-07,101.68,5,5.0,482.98,278.59,204.39000000000004,Returning,3
+2024-02-15,Widget Basic,Scotland,Online,Rep-01,81.28,7,20.0,455.17,264.38,190.79000000000002,Enterprise,2
+2024-02-15,Starter Kit,London,Online,Rep-12,62.56,4,0.0,250.24,98.34,151.9,New,10
+2024-02-15,Widget Basic,London,Phone,Rep-03,80.9,2,0.0,161.8,77.01,84.79,New,7
+2024-02-15,Widget Basic,Scotland,Online,Rep-12,79.24,3,15.0,202.06,71.82,130.24,Enterprise,8
+2024-02-15,Premium Bundle,Wales,Phone,Rep-03,358.25,1,20.0,286.6,112.85,173.75000000000003,Enterprise,5
+2024-02-16,Service Plan B,South,In-Store,Rep-11,100.87,4,0.0,403.48,259.89,143.59000000000003,New,4
+2024-02-16,Widget Basic,Wales,Online,Rep-08,74.58,4,5.0,283.4,136.94,146.45999999999998,Enterprise,4
+2024-02-16,Service Plan A,South,Phone,Rep-07,148.76,4,5.0,565.29,341.5,223.78999999999996,Returning,7
+2024-02-17,Widget Pro,North,Partner,Rep-08,226.79,7,0.0,1587.53,794.56,792.97,Returning,6
+2024-02-17,Widget Pro,Scotland,Online,Rep-06,217.07,2,10.0,390.73,216.2,174.53000000000003,Returning,1
+2024-02-17,Widget Pro,Midlands,Partner,Rep-01,175.18,3,0.0,525.54,230.78,294.76,Returning,9
+2024-02-17,Service Plan A,North,Online,Rep-09,146.23,2,0.0,292.46,123.44,169.01999999999998,Enterprise,4
+2024-02-17,Service Plan B,London,Partner,Rep-14,95.5,6,20.0,458.4,228.77,229.62999999999997,Returning,2
+2024-02-17,Widget Pro,North,In-Store,Rep-09,217.28,5,0.0,1086.4,686.35,400.05000000000007,Returning,7
+2024-02-17,Widget Basic,North,Partner,Rep-04,72.56,3,5.0,206.8,112.66,94.14000000000001,New,4
+2024-02-17,Widget Basic,Scotland,In-Store,Rep-15,74.09,4,0.0,296.36,180.23,116.13000000000002,Returning,7
+2024-02-17,Service Plan B,Scotland,Online,Rep-11,94.6,4,15.0,321.64,185.33,136.30999999999997,New,9
+2024-02-18,Service Plan A,London,Online,Rep-01,159.62,4,20.0,510.78,263.94,246.83999999999997,New,4
+2024-02-18,Widget Basic,South,Partner,Rep-13,68.74,4,5.0,261.21,149.72,111.48999999999998,New,7
+2024-02-18,Accessory Pack,London,Phone,Rep-11,43.67,1,0.0,43.67,18.32,25.35,Enterprise,7
+2024-02-19,Widget Pro,South,Partner,Rep-05,211.09,1,10.0,189.98,84.28,105.69999999999999,Returning,4
+2024-02-19,Premium Bundle,Scotland,Online,Rep-01,327.21,4,0.0,1308.84,560.32,748.5199999999999,Returning,3
+2024-02-19,Widget Pro,London,Partner,Rep-08,176.13,4,5.0,669.29,358.25,311.03999999999996,Returning,7
+2024-02-19,Widget Basic,South,Phone,Rep-13,89.84,5,0.0,449.2,252.21,196.98999999999998,New,4
+2024-02-19,Widget Pro,Midlands,Phone,Rep-07,224.25,3,0.0,672.75,249.67,423.08000000000004,Returning,3
+2024-02-20,Accessory Pack,Midlands,In-Store,Rep-11,35.86,5,15.0,152.4,86.03,66.37,New,3
+2024-02-20,Starter Kit,London,Partner,Rep-03,65.95,2,15.0,112.12,68.97,43.150000000000006,Enterprise,2
+2024-02-20,Accessory Pack,Wales,Online,Rep-06,39.01,3,5.0,111.18,64.2,46.980000000000004,Returning,3
+2024-02-20,Starter Kit,London,Partner,Rep-03,58.41,4,20.0,186.91,93.36,93.55,Returning,3
+2024-02-20,Service Plan A,Midlands,Online,Rep-01,144.03,7,0.0,1008.21,408.95,599.26,New,1
+2024-02-20,Service Plan B,Scotland,Phone,Rep-13,103.74,2,0.0,207.48,114.45,93.02999999999999,Returning,6
+2024-02-21,Accessory Pack,North,In-Store,Rep-12,38.11,3,0.0,114.33,63.9,50.43,Enterprise,5
+2024-02-22,Service Plan B,South,Partner,Rep-12,103.46,2,0.0,206.92,103.54,103.37999999999998,New,6
+2024-02-22,Service Plan B,Midlands,Partner,Rep-03,95.81,3,10.0,258.69,128.42,130.27,Returning,6
+2024-02-22,Service Plan A,Midlands,Partner,Rep-08,150.37,6,15.0,766.89,488.24,278.65,New,1
+2024-02-22,Widget Basic,London,In-Store,Rep-09,71.26,5,5.0,338.48,166.69,171.79000000000002,Enterprise,5
+2024-02-22,Accessory Pack,London,Online,Rep-06,36.22,2,10.0,65.2,36.72,28.480000000000004,Returning,7
+2024-02-22,Widget Pro,South,In-Store,Rep-11,197.21,5,0.0,986.05,537.74,448.30999999999995,Returning,1
+2024-02-22,Accessory Pack,Scotland,Phone,Rep-12,38.69,7,20.0,216.66,113.43,103.22999999999999,Returning,7
+2024-02-22,Widget Basic,London,Partner,Rep-11,71.6,2,0.0,143.2,78.02,65.17999999999999,Returning,2
+2024-02-23,Service Plan A,Midlands,Partner,Rep-02,134.75,4,20.0,431.2,175.79,255.41,Returning,1
+2024-02-23,Starter Kit,North,Online,Rep-06,67.61,2,20.0,108.18,70.27,37.91000000000001,New,7
+2024-02-23,Service Plan A,South,In-Store,Rep-02,151.5,1,20.0,121.2,49.64,71.56,Returning,2
+2024-02-23,Widget Pro,South,Phone,Rep-12,171.3,5,0.0,856.5,425.15,431.35,New,1
+2024-02-23,Widget Pro,North,In-Store,Rep-07,228.73,7,15.0,1360.94,545.87,815.07,Returning,7
+2024-02-23,Widget Pro,South,Phone,Rep-13,178.48,3,5.0,508.67,253.75,254.92000000000002,Returning,5
+2024-02-24,Starter Kit,London,In-Store,Rep-13,67.71,2,20.0,108.34,57.9,50.440000000000005,Returning,9
+2024-02-24,Widget Basic,Midlands,Phone,Rep-02,77.45,3,15.0,197.5,89.54,107.96,New,5
+2024-02-24,Premium Bundle,London,In-Store,Rep-08,369.44,2,15.0,628.05,390.81,237.23999999999995,Returning,9
+2024-02-24,Widget Basic,North,In-Store,Rep-03,75.14,1,5.0,71.38,45.44,25.939999999999998,Returning,3
+2024-02-24,Service Plan A,North,Partner,Rep-02,132.75,2,0.0,265.5,126.36,139.14,Returning,4
+2024-02-24,Widget Pro,North,In-Store,Rep-08,205.38,3,15.0,523.72,217.27,306.45000000000005,Enterprise,1
+2024-02-25,Premium Bundle,Wales,Online,Rep-04,329.6,5,10.0,1483.2,552.74,930.46,Returning,7
+2024-02-25,Service Plan A,North,Phone,Rep-12,156.83,3,20.0,376.39,168.51,207.88,Returning,2
+2024-02-25,Service Plan B,London,In-Store,Rep-03,105.12,3,10.0,283.82,118.19,165.63,Returning,3
+2024-02-25,Service Plan A,Midlands,Online,Rep-14,170.34,3,0.0,511.02,318.03,192.99,Returning,3
+2024-02-26,Widget Pro,North,Online,Rep-03,222.94,4,0.0,891.76,568.64,323.12,Returning,4
+2024-02-26,Widget Pro,South,Online,Rep-15,202.18,4,20.0,646.98,290.85,356.13,Returning,9
+2024-02-26,Starter Kit,South,Partner,Rep-06,63.64,1,20.0,50.91,21.54,29.369999999999997,New,7
+2024-02-26,Premium Bundle,London,In-Store,Rep-07,312.42,3,5.0,890.4,549.94,340.4599999999999,New,3
+2024-02-26,Service Plan B,London,Partner,Rep-04,104.56,5,0.0,522.8,303.91,218.88999999999993,Enterprise,2
+2024-02-26,Service Plan B,North,Phone,Rep-13,84.37,6,10.0,455.6,286.89,168.71000000000004,Returning,1
+2024-02-26,Widget Basic,South,Partner,Rep-06,81.91,3,0.0,245.73,139.26,106.47,New,6
+2024-02-26,Widget Pro,Midlands,Online,Rep-12,179.42,3,5.0,511.35,301.98,209.37,Returning,5
+2024-02-27,Premium Bundle,Scotland,Partner,Rep-06,301.25,3,15.0,768.19,397.57,370.62000000000006,Returning,7
+2024-02-27,Widget Basic,North,In-Store,Rep-10,87.43,3,10.0,236.06,139.74,96.32,Returning,7
+2024-02-27,Widget Basic,Midlands,Online,Rep-09,68.62,6,20.0,329.38,174.92,154.46,Returning,4
+2024-02-27,Widget Basic,London,Online,Rep-02,69.13,4,20.0,221.22,96.97,124.25,New,4
+2024-02-27,Premium Bundle,Scotland,Online,Rep-15,392.68,7,0.0,2748.76,1350.55,1398.2100000000003,New,7
+2024-02-27,Premium Bundle,Scotland,Partner,Rep-03,347.9,5,20.0,1391.6,521.09,870.5099999999999,New,9
+2024-02-27,Starter Kit,London,Online,Rep-06,67.46,4,0.0,269.84,99.36,170.47999999999996,Returning,5
+2024-02-28,Service Plan A,London,Partner,Rep-08,141.22,3,0.0,423.66,244.05,179.61,Returning,8
+2024-02-28,Widget Basic,Midlands,Online,Rep-09,85.16,2,0.0,170.32,68.31,102.00999999999999,New,6
+2024-02-28,Starter Kit,Wales,Online,Rep-12,59.09,1,0.0,59.09,29.58,29.510000000000005,Returning,3
+2024-02-28,Service Plan A,North,Phone,Rep-04,164.51,4,10.0,592.24,357.07,235.17000000000002,New,10
+2024-02-28,Widget Basic,London,Online,Rep-12,70.04,4,15.0,238.14,127.8,110.33999999999999,Enterprise,1
+2024-02-28,Widget Pro,London,Partner,Rep-06,171.25,6,0.0,1027.5,567.43,460.07000000000005,New,8
+2024-02-28,Premium Bundle,South,Online,Rep-10,313.67,3,5.0,893.96,452.93,441.03000000000003,Enterprise,6
+2024-02-29,Widget Basic,South,Online,Rep-07,89.92,3,15.0,229.3,95.64,133.66000000000003,Returning,7
+2024-02-29,Widget Basic,Midlands,Online,Rep-15,77.76,2,15.0,132.19,79.88,52.31,Returning,2
+2024-03-01,Service Plan A,Midlands,Online,Rep-11,142.83,1,0.0,142.83,62.63,80.20000000000002,New,6
+2024-03-01,Premium Bundle,London,Online,Rep-04,311.87,4,20.0,997.98,528.8,469.18000000000006,New,5
+2024-03-01,Starter Kit,Scotland,Partner,Rep-01,65.29,3,5.0,186.08,94.51,91.57000000000001,Returning,8
+2024-03-01,Starter Kit,Midlands,Partner,Rep-06,64.88,3,5.0,184.91,99.18,85.72999999999999,New,10
+2024-03-02,Service Plan B,Midlands,Phone,Rep-06,108.97,8,20.0,697.41,246.5,450.90999999999997,Returning,7
+2024-03-02,Widget Pro,North,Phone,Rep-13,206.68,5,15.0,878.39,426.14,452.25,Enterprise,9
+2024-03-02,Service Plan A,London,In-Store,Rep-13,127.43,2,5.0,242.12,131.15,110.97,Returning,6
+2024-03-02,Premium Bundle,Wales,In-Store,Rep-05,343.89,2,0.0,687.78,409.3,278.47999999999996,Returning,5
+2024-03-02,Starter Kit,Midlands,Online,Rep-13,57.11,3,20.0,137.06,58.61,78.45,Enterprise,10
+2024-03-03,Premium Bundle,North,Partner,Rep-04,366.37,4,15.0,1245.66,494.25,751.4100000000001,New,1
+2024-03-03,Service Plan B,Scotland,Online,Rep-01,96.16,7,0.0,673.12,369.92,303.2,New,1
+2024-03-03,Accessory Pack,South,In-Store,Rep-14,42.63,6,0.0,255.78,164.07,91.71000000000001,Returning,5
+2024-03-03,Service Plan B,North,Phone,Rep-01,95.3,6,0.0,571.8,253.59,318.2099999999999,Returning,2
+2024-03-03,Service Plan B,London,Online,Rep-02,97.98,6,0.0,587.88,292.85,295.03,Returning,1
+2024-03-03,Widget Pro,Midlands,Partner,Rep-04,196.48,4,20.0,628.74,253.16,375.58000000000004,Returning,2
+2024-03-03,Service Plan B,North,Online,Rep-06,107.1,3,0.0,321.3,177.48,143.82000000000002,Enterprise,9
+2024-03-04,Accessory Pack,London,Partner,Rep-07,35.93,7,15.0,213.78,105.58,108.2,Returning,3
+2024-03-04,Service Plan A,Midlands,In-Store,Rep-11,153.85,3,20.0,369.24,217.59,151.65,Returning,7
+2024-03-04,Service Plan B,Scotland,Phone,Rep-12,110.55,3,5.0,315.07,117.55,197.51999999999998,Enterprise,8
+2024-03-04,Service Plan B,North,Partner,Rep-01,107.28,6,20.0,514.94,253.91,261.0300000000001,Returning,7
+2024-03-04,Service Plan A,Midlands,Online,Rep-11,168.69,6,0.0,1012.14,554.72,457.41999999999996,Returning,9
+2024-03-05,Premium Bundle,London,In-Store,Rep-03,372.25,6,10.0,2010.15,1183.59,826.5600000000002,Enterprise,9
+2024-03-05,Widget Basic,Midlands,Phone,Rep-07,74.34,5,20.0,297.36,164.68,132.68,Returning,1
+2024-03-05,Widget Basic,North,In-Store,Rep-12,74.5,5,10.0,335.25,127.11,208.14,New,8
+2024-03-05,Accessory Pack,Midlands,Online,Rep-06,35.63,1,10.0,32.07,13.03,19.04,Returning,10
+2024-03-05,Service Plan B,Scotland,In-Store,Rep-07,110.03,4,15.0,374.1,179.83,194.27,Returning,1
+2024-03-06,Accessory Pack,London,Online,Rep-09,34.82,2,0.0,69.64,43.45,26.189999999999998,Returning,5
+2024-03-06,Widget Basic,South,Online,Rep-12,81.44,4,15.0,276.9,114.67,162.22999999999996,Returning,2
+2024-03-07,Starter Kit,North,Online,Rep-10,51.29,2,20.0,82.06,47.46,34.6,New,5
+2024-03-07,Accessory Pack,London,Online,Rep-08,41.23,4,0.0,164.92,85.62,79.29999999999998,Enterprise,4
+2024-03-07,Widget Pro,Wales,In-Store,Rep-10,191.09,5,0.0,955.45,582.2,373.25,Returning,9
+2024-03-07,Widget Pro,South,Online,Rep-05,182.98,4,0.0,731.92,440.4,291.52,Returning,9
+2024-03-07,Premium Bundle,Midlands,Partner,Rep-08,380.37,3,20.0,912.89,395.4,517.49,Returning,8
+2024-03-07,Service Plan B,London,Phone,Rep-14,102.03,3,20.0,244.87,157.85,87.02000000000001,Enterprise,6
+2024-03-07,Widget Pro,South,Partner,Rep-09,185.73,3,10.0,501.47,259.07,242.40000000000003,Returning,10
+2024-03-08,Service Plan A,Midlands,In-Store,Rep-06,151.51,6,0.0,909.06,544.93,364.13,New,10
+2024-03-08,Premium Bundle,Midlands,Online,Rep-09,397.84,1,0.0,397.84,183.26,214.57999999999998,Returning,7
+2024-03-08,Premium Bundle,Midlands,In-Store,Rep-11,348.1,4,5.0,1322.78,800.58,522.1999999999999,Returning,1
+2024-03-08,Widget Pro,North,Phone,Rep-15,194.3,2,20.0,310.88,195.65,115.22999999999999,New,4
+2024-03-08,Widget Basic,North,Online,Rep-09,70.45,3,20.0,169.08,72.61,96.47000000000001,Enterprise,2
+2024-03-08,Widget Pro,North,Partner,Rep-01,210.66,6,0.0,1263.96,482.41,781.55,New,1
+2024-03-08,Service Plan B,London,Partner,Rep-11,89.52,6,0.0,537.12,266.66,270.46,Returning,1
+2024-03-08,Widget Pro,London,In-Store,Rep-01,224.98,6,0.0,1349.88,749.24,600.6400000000001,Enterprise,3
+2024-03-08,Service Plan B,South,Phone,Rep-02,102.51,3,15.0,261.4,163.72,97.67999999999998,New,7
+2024-03-09,Widget Basic,Wales,Partner,Rep-10,73.01,3,0.0,219.03,104.41,114.62,New,3
+2024-03-09,Widget Basic,London,Phone,Rep-05,72.04,4,15.0,244.94,156.04,88.9,Enterprise,6
+2024-03-09,Premium Bundle,South,Partner,Rep-04,342.14,5,15.0,1454.09,921.87,532.2199999999999,Returning,7
+2024-03-09,Service Plan A,London,In-Store,Rep-01,135.51,4,20.0,433.63,210.75,222.88,Returning,5
+2024-03-09,Service Plan B,London,Online,Rep-05,109.2,5,0.0,546.0,298.64,247.36,Returning,1
+2024-03-09,Service Plan A,Scotland,Online,Rep-04,141.95,2,0.0,283.9,146.4,137.49999999999997,Returning,4
+2024-03-09,Widget Basic,Midlands,Online,Rep-04,84.92,3,15.0,216.55,111.59,104.96000000000001,Enterprise,7
+2024-03-09,Service Plan A,Midlands,Partner,Rep-11,137.71,2,10.0,247.88,96.03,151.85,Returning,10
+2024-03-10,Service Plan B,Midlands,Phone,Rep-03,112.61,5,0.0,563.05,209.52,353.53,New,8
+2024-03-10,Premium Bundle,London,Online,Rep-05,385.33,3,20.0,924.79,519.52,405.27,Enterprise,4
+2024-03-10,Widget Basic,Wales,In-Store,Rep-05,72.15,5,5.0,342.71,147.84,194.86999999999998,New,1
+2024-03-10,Widget Basic,Wales,Online,Rep-13,85.19,4,0.0,340.76,177.39,163.37,Returning,7
+2024-03-11,Widget Basic,North,Partner,Rep-08,81.64,7,10.0,514.33,213.83,300.5,New,7
+2024-03-11,Service Plan B,Midlands,Online,Rep-07,93.98,4,15.0,319.53,181.95,137.57999999999998,Enterprise,3
+2024-03-11,Widget Basic,Wales,Partner,Rep-08,77.39,1,15.0,65.78,30.18,35.6,Returning,1
+2024-03-11,Service Plan A,South,Partner,Rep-10,161.99,2,0.0,323.98,122.18,201.8,New,4
+2024-03-11,Premium Bundle,South,Phone,Rep-13,367.59,4,15.0,1249.81,551.94,697.8699999999999,Enterprise,4
+2024-03-11,Service Plan A,South,Phone,Rep-12,166.81,4,20.0,533.79,334.77,199.01999999999998,New,8
+2024-03-11,Accessory Pack,South,In-Store,Rep-04,40.66,4,0.0,162.64,87.06,75.57999999999998,Enterprise,2
+2024-03-11,Accessory Pack,North,Online,Rep-07,41.19,2,20.0,65.9,25.5,40.400000000000006,Returning,2
+2024-03-11,Accessory Pack,Midlands,In-Store,Rep-04,36.78,3,0.0,110.34,69.47,40.870000000000005,New,6
+2024-03-11,Service Plan A,South,Partner,Rep-03,137.0,4,0.0,548.0,288.0,260.0,New,9
+2024-03-12,Accessory Pack,Midlands,Online,Rep-08,42.95,4,15.0,146.03,69.57,76.46000000000001,New,10
+2024-03-12,Premium Bundle,Midlands,In-Store,Rep-09,341.19,1,0.0,341.19,184.71,156.48,Returning,7
+2024-03-12,Widget Basic,South,Online,Rep-02,72.45,1,5.0,68.83,25.16,43.67,Returning,7
+2024-03-12,Widget Pro,Wales,Online,Rep-11,175.35,2,10.0,315.63,149.26,166.37,Returning,8
+2024-03-12,Service Plan A,Scotland,Online,Rep-13,141.69,1,15.0,120.44,44.16,76.28,Returning,5
+2024-03-13,Accessory Pack,Scotland,In-Store,Rep-05,36.03,7,15.0,214.38,99.53,114.85,Returning,6
+2024-03-13,Starter Kit,North,In-Store,Rep-01,56.19,5,0.0,280.95,175.49,105.45999999999998,Returning,6
+2024-03-13,Service Plan A,South,In-Store,Rep-10,132.84,2,0.0,265.68,145.34,120.34,New,8
+2024-03-13,Service Plan A,Scotland,Phone,Rep-08,170.96,6,5.0,974.47,505.93,468.54,Enterprise,2
+2024-03-14,Widget Basic,North,In-Store,Rep-04,75.29,6,10.0,406.57,143.16,263.40999999999997,Enterprise,8
+2024-03-14,Widget Pro,South,Phone,Rep-07,214.74,4,0.0,858.96,326.32,532.6400000000001,Enterprise,9
+2024-03-15,Service Plan A,Wales,Online,Rep-14,127.48,3,0.0,382.44,194.8,187.64,New,5
+2024-03-15,Service Plan A,London,Online,Rep-01,130.68,5,0.0,653.4,355.73,297.66999999999996,Returning,3
+2024-03-15,Premium Bundle,South,Phone,Rep-08,316.61,7,20.0,1773.02,767.6,1005.42,Returning,3
+2024-03-15,Widget Pro,North,Online,Rep-12,207.21,3,5.0,590.55,314.39,276.15999999999997,Enterprise,6
+2024-03-15,Service Plan B,Scotland,Online,Rep-11,96.2,6,0.0,577.2,324.14,253.06000000000006,Returning,4
+2024-03-15,Widget Basic,London,Online,Rep-07,83.32,3,5.0,237.46,139.37,98.09,Enterprise,4
+2024-03-15,Widget Pro,London,Online,Rep-12,213.55,2,0.0,427.1,232.57,194.53000000000003,Enterprise,5
+2024-03-15,Starter Kit,South,Partner,Rep-02,64.57,4,5.0,245.37,159.48,85.89000000000001,Returning,2
+2024-03-15,Premium Bundle,South,In-Store,Rep-14,358.13,5,0.0,1790.65,1092.94,697.71,Returning,3
+2024-03-15,Widget Pro,Wales,Phone,Rep-08,207.04,4,0.0,828.16,335.59,492.57,Returning,2
+2024-03-16,Widget Basic,Midlands,Phone,Rep-11,68.51,5,10.0,308.3,118.61,189.69,Returning,8
+2024-03-16,Premium Bundle,Wales,Online,Rep-04,299.38,2,20.0,479.01,171.86,307.15,Returning,10
+2024-03-16,Widget Basic,Wales,In-Store,Rep-12,67.52,2,10.0,121.54,52.51,69.03,Enterprise,9
+2024-03-16,Service Plan A,North,In-Store,Rep-04,161.05,6,10.0,869.67,524.97,344.69999999999993,New,5
+2024-03-16,Service Plan A,South,In-Store,Rep-02,151.7,5,0.0,758.5,421.77,336.73,Returning,2
+2024-03-17,Starter Kit,Scotland,In-Store,Rep-03,64.46,2,15.0,109.58,63.62,45.96,Returning,5
+2024-03-17,Widget Basic,London,Online,Rep-13,72.09,5,0.0,360.45,155.16,205.29,Enterprise,2
+2024-03-17,Widget Basic,Wales,Online,Rep-03,69.58,3,5.0,198.3,124.83,73.47000000000001,Returning,5
+2024-03-17,Widget Pro,North,In-Store,Rep-06,177.83,9,0.0,1600.47,1037.03,563.44,New,2
+2024-03-17,Accessory Pack,Wales,Phone,Rep-14,33.56,2,5.0,63.76,26.9,36.86,New,8
+2024-03-17,Service Plan A,South,In-Store,Rep-09,171.04,6,10.0,923.62,363.03,560.59,New,2
+2024-03-17,Accessory Pack,South,Partner,Rep-04,43.87,10,20.0,350.96,158.84,192.11999999999998,Enterprise,1
+2024-03-17,Premium Bundle,Scotland,Online,Rep-10,376.47,3,20.0,903.53,383.16,520.3699999999999,Enterprise,6
+2024-03-17,Accessory Pack,London,In-Store,Rep-04,38.01,3,0.0,114.03,43.67,70.36,New,1
+2024-03-17,Accessory Pack,Wales,Partner,Rep-08,37.32,5,5.0,177.27,105.03,72.24000000000001,Returning,1
+2024-03-18,Service Plan A,Wales,Online,Rep-12,161.01,4,5.0,611.84,265.43,346.41,Enterprise,1
+2024-03-18,Starter Kit,Scotland,In-Store,Rep-12,51.57,2,0.0,103.14,61.25,41.89,Enterprise,6
+2024-03-18,Service Plan A,Wales,Online,Rep-08,139.98,1,0.0,139.98,55.28,84.69999999999999,Returning,2
+2024-03-18,Widget Pro,South,Partner,Rep-03,202.14,3,15.0,515.46,313.81,201.65000000000003,New,6
+2024-03-18,Accessory Pack,Midlands,Partner,Rep-04,44.14,2,0.0,88.28,41.86,46.42,Returning,3
+2024-03-18,Service Plan B,Midlands,Phone,Rep-09,107.45,3,5.0,306.23,194.29,111.94000000000003,Enterprise,2
+2024-03-18,Service Plan B,London,Online,Rep-15,100.9,3,0.0,302.7,163.5,139.2,Enterprise,6
+2024-03-18,Widget Basic,Midlands,Partner,Rep-11,72.99,4,5.0,277.36,149.96,127.4,Enterprise,2
+2024-03-19,Widget Pro,Midlands,In-Store,Rep-10,210.34,2,5.0,399.65,145.79,253.85999999999999,Enterprise,6
+2024-03-20,Widget Basic,Wales,Online,Rep-14,71.36,5,0.0,356.8,137.33,219.47,Returning,9
+2024-03-20,Accessory Pack,London,Online,Rep-05,40.98,5,15.0,174.16,78.71,95.45,Returning,1
+2024-03-20,Accessory Pack,Midlands,Phone,Rep-12,34.66,3,20.0,83.18,31.06,52.120000000000005,Enterprise,10
+2024-03-20,Widget Basic,Midlands,In-Store,Rep-02,83.64,5,0.0,418.2,211.63,206.57,Returning,10
+2024-03-20,Service Plan A,London,In-Store,Rep-08,155.25,2,10.0,279.45,133.6,145.85,Returning,5
+2024-03-20,Accessory Pack,South,In-Store,Rep-12,42.54,3,5.0,121.24,63.46,57.779999999999994,New,6
+2024-03-20,Starter Kit,South,In-Store,Rep-07,58.01,3,10.0,156.63,74.42,82.21,New,6
+2024-03-20,Widget Basic,London,Partner,Rep-12,76.6,1,0.0,76.6,31.44,45.16,New,1
+2024-03-20,Widget Pro,London,Online,Rep-10,225.68,3,0.0,677.04,379.48,297.55999999999995,Returning,2
+2024-03-20,Accessory Pack,London,Online,Rep-13,33.21,3,10.0,89.67,41.03,48.64,New,10
+2024-03-20,Premium Bundle,London,In-Store,Rep-13,307.63,2,0.0,615.26,249.66,365.6,New,2
+2024-03-21,Widget Basic,South,Online,Rep-11,88.83,4,10.0,319.79,112.98,206.81,New,1
+2024-03-21,Service Plan A,Midlands,Online,Rep-12,168.01,3,15.0,428.43,218.05,210.38,Returning,10
+2024-03-21,Premium Bundle,London,Online,Rep-02,352.53,4,15.0,1198.6,553.72,644.8799999999999,New,10
+2024-03-21,Widget Pro,North,In-Store,Rep-05,188.77,6,0.0,1132.62,564.1,568.5199999999999,Returning,1
+2024-03-21,Premium Bundle,Scotland,Online,Rep-14,332.69,2,0.0,665.38,411.68,253.7,Returning,10
+2024-03-21,Widget Pro,Scotland,In-Store,Rep-08,193.91,2,0.0,387.82,163.81,224.01,Returning,2
+2024-03-22,Premium Bundle,North,Phone,Rep-07,322.33,5,0.0,1611.65,697.98,913.6700000000001,New,7
+2024-03-22,Accessory Pack,South,In-Store,Rep-03,38.04,4,0.0,152.16,91.36,60.8,New,1
+2024-03-22,Service Plan A,Midlands,Partner,Rep-10,152.99,6,0.0,917.94,549.0,368.94000000000005,Enterprise,7
+2024-03-22,Premium Bundle,London,Partner,Rep-04,297.77,4,0.0,1191.08,611.12,579.9599999999999,Enterprise,9
+2024-03-22,Service Plan B,London,Online,Rep-14,96.38,5,10.0,433.71,208.47,225.23999999999998,Returning,10
+2024-03-23,Widget Pro,London,Partner,Rep-10,171.45,2,20.0,274.32,149.3,125.01999999999998,Returning,1
+2024-03-23,Widget Pro,South,Phone,Rep-08,193.42,4,0.0,773.68,500.67,273.00999999999993,Returning,5
+2024-03-23,Premium Bundle,South,Phone,Rep-11,322.45,3,0.0,967.35,510.3,457.05,New,6
+2024-03-24,Widget Pro,Scotland,In-Store,Rep-14,226.26,5,5.0,1074.73,520.38,554.35,Returning,3
+2024-03-24,Widget Pro,London,Partner,Rep-02,196.92,5,0.0,984.6,374.88,609.72,Returning,6
+2024-03-25,Starter Kit,Wales,Partner,Rep-12,67.33,4,10.0,242.39,130.86,111.52999999999997,Enterprise,10
+2024-03-25,Widget Basic,Midlands,In-Store,Rep-14,70.34,2,0.0,140.68,63.34,77.34,Returning,4
+2024-03-25,Service Plan A,South,Phone,Rep-11,170.62,4,0.0,682.48,379.55,302.93,New,9
+2024-03-25,Premium Bundle,London,Online,Rep-13,320.48,6,20.0,1538.3,917.18,621.12,Returning,7
+2024-03-25,Widget Basic,Wales,In-Store,Rep-05,68.89,4,5.0,261.78,99.67,162.10999999999996,New,3
+2024-03-25,Widget Basic,Scotland,Phone,Rep-14,89.15,2,15.0,151.56,63.86,87.7,Returning,4
+2024-03-25,Widget Pro,North,Online,Rep-14,193.75,3,20.0,465.0,163.52,301.48,New,10
+2024-03-25,Service Plan B,Wales,Online,Rep-11,101.99,2,20.0,163.18,61.31,101.87,Returning,9
+2024-03-26,Premium Bundle,Midlands,Online,Rep-15,354.85,3,20.0,851.64,524.85,326.78999999999996,Returning,9
+2024-03-26,Premium Bundle,London,Partner,Rep-01,311.35,3,0.0,934.05,393.71,540.3399999999999,New,9
+2024-03-26,Service Plan A,Scotland,Online,Rep-15,148.35,4,15.0,504.39,203.52,300.87,New,7
+2024-03-27,Accessory Pack,Scotland,Phone,Rep-03,43.26,4,0.0,173.04,101.44,71.6,New,8
+2024-03-27,Widget Basic,South,Online,Rep-10,85.37,5,20.0,341.48,210.15,131.33,Returning,8
+2024-03-27,Service Plan A,South,Phone,Rep-10,169.1,1,20.0,135.28,65.49,69.79,Enterprise,7
+2024-03-27,Service Plan A,Midlands,Online,Rep-09,151.59,3,0.0,454.77,290.51,164.26,Returning,10
+2024-03-27,Widget Basic,Wales,In-Store,Rep-05,88.42,2,10.0,159.16,63.43,95.72999999999999,New,8
+2024-03-27,Widget Basic,South,Online,Rep-07,86.96,3,5.0,247.84,143.12,104.72,New,5
+2024-03-28,Starter Kit,South,Phone,Rep-11,65.49,2,0.0,130.98,76.5,54.47999999999999,Returning,1
+2024-03-28,Widget Pro,Scotland,Online,Rep-12,183.29,6,20.0,879.79,473.65,406.14,Returning,8
+2024-03-28,Service Plan B,North,Online,Rep-06,96.21,6,5.0,548.4,253.79,294.61,New,10
+2024-03-29,Widget Pro,Midlands,In-Store,Rep-04,226.9,1,15.0,192.86,86.55,106.31000000000002,Returning,5
+2024-03-29,Accessory Pack,South,Online,Rep-07,36.59,3,5.0,104.28,54.33,49.95,Returning,2
+2024-03-29,Widget Basic,South,Online,Rep-03,86.79,2,10.0,156.22,89.58,66.64,Enterprise,2
+2024-03-29,Service Plan B,Midlands,Online,Rep-07,112.87,4,20.0,361.18,147.26,213.92000000000002,Enterprise,5
+2024-03-30,Accessory Pack,Wales,Partner,Rep-06,44.59,3,20.0,107.02,57.56,49.459999999999994,Enterprise,3
+2024-03-30,Service Plan B,South,Phone,Rep-06,86.69,5,15.0,368.43,196.08,172.35,Returning,8
+2024-03-30,Starter Kit,North,In-Store,Rep-04,61.01,3,5.0,173.88,81.28,92.6,Returning,6
+2024-03-31,Premium Bundle,North,Partner,Rep-09,398.12,6,15.0,2030.41,746.51,1283.9,Returning,8
+2024-03-31,Accessory Pack,North,Online,Rep-07,36.52,4,0.0,146.08,70.15,75.93,New,9
+2024-03-31,Service Plan B,London,In-Store,Rep-02,111.03,4,15.0,377.5,153.19,224.31,Enterprise,10
+2024-03-31,Widget Pro,Midlands,Partner,Rep-02,227.49,3,0.0,682.47,243.92,438.55000000000007,Returning,4
+2024-03-31,Service Plan A,North,Online,Rep-01,170.43,2,0.0,340.86,145.87,194.99,New,8
+2024-04-01,Service Plan A,Wales,Online,Rep-11,129.43,2,15.0,220.03,120.63,99.4,New,1
+2024-04-01,Starter Kit,London,Partner,Rep-02,66.52,7,0.0,465.64,181.66,283.98,New,10
+2024-04-01,Widget Basic,London,Online,Rep-10,81.6,7,0.0,571.2,277.28,293.9200000000001,Returning,6
+2024-04-01,Widget Pro,London,Partner,Rep-05,218.17,6,0.0,1309.02,773.58,535.4399999999999,Returning,4
+2024-04-01,Widget Basic,Wales,Online,Rep-03,79.8,5,0.0,399.0,193.3,205.7,New,4
+2024-04-01,Accessory Pack,London,Partner,Rep-06,41.84,4,15.0,142.26,77.43,64.82999999999998,New,6
+2024-04-02,Accessory Pack,Midlands,In-Store,Rep-05,44.47,6,20.0,213.46,83.14,130.32,Returning,9
+2024-04-02,Widget Pro,Wales,In-Store,Rep-05,180.34,5,20.0,721.36,348.69,372.67,New,4
+2024-04-02,Service Plan A,North,Online,Rep-11,132.16,2,15.0,224.67,92.18,132.48999999999998,Returning,5
+2024-04-02,Service Plan B,London,Online,Rep-10,107.52,5,0.0,537.6,322.24,215.36,New,6
+2024-04-02,Service Plan B,London,In-Store,Rep-14,110.49,3,10.0,298.32,174.02,124.29999999999998,New,3
+2024-04-02,Widget Pro,Midlands,In-Store,Rep-04,223.69,2,10.0,402.64,255.39,147.25,New,5
+2024-04-03,Premium Bundle,Midlands,Partner,Rep-08,328.76,1,0.0,328.76,188.02,140.73999999999998,New,3
+2024-04-03,Widget Pro,North,Online,Rep-15,177.29,4,20.0,567.33,269.02,298.31000000000006,Returning,1
+2024-04-03,Widget Basic,North,Phone,Rep-02,81.52,5,20.0,326.08,129.3,196.77999999999997,New,6
+2024-04-03,Widget Basic,Midlands,Online,Rep-01,88.09,6,20.0,422.83,212.5,210.32999999999998,Returning,10
+2024-04-04,Accessory Pack,South,Online,Rep-10,34.09,5,5.0,161.93,67.82,94.11000000000001,New,10
+2024-04-04,Accessory Pack,North,Online,Rep-12,36.46,4,0.0,145.84,75.06,70.78,Returning,10
+2024-04-04,Widget Basic,Wales,Online,Rep-09,85.21,4,0.0,340.84,199.44,141.39999999999998,Returning,10
+2024-04-04,Starter Kit,South,Partner,Rep-13,54.67,3,10.0,147.61,90.47,57.140000000000015,Enterprise,10
+2024-04-04,Widget Pro,London,In-Store,Rep-05,171.93,2,0.0,343.86,193.58,150.28,Enterprise,2
+2024-04-04,Service Plan A,London,Online,Rep-13,156.89,5,0.0,784.45,334.99,449.46000000000004,Enterprise,10
+2024-04-05,Widget Pro,South,In-Store,Rep-04,172.0,3,0.0,516.0,302.14,213.86,Returning,5
+2024-04-05,Starter Kit,North,In-Store,Rep-13,60.24,8,5.0,457.82,236.13,221.69,Enterprise,7
+2024-04-05,Service Plan A,London,Phone,Rep-08,144.46,4,10.0,520.06,264.07,255.98999999999995,Returning,4
+2024-04-05,Widget Basic,North,Phone,Rep-12,88.74,7,0.0,621.18,389.37,231.80999999999995,New,4
+2024-04-06,Service Plan B,London,In-Store,Rep-06,112.56,2,10.0,202.61,130.02,72.59,Returning,10
+2024-04-06,Starter Kit,Midlands,In-Store,Rep-11,67.35,5,20.0,269.4,142.49,126.90999999999997,Returning,5
+2024-04-06,Service Plan B,North,In-Store,Rep-13,96.33,6,5.0,549.08,315.42,233.66000000000003,New,8
+2024-04-06,Widget Pro,Midlands,Online,Rep-01,193.57,4,0.0,774.28,370.34,403.94,Returning,1
+2024-04-06,Accessory Pack,South,Online,Rep-05,37.07,3,10.0,100.09,44.1,55.99,Returning,4
+2024-04-06,Widget Pro,London,Partner,Rep-07,197.44,11,5.0,2063.25,977.25,1086.0,Returning,8
+2024-04-07,Starter Kit,Wales,Online,Rep-08,54.38,4,10.0,195.77,74.61,121.16000000000001,Returning,5
+2024-04-07,Accessory Pack,London,Partner,Rep-09,39.7,4,0.0,158.8,64.9,93.9,Enterprise,9
+2024-04-07,Service Plan B,North,Online,Rep-02,89.95,1,0.0,89.95,47.75,42.2,Returning,7
+2024-04-07,Widget Basic,London,Online,Rep-10,79.3,6,20.0,380.64,224.91,155.73,New,3
+2024-04-07,Service Plan A,North,In-Store,Rep-06,136.67,4,5.0,519.35,296.07,223.28000000000003,Returning,2
+2024-04-07,Premium Bundle,South,Partner,Rep-07,321.19,3,0.0,963.57,444.11,519.46,New,3
+2024-04-07,Widget Pro,Midlands,Partner,Rep-08,174.63,5,0.0,873.15,349.64,523.51,Enterprise,4
+2024-04-08,Premium Bundle,London,In-Store,Rep-02,306.25,5,0.0,1531.25,751.19,780.06,Enterprise,6
+2024-04-08,Premium Bundle,South,Online,Rep-04,302.28,6,0.0,1813.68,659.46,1154.22,Enterprise,10
+2024-04-08,Widget Basic,Midlands,In-Store,Rep-07,76.9,4,0.0,307.6,167.91,139.69000000000003,Enterprise,6
+2024-04-08,Service Plan A,South,Partner,Rep-12,144.8,3,10.0,390.96,139.84,251.11999999999998,New,8
+2024-04-08,Starter Kit,Midlands,Online,Rep-13,63.08,3,0.0,189.24,74.16,115.08000000000001,Enterprise,3
+2024-04-08,Widget Pro,North,In-Store,Rep-14,184.8,5,5.0,877.8,373.33,504.46999999999997,New,8
+2024-04-08,Accessory Pack,London,Phone,Rep-14,40.68,5,20.0,162.72,72.08,90.64,New,9
+2024-04-08,Widget Pro,London,Online,Rep-10,225.34,4,20.0,721.09,340.78,380.31000000000006,Returning,6
+2024-04-08,Premium Bundle,South,In-Store,Rep-04,326.6,4,0.0,1306.4,458.44,847.96,Enterprise,3
+2024-04-09,Service Plan A,Scotland,Partner,Rep-05,146.44,3,0.0,439.32,220.61,218.70999999999998,New,4
+2024-04-09,Service Plan B,South,Partner,Rep-11,111.72,5,5.0,530.67,217.6,313.06999999999994,Returning,10
+2024-04-09,Widget Pro,South,Online,Rep-15,214.08,2,0.0,428.16,173.49,254.67000000000002,Returning,6
+2024-04-09,Service Plan A,London,Partner,Rep-14,159.68,4,10.0,574.85,248.34,326.51,Enterprise,6
+2024-04-10,Premium Bundle,Midlands,In-Store,Rep-04,366.37,5,10.0,1648.66,973.16,675.5000000000001,Returning,9
+2024-04-11,Service Plan B,Midlands,In-Store,Rep-09,112.19,4,10.0,403.88,197.07,206.81,Returning,6
+2024-04-11,Widget Pro,Midlands,In-Store,Rep-15,174.69,7,20.0,978.26,441.65,536.61,Enterprise,5
+2024-04-11,Widget Pro,Wales,In-Store,Rep-01,195.68,4,0.0,782.72,356.09,426.63000000000005,Returning,7
+2024-04-11,Premium Bundle,London,Online,Rep-03,325.99,4,20.0,1043.17,588.0,455.1700000000001,Returning,6
+2024-04-11,Service Plan A,North,Online,Rep-09,156.61,2,15.0,266.24,117.3,148.94,Enterprise,9
+2024-04-11,Widget Pro,Scotland,Phone,Rep-05,219.28,2,0.0,438.56,282.52,156.04000000000002,New,2
+2024-04-11,Service Plan A,South,Online,Rep-12,154.75,3,15.0,394.61,169.01,225.60000000000002,Enterprise,4
+2024-04-12,Starter Kit,Scotland,In-Store,Rep-09,65.92,3,0.0,197.76,83.34,114.41999999999999,Enterprise,7
+2024-04-12,Widget Pro,South,Partner,Rep-08,209.47,5,0.0,1047.35,647.98,399.3699999999999,Enterprise,5
+2024-04-13,Starter Kit,South,Partner,Rep-07,56.72,9,0.0,510.48,266.23,244.25,Enterprise,8
+2024-04-13,Starter Kit,Midlands,Partner,Rep-11,59.55,1,0.0,59.55,27.95,31.599999999999998,Returning,5
+2024-04-13,Widget Pro,Scotland,Online,Rep-04,207.71,5,10.0,934.7,446.45,488.25000000000006,New,1
+2024-04-13,Accessory Pack,Midlands,Online,Rep-13,38.12,3,0.0,114.36,60.55,53.81,Returning,9
+2024-04-13,Widget Pro,Wales,Online,Rep-04,221.15,10,0.0,2211.5,1078.31,1133.19,Returning,7
+2024-04-13,Accessory Pack,London,In-Store,Rep-02,33.29,5,0.0,166.45,102.96,63.489999999999995,New,3
+2024-04-13,Widget Basic,Scotland,Partner,Rep-15,79.64,4,20.0,254.85,142.06,112.78999999999999,Returning,3
+2024-04-13,Service Plan A,London,Phone,Rep-15,168.53,5,0.0,842.65,395.76,446.89,New,2
+2024-04-13,Widget Pro,Midlands,In-Store,Rep-07,211.21,6,5.0,1203.9,640.28,563.6200000000001,Returning,7
+2024-04-14,Accessory Pack,London,Partner,Rep-08,39.19,1,0.0,39.19,17.18,22.009999999999998,Returning,9
+2024-04-15,Widget Basic,London,In-Store,Rep-13,77.88,3,5.0,221.96,110.48,111.48,Returning,6
+2024-04-15,Premium Bundle,Wales,Online,Rep-03,308.93,8,15.0,2100.72,1192.65,908.0699999999997,Enterprise,3
+2024-04-15,Accessory Pack,London,Online,Rep-10,39.52,5,10.0,177.84,103.84,74.0,New,6
+2024-04-15,Service Plan B,North,Online,Rep-04,93.36,7,20.0,522.82,211.0,311.82000000000005,Enterprise,9
+2024-04-16,Accessory Pack,Midlands,Phone,Rep-12,40.25,5,10.0,181.12,92.3,88.82000000000001,New,8
+2024-04-16,Service Plan B,North,Phone,Rep-14,95.03,5,20.0,380.12,149.59,230.53,New,7
+2024-04-16,Service Plan A,South,Online,Rep-07,132.94,3,15.0,339.0,151.97,187.03,New,10
+2024-04-16,Service Plan A,Scotland,Online,Rep-15,151.7,3,0.0,455.1,182.77,272.33000000000004,New,3
+2024-04-16,Service Plan B,North,In-Store,Rep-06,107.41,4,0.0,429.64,268.48,161.15999999999997,Returning,3
+2024-04-17,Widget Pro,London,Partner,Rep-04,186.47,4,15.0,634.0,384.95,249.05,Returning,7
+2024-04-17,Starter Kit,London,Online,Rep-14,58.63,6,10.0,316.6,169.28,147.32000000000002,New,9
+2024-04-17,Widget Pro,London,In-Store,Rep-08,198.6,5,15.0,844.05,348.98,495.06999999999994,Returning,4
+2024-04-17,Widget Pro,London,Phone,Rep-03,186.39,4,10.0,671.0,237.83,433.16999999999996,New,8
+2024-04-17,Service Plan B,London,Online,Rep-05,88.86,5,0.0,444.3,278.53,165.77000000000004,Enterprise,4
+2024-04-17,Widget Pro,South,Online,Rep-01,206.23,6,5.0,1175.51,547.55,627.96,Returning,10
+2024-04-17,Service Plan A,London,Online,Rep-11,139.1,4,10.0,500.76,216.41,284.35,New,7
+2024-04-17,Service Plan A,Scotland,Online,Rep-10,131.08,3,0.0,393.24,189.7,203.54000000000002,Returning,4
+2024-04-18,Widget Basic,London,Phone,Rep-04,89.34,2,10.0,160.81,88.53,72.28,New,5
+2024-04-18,Widget Pro,Midlands,In-Store,Rep-15,172.69,4,10.0,621.68,359.31,262.36999999999995,New,3
+2024-04-18,Widget Basic,London,Online,Rep-10,78.68,5,5.0,373.73,213.6,160.13000000000002,Enterprise,3
+2024-04-18,Starter Kit,Scotland,In-Store,Rep-11,53.13,6,10.0,286.9,173.19,113.70999999999998,Returning,5
+2024-04-18,Service Plan B,North,Partner,Rep-12,97.96,5,0.0,489.8,216.32,273.48,New,7
+2024-04-18,Starter Kit,Wales,Phone,Rep-13,63.67,4,0.0,254.68,121.46,133.22000000000003,New,8
+2024-04-18,Widget Basic,Midlands,In-Store,Rep-13,86.24,3,0.0,258.72,99.35,159.37000000000003,New,6
+2024-04-18,Service Plan A,London,Online,Rep-13,135.96,5,5.0,645.81,386.01,259.79999999999995,Returning,5
+2024-04-18,Premium Bundle,London,Partner,Rep-09,381.53,5,20.0,1526.12,633.02,893.0999999999999,Enterprise,7
+2024-04-19,Service Plan A,North,Online,Rep-15,162.37,3,0.0,487.11,285.51,201.60000000000002,New,5
+2024-04-19,Widget Basic,Wales,Partner,Rep-09,71.32,3,0.0,213.96,85.28,128.68,Enterprise,1
+2024-04-19,Accessory Pack,Midlands,Online,Rep-03,43.57,4,0.0,174.28,64.56,109.72,Returning,4
+2024-04-19,Service Plan B,London,Online,Rep-05,88.53,7,15.0,526.75,233.9,292.85,Returning,1
+2024-04-20,Widget Pro,Wales,Online,Rep-02,192.52,1,5.0,182.89,117.58,65.30999999999999,New,6
+2024-04-20,Service Plan A,London,In-Store,Rep-12,136.96,2,0.0,273.92,164.66,109.26000000000002,New,10
+2024-04-21,Service Plan A,North,Online,Rep-03,157.79,3,0.0,473.37,173.6,299.77,Enterprise,1
+2024-04-21,Service Plan A,London,Online,Rep-13,139.38,4,10.0,501.77,220.68,281.09,New,6
+2024-04-21,Accessory Pack,London,Online,Rep-01,35.03,2,15.0,59.55,36.27,23.279999999999994,Returning,4
+2024-04-21,Premium Bundle,Midlands,Online,Rep-02,354.11,2,0.0,708.22,370.68,337.54,Returning,5
+2024-04-21,Widget Basic,Scotland,In-Store,Rep-02,73.17,4,0.0,292.68,162.09,130.59,New,10
+2024-04-21,Accessory Pack,Wales,Online,Rep-14,34.35,5,10.0,154.58,82.72,71.86000000000001,Returning,3
+2024-04-21,Service Plan B,Wales,In-Store,Rep-11,113.35,7,5.0,753.78,372.03,381.75,Returning,5
+2024-04-21,Service Plan B,Scotland,Partner,Rep-07,93.61,2,5.0,177.86,75.06,102.80000000000001,Enterprise,7
+2024-04-21,Starter Kit,Wales,Online,Rep-10,62.11,1,0.0,62.11,30.72,31.39,Returning,7
+2024-04-21,Service Plan B,Wales,Online,Rep-14,96.02,4,0.0,384.08,193.44,190.64,Enterprise,2
+2024-04-22,Widget Basic,Wales,In-Store,Rep-15,81.01,2,15.0,137.72,57.1,80.62,Enterprise,4
+2024-04-22,Widget Basic,London,Phone,Rep-14,86.06,5,0.0,430.3,269.26,161.04000000000002,New,4
+2024-04-23,Starter Kit,Midlands,In-Store,Rep-08,59.71,6,0.0,358.26,135.99,222.26999999999998,Enterprise,5
+2024-04-23,Widget Pro,Wales,Online,Rep-15,178.24,5,10.0,802.08,413.65,388.43000000000006,Enterprise,10
+2024-04-24,Service Plan B,London,Phone,Rep-14,91.04,3,0.0,273.12,118.65,154.47,New,4
+2024-04-24,Accessory Pack,London,Online,Rep-11,43.26,4,15.0,147.08,74.6,72.48000000000002,Enterprise,2
+2024-04-24,Service Plan A,Midlands,Partner,Rep-09,138.68,1,0.0,138.68,77.44,61.24000000000001,Returning,2
+2024-04-24,Widget Basic,London,Partner,Rep-03,88.86,5,10.0,399.87,211.82,188.05,Returning,7
+2024-04-24,Widget Pro,Scotland,Partner,Rep-09,225.12,6,20.0,1080.58,641.73,438.8499999999999,Returning,10
+2024-04-24,Widget Basic,Midlands,In-Store,Rep-04,75.7,6,0.0,454.2,229.08,225.11999999999998,New,8
+2024-04-24,Widget Pro,Midlands,In-Store,Rep-10,195.88,2,0.0,391.76,169.26,222.5,Returning,4
+2024-04-24,Premium Bundle,North,Online,Rep-01,353.86,5,20.0,1415.44,603.85,811.59,Returning,9
+2024-04-25,Premium Bundle,Scotland,Online,Rep-09,374.9,4,5.0,1424.62,895.14,529.4799999999999,Returning,6
+2024-04-25,Widget Pro,South,Phone,Rep-01,223.46,3,0.0,670.38,272.9,397.48,New,3
+2024-04-26,Service Plan A,South,In-Store,Rep-09,151.34,2,5.0,287.55,142.99,144.56,Enterprise,3
+2024-04-26,Widget Basic,Midlands,Phone,Rep-09,80.54,3,0.0,241.62,137.32,104.30000000000001,Returning,3
+2024-04-26,Widget Pro,Wales,In-Store,Rep-06,227.48,3,5.0,648.32,288.94,359.38000000000005,Returning,3
+2024-04-26,Service Plan A,London,Partner,Rep-08,152.93,3,5.0,435.85,227.55,208.3,New,4
+2024-04-26,Widget Basic,South,Online,Rep-09,71.32,3,5.0,203.26,80.01,123.24999999999999,New,1
+2024-04-26,Service Plan A,London,Online,Rep-12,139.97,6,10.0,755.84,404.96,350.88000000000005,Enterprise,10
+2024-04-26,Premium Bundle,Wales,In-Store,Rep-09,370.58,1,0.0,370.58,190.38,180.2,Enterprise,7
+2024-04-26,Accessory Pack,South,Online,Rep-11,42.58,3,5.0,121.35,58.24,63.10999999999999,New,6
+2024-04-26,Widget Basic,North,Online,Rep-11,88.9,3,20.0,213.36,77.01,136.35000000000002,Returning,2
+2024-04-27,Widget Basic,London,In-Store,Rep-06,79.92,4,10.0,287.71,160.2,127.50999999999999,Returning,4
+2024-04-27,Service Plan A,North,Online,Rep-12,167.04,3,0.0,501.12,241.26,259.86,Returning,2
+2024-04-27,Service Plan A,Midlands,In-Store,Rep-03,151.82,3,10.0,409.91,246.5,163.41000000000003,New,1
+2024-04-27,Premium Bundle,North,Online,Rep-09,393.0,5,5.0,1866.75,800.35,1066.4,Returning,10
+2024-04-28,Widget Pro,Scotland,Partner,Rep-06,195.92,7,0.0,1371.44,564.94,806.5,Enterprise,1
+2024-04-28,Widget Basic,North,Phone,Rep-04,73.54,2,10.0,132.37,48.28,84.09,Returning,1
+2024-04-28,Service Plan A,London,In-Store,Rep-08,167.11,3,15.0,426.13,173.45,252.68,New,3
+2024-04-28,Starter Kit,Wales,Online,Rep-14,50.6,6,15.0,258.06,128.85,129.21,Enterprise,6
+2024-04-28,Widget Basic,Scotland,In-Store,Rep-14,72.75,3,0.0,218.25,137.94,80.31,New,3
+2024-04-28,Premium Bundle,Wales,Phone,Rep-14,332.04,4,15.0,1128.94,709.36,419.58000000000004,New,6
+2024-04-28,Widget Pro,Midlands,In-Store,Rep-04,184.99,2,5.0,351.48,156.88,194.60000000000002,New,10
+2024-04-28,Widget Pro,London,Online,Rep-13,213.82,3,0.0,641.46,380.29,261.17,Enterprise,10
+2024-04-28,Premium Bundle,Scotland,Online,Rep-15,303.53,6,0.0,1821.18,1071.95,749.23,New,9
+2024-04-29,Starter Kit,London,Online,Rep-02,66.22,5,0.0,331.1,125.83,205.27000000000004,Returning,9
+2024-04-29,Widget Pro,South,Online,Rep-05,171.72,3,0.0,515.16,298.22,216.93999999999994,New,1
+2024-04-29,Accessory Pack,South,Partner,Rep-11,42.89,5,10.0,193.0,78.87,114.13,Enterprise,1
+2024-04-29,Service Plan B,North,Online,Rep-15,110.39,2,10.0,198.7,125.63,73.07,Enterprise,5
+2024-04-29,Service Plan B,Scotland,Phone,Rep-06,106.15,4,0.0,424.6,208.16,216.44000000000003,New,6
+2024-04-29,Starter Kit,London,Partner,Rep-10,50.41,6,5.0,287.34,180.98,106.35999999999999,New,3
+2024-04-29,Widget Basic,Midlands,Online,Rep-06,87.0,5,15.0,369.75,133.13,236.62,Returning,4
+2024-04-29,Service Plan B,South,Online,Rep-08,85.94,3,0.0,257.82,120.94,136.88,New,6
+2024-04-30,Widget Basic,Midlands,Partner,Rep-15,86.88,6,0.0,521.28,327.7,193.57999999999998,New,8
+2024-04-30,Premium Bundle,Scotland,Online,Rep-13,363.55,3,0.0,1090.65,462.94,627.71,Returning,4
+2024-05-01,Service Plan B,South,Partner,Rep-14,96.61,2,20.0,154.58,61.58,93.00000000000001,Returning,8
+2024-05-01,Accessory Pack,London,Phone,Rep-14,41.7,2,20.0,66.72,39.52,27.199999999999996,Returning,9
+2024-05-01,Service Plan B,North,Partner,Rep-12,112.29,4,5.0,426.7,208.42,218.28,Returning,1
+2024-05-01,Widget Basic,South,Online,Rep-01,71.25,6,10.0,384.75,197.68,187.07,Returning,10
+2024-05-01,Service Plan B,London,Phone,Rep-10,100.96,8,0.0,807.68,418.76,388.91999999999996,New,2
+2024-05-01,Starter Kit,Midlands,Online,Rep-12,59.83,3,0.0,179.49,87.69,91.80000000000001,New,7
+2024-05-01,Widget Basic,Midlands,Partner,Rep-08,84.62,2,0.0,169.24,80.79,88.45,Returning,7
+2024-05-02,Premium Bundle,London,Online,Rep-12,314.26,5,0.0,1571.3,972.33,598.9699999999999,Returning,8
+2024-05-02,Widget Pro,South,In-Store,Rep-02,189.86,3,15.0,484.14,309.03,175.11,Returning,9
+2024-05-02,Starter Kit,Scotland,Online,Rep-14,56.3,6,20.0,270.24,131.55,138.69,New,6
+2024-05-02,Widget Basic,London,In-Store,Rep-05,73.02,8,0.0,584.16,289.57,294.59,Returning,4
+2024-05-02,Widget Basic,London,Online,Rep-10,88.81,3,0.0,266.43,93.32,173.11,Enterprise,1
+2024-05-02,Premium Bundle,Scotland,Online,Rep-06,310.17,3,5.0,883.98,507.67,376.31,Enterprise,3
+2024-05-02,Widget Basic,Scotland,Online,Rep-07,72.36,5,10.0,325.62,174.71,150.91,Returning,6
+2024-05-03,Premium Bundle,London,Online,Rep-07,302.29,4,5.0,1148.7,563.48,585.22,Returning,9
+2024-05-03,Service Plan B,North,Online,Rep-11,90.02,2,20.0,144.03,85.73,58.3,New,2
+2024-05-03,Widget Basic,London,Online,Rep-08,74.94,4,0.0,299.76,177.15,122.60999999999999,Returning,1
+2024-05-04,Widget Pro,North,Partner,Rep-04,173.3,6,5.0,987.81,609.28,378.53,Returning,5
+2024-05-04,Accessory Pack,Midlands,Online,Rep-10,33.97,5,5.0,161.36,100.81,60.55000000000001,Returning,1
+2024-05-04,Widget Pro,South,Phone,Rep-06,208.79,6,20.0,1002.19,568.05,434.1400000000001,New,2
+2024-05-04,Widget Basic,Scotland,Phone,Rep-11,69.16,5,0.0,345.8,138.37,207.43,Enterprise,5
+2024-05-04,Premium Bundle,South,Online,Rep-15,350.25,5,0.0,1751.25,939.66,811.59,Enterprise,2
+2024-05-04,Widget Basic,Scotland,Partner,Rep-13,84.48,3,0.0,253.44,135.13,118.31,Enterprise,4
+2024-05-04,Widget Basic,South,In-Store,Rep-07,74.31,3,15.0,189.49,66.41,123.08000000000001,Enterprise,3
+2024-05-04,Service Plan A,North,In-Store,Rep-10,137.08,2,20.0,219.33,126.2,93.13000000000001,Enterprise,10
+2024-05-04,Starter Kit,London,In-Store,Rep-02,67.0,6,20.0,321.6,185.01,136.59000000000003,Returning,2
+2024-05-04,Premium Bundle,North,Online,Rep-12,333.45,2,15.0,566.86,206.21,360.65,Returning,5
+2024-05-04,Starter Kit,Midlands,In-Store,Rep-06,65.49,3,0.0,196.47,101.81,94.66,New,9
+2024-05-04,Premium Bundle,North,Online,Rep-06,297.33,8,0.0,2378.64,1036.44,1342.1999999999998,Returning,9
+2024-05-05,Accessory Pack,London,Online,Rep-08,37.82,4,0.0,151.28,95.2,56.08,Returning,9
+2024-05-05,Widget Basic,London,In-Store,Rep-12,80.53,2,20.0,128.85,58.61,70.24,Returning,6
+2024-05-05,Service Plan B,South,Partner,Rep-14,104.01,1,0.0,104.01,39.79,64.22,Returning,4
+2024-05-06,Service Plan B,Wales,Partner,Rep-05,104.19,2,15.0,177.12,85.36,91.76,Returning,6
+2024-05-06,Widget Pro,Midlands,Partner,Rep-07,178.65,5,0.0,893.25,544.27,348.98,Enterprise,8
+2024-05-06,Service Plan A,London,In-Store,Rep-04,136.71,1,0.0,136.71,77.81,58.900000000000006,New,9
+2024-05-06,Widget Pro,London,Phone,Rep-15,208.72,4,5.0,793.14,378.29,414.84999999999997,Enterprise,6
+2024-05-06,Accessory Pack,South,Online,Rep-04,35.01,3,0.0,105.03,59.6,45.43,Returning,5
+2024-05-06,Service Plan A,Midlands,Online,Rep-02,149.63,5,5.0,710.74,276.27,434.47,Returning,6
+2024-05-06,Widget Pro,Midlands,Partner,Rep-15,181.92,3,0.0,545.76,335.59,210.17000000000002,New,9
+2024-05-06,Service Plan A,London,In-Store,Rep-07,137.38,4,0.0,549.52,304.02,245.5,Returning,1
+2024-05-07,Starter Kit,South,Partner,Rep-05,62.92,4,0.0,251.68,119.71,131.97000000000003,Returning,4
+2024-05-07,Widget Basic,Scotland,Online,Rep-03,87.44,5,0.0,437.2,196.87,240.32999999999998,Enterprise,2
+2024-05-07,Service Plan A,North,Online,Rep-15,142.5,2,20.0,228.0,108.41,119.59,Enterprise,10
+2024-05-08,Accessory Pack,North,Online,Rep-12,37.26,2,0.0,74.52,41.83,32.69,Returning,5
+2024-05-08,Starter Kit,Wales,Online,Rep-07,50.3,5,15.0,213.78,137.09,76.69,Enterprise,4
+2024-05-08,Starter Kit,Scotland,Online,Rep-03,63.88,5,5.0,303.43,155.21,148.22,Enterprise,3
+2024-05-08,Premium Bundle,Midlands,Online,Rep-06,401.29,4,15.0,1364.39,801.68,562.7100000000002,New,5
+2024-05-09,Service Plan B,North,In-Store,Rep-01,99.28,5,5.0,471.58,299.66,171.91999999999996,Enterprise,10
+2024-05-09,Widget Pro,Midlands,Online,Rep-12,182.69,6,0.0,1096.14,448.69,647.45,Returning,2
+2024-05-09,Starter Kit,Midlands,Online,Rep-08,65.12,3,0.0,195.36,98.27,97.09000000000002,Returning,3
+2024-05-09,Accessory Pack,London,Phone,Rep-13,43.25,5,20.0,173.0,79.46,93.54,New,2
+2024-05-09,Widget Pro,North,Phone,Rep-05,200.39,2,10.0,360.7,182.9,177.79999999999998,Enterprise,3
+2024-05-09,Widget Basic,London,Partner,Rep-02,74.82,2,0.0,149.64,79.29,70.34999999999998,New,2
+2024-05-09,Accessory Pack,North,In-Store,Rep-06,39.76,4,15.0,135.18,72.29,62.89,New,6
+2024-05-09,Premium Bundle,South,Phone,Rep-11,364.94,6,0.0,2189.64,1234.21,955.4299999999998,New,10
+2024-05-09,Service Plan A,South,Online,Rep-05,142.83,5,0.0,714.15,391.21,322.94,Enterprise,5
+2024-05-09,Service Plan A,London,In-Store,Rep-15,146.14,3,15.0,372.66,161.57,211.09000000000003,Returning,4
+2024-05-10,Starter Kit,South,Online,Rep-07,61.21,4,0.0,244.84,111.68,133.16,New,4
+2024-05-10,Premium Bundle,Midlands,Partner,Rep-13,390.52,2,15.0,663.88,260.98,402.9,Returning,10
+2024-05-10,Widget Pro,London,In-Store,Rep-02,211.01,3,0.0,633.03,406.8,226.22999999999996,Enterprise,6
+2024-05-10,Premium Bundle,London,Online,Rep-05,341.8,2,20.0,546.88,261.4,285.48,New,6
+2024-05-10,Widget Basic,London,In-Store,Rep-15,71.18,5,5.0,338.1,206.07,132.03000000000003,Enterprise,5
+2024-05-10,Service Plan B,North,Online,Rep-05,102.55,7,0.0,717.85,463.89,253.96000000000004,Returning,3
+2024-05-10,Premium Bundle,South,Online,Rep-09,321.09,4,0.0,1284.36,605.32,679.0399999999998,Enterprise,8
+2024-05-11,Widget Basic,North,Online,Rep-01,86.59,2,0.0,173.18,69.82,103.36000000000001,New,9
+2024-05-11,Widget Pro,Scotland,Online,Rep-01,216.29,2,20.0,346.06,142.23,203.83,Returning,8
+2024-05-11,Starter Kit,Midlands,Online,Rep-04,51.97,2,0.0,103.94,47.17,56.769999999999996,New,3
+2024-05-11,Widget Basic,Midlands,Online,Rep-03,78.12,4,20.0,249.98,110.66,139.32,Returning,8
+2024-05-11,Service Plan A,London,Partner,Rep-10,148.29,6,5.0,845.25,536.64,308.61,Returning,7
+2024-05-12,Premium Bundle,London,In-Store,Rep-09,383.06,5,0.0,1915.3,746.47,1168.83,Enterprise,10
+2024-05-12,Widget Pro,London,In-Store,Rep-11,216.68,5,15.0,920.89,378.17,542.72,Enterprise,8
+2024-05-12,Widget Basic,North,Phone,Rep-07,89.85,4,10.0,323.46,169.43,154.02999999999997,Returning,2
+2024-05-12,Service Plan B,Scotland,Online,Rep-11,98.99,4,0.0,395.96,200.71,195.24999999999997,Returning,8
+2024-05-12,Service Plan A,Wales,Online,Rep-01,134.46,7,10.0,847.1,498.48,348.62,New,8
+2024-05-12,Widget Pro,London,In-Store,Rep-09,222.04,2,5.0,421.88,215.79,206.09,Returning,4
+2024-05-12,Premium Bundle,South,Phone,Rep-04,391.8,7,5.0,2605.47,1312.43,1293.0399999999997,Enterprise,5
+2024-05-12,Accessory Pack,Wales,Partner,Rep-02,42.91,4,15.0,145.89,82.23,63.65999999999998,New,2
+2024-05-13,Widget Basic,South,Phone,Rep-14,67.43,6,20.0,323.66,178.16,145.50000000000003,Returning,4
+2024-05-13,Premium Bundle,Scotland,In-Store,Rep-07,376.14,3,15.0,959.16,406.6,552.56,New,6
+2024-05-13,Service Plan A,Wales,In-Store,Rep-08,161.58,1,20.0,129.26,62.49,66.76999999999998,Enterprise,5
+2024-05-13,Service Plan A,Scotland,In-Store,Rep-07,164.72,2,0.0,329.44,126.92,202.51999999999998,New,3
+2024-05-13,Service Plan A,Midlands,Partner,Rep-15,169.58,2,0.0,339.16,158.22,180.94000000000003,Enterprise,4
+2024-05-14,Widget Basic,London,Online,Rep-14,83.52,3,15.0,212.98,127.77,85.21,Returning,6
+2024-05-14,Widget Pro,London,Online,Rep-10,213.33,5,10.0,959.99,366.04,593.95,Returning,3
+2024-05-14,Service Plan A,Scotland,In-Store,Rep-13,150.3,2,10.0,270.54,103.79,166.75,Returning,3
+2024-05-14,Service Plan A,North,Phone,Rep-11,160.21,5,5.0,761.0,387.95,373.05,Returning,6
+2024-05-15,Widget Pro,Scotland,Partner,Rep-02,200.35,7,5.0,1332.33,779.88,552.4499999999999,Returning,7
+2024-05-15,Widget Pro,London,Phone,Rep-07,204.23,2,20.0,326.77,156.62,170.14999999999998,Returning,10
+2024-05-15,Widget Pro,Wales,Online,Rep-01,200.44,5,20.0,801.76,486.78,314.98,New,5
+2024-05-15,Widget Pro,North,In-Store,Rep-15,198.58,3,0.0,595.74,217.17,378.57000000000005,Enterprise,1
+2024-05-15,Accessory Pack,London,Online,Rep-09,41.39,2,0.0,82.78,38.69,44.09,Returning,7
+2024-05-15,Premium Bundle,Scotland,Online,Rep-14,327.39,4,0.0,1309.56,729.99,579.5699999999999,New,4
+2024-05-15,Starter Kit,London,Partner,Rep-15,52.74,3,15.0,134.49,70.84,63.650000000000006,Returning,7
+2024-05-15,Premium Bundle,North,In-Store,Rep-06,300.27,7,0.0,2101.89,1322.34,779.55,Returning,3
+2024-05-15,Widget Pro,London,Phone,Rep-12,200.02,3,10.0,540.05,293.94,246.10999999999996,New,2
+2024-05-15,Premium Bundle,Scotland,In-Store,Rep-03,355.16,4,20.0,1136.51,591.21,545.3,Returning,9
+2024-05-15,Accessory Pack,Midlands,Online,Rep-14,42.51,4,0.0,170.04,93.72,76.32,New,8
+2024-05-16,Starter Kit,South,Partner,Rep-13,57.47,3,0.0,172.41,93.36,79.05,Returning,7
+2024-05-16,Widget Basic,South,In-Store,Rep-13,85.94,2,5.0,163.29,66.76,96.52999999999999,Enterprise,7
+2024-05-16,Service Plan A,Scotland,Online,Rep-12,151.33,6,0.0,907.98,362.78,545.2,Enterprise,6
+2024-05-16,Premium Bundle,London,In-Store,Rep-10,371.19,7,10.0,2338.5,1118.86,1219.64,Returning,7
+2024-05-16,Premium Bundle,Midlands,In-Store,Rep-14,368.13,3,20.0,883.51,325.85,557.66,Returning,5
+2024-05-17,Widget Pro,South,In-Store,Rep-08,209.61,5,0.0,1048.05,535.01,513.04,Returning,9
+2024-05-17,Premium Bundle,Midlands,Phone,Rep-07,323.75,3,20.0,777.0,430.57,346.43,New,8
+2024-05-17,Widget Pro,Wales,Online,Rep-10,227.44,4,15.0,773.3,376.27,397.03,Returning,1
+2024-05-17,Widget Basic,London,In-Store,Rep-08,76.92,5,10.0,346.14,216.56,129.57999999999998,Returning,7
+2024-05-18,Service Plan B,London,Online,Rep-07,104.66,2,20.0,167.46,94.55,72.91000000000001,Returning,5
+2024-05-18,Widget Basic,London,Online,Rep-15,83.97,6,10.0,453.44,170.82,282.62,New,7
+2024-05-18,Premium Bundle,Midlands,Phone,Rep-09,386.92,5,0.0,1934.6,1165.99,768.6099999999999,Returning,8
+2024-05-19,Starter Kit,London,Partner,Rep-04,55.24,5,0.0,276.2,117.69,158.51,Returning,1
+2024-05-19,Service Plan A,South,Online,Rep-06,161.15,5,0.0,805.75,377.81,427.94,New,7
+2024-05-19,Starter Kit,London,Partner,Rep-12,54.94,3,5.0,156.58,71.49,85.09000000000002,New,9
+2024-05-19,Service Plan A,Scotland,Phone,Rep-13,151.44,2,0.0,302.88,111.61,191.26999999999998,New,2
+2024-05-20,Widget Pro,London,Online,Rep-07,197.42,2,20.0,315.87,111.37,204.5,New,7
+2024-05-20,Accessory Pack,South,Phone,Rep-12,40.0,3,0.0,120.0,54.3,65.7,Returning,5
+2024-05-20,Service Plan B,Scotland,Phone,Rep-08,101.71,3,0.0,305.13,156.19,148.94,Returning,5
+2024-05-20,Widget Pro,Wales,In-Store,Rep-14,180.99,6,20.0,868.75,465.73,403.02,Enterprise,8
+2024-05-20,Widget Basic,South,Online,Rep-10,82.24,8,10.0,592.13,296.41,295.71999999999997,New,10
+2024-05-21,Accessory Pack,London,Online,Rep-06,36.07,3,10.0,97.39,35.12,62.27,Returning,8
+2024-05-21,Accessory Pack,London,In-Store,Rep-11,35.68,1,0.0,35.68,15.37,20.310000000000002,New,8
+2024-05-21,Service Plan A,Wales,Phone,Rep-13,167.15,4,5.0,635.17,286.29,348.87999999999994,New,8
+2024-05-21,Service Plan A,Midlands,Online,Rep-10,131.3,2,15.0,223.21,100.06,123.15,Returning,2
+2024-05-21,Widget Pro,North,In-Store,Rep-05,190.02,3,0.0,570.06,294.03,276.03,New,5
+2024-05-21,Starter Kit,London,Phone,Rep-11,58.36,5,20.0,233.44,102.62,130.82,Returning,5
+2024-05-21,Accessory Pack,Scotland,Phone,Rep-14,35.48,5,10.0,159.66,85.15,74.50999999999999,New,5
+2024-05-21,Premium Bundle,Midlands,Phone,Rep-15,306.4,4,5.0,1164.32,747.09,417.2299999999999,Returning,6
+2024-05-22,Starter Kit,South,Online,Rep-12,55.29,4,10.0,199.04,109.18,89.85999999999999,Returning,8
+2024-05-22,Accessory Pack,London,In-Store,Rep-08,41.65,3,0.0,124.95,76.67,48.28,Returning,5
+2024-05-22,Widget Basic,Wales,In-Store,Rep-06,70.73,2,0.0,141.46,53.0,88.46000000000001,Returning,2
+2024-05-22,Widget Basic,Midlands,Online,Rep-11,87.28,6,5.0,497.5,243.37,254.13,Returning,5
+2024-05-23,Widget Pro,South,Online,Rep-09,189.13,7,0.0,1323.91,664.93,658.9800000000001,New,9
+2024-05-23,Accessory Pack,North,In-Store,Rep-14,42.82,5,15.0,181.98,100.89,81.08999999999999,New,1
+2024-05-23,Widget Basic,South,Partner,Rep-01,87.93,4,10.0,316.55,152.31,164.24,Returning,4
+2024-05-23,Service Plan A,North,Phone,Rep-07,164.47,5,10.0,740.12,380.09,360.03000000000003,Returning,7
+2024-05-23,Service Plan B,North,In-Store,Rep-05,98.05,5,0.0,490.25,223.63,266.62,Returning,1
+2024-05-24,Service Plan A,South,In-Store,Rep-09,138.06,2,0.0,276.12,132.39,143.73000000000002,New,1
+2024-05-24,Service Plan A,Midlands,In-Store,Rep-05,165.0,3,0.0,495.0,207.28,287.72,Returning,8
+2024-05-24,Widget Basic,Midlands,Online,Rep-04,70.17,4,0.0,280.68,109.59,171.09,Returning,4
+2024-05-24,Premium Bundle,London,In-Store,Rep-08,388.68,3,5.0,1107.74,438.65,669.09,Enterprise,8
+2024-05-24,Service Plan B,North,Online,Rep-14,89.49,5,0.0,447.45,275.29,172.15999999999997,Enterprise,6
+2024-05-25,Starter Kit,Scotland,Online,Rep-09,50.76,3,0.0,152.28,59.72,92.56,Returning,1
+2024-05-25,Premium Bundle,South,Online,Rep-06,357.29,1,0.0,357.29,156.41,200.88000000000002,New,8
+2024-05-25,Widget Basic,North,Online,Rep-03,86.87,4,0.0,347.48,207.83,139.65,New,9
+2024-05-25,Widget Basic,Midlands,In-Store,Rep-01,73.34,3,0.0,220.02,112.98,107.04,New,8
+2024-05-25,Widget Pro,Midlands,Phone,Rep-14,196.43,4,15.0,667.86,320.82,347.04,Enterprise,8
+2024-05-26,Widget Pro,North,Partner,Rep-05,174.26,4,15.0,592.48,334.1,258.38,Enterprise,10
+2024-05-26,Accessory Pack,Midlands,Phone,Rep-15,43.05,3,0.0,129.15,65.54,63.61,Returning,8
+2024-05-26,Premium Bundle,North,Partner,Rep-04,344.29,6,0.0,2065.74,883.71,1182.0299999999997,Returning,7
+2024-05-26,Widget Basic,North,In-Store,Rep-04,82.37,2,0.0,164.74,81.93,82.81,Returning,1
+2024-05-26,Widget Basic,Scotland,Online,Rep-07,72.14,2,5.0,137.07,54.59,82.47999999999999,Enterprise,2
+2024-05-26,Premium Bundle,Wales,Online,Rep-12,333.53,4,20.0,1067.3,553.46,513.8399999999999,New,5
+2024-05-26,Service Plan A,London,In-Store,Rep-04,169.09,9,0.0,1521.81,793.67,728.14,New,1
+2024-05-27,Widget Basic,London,Online,Rep-09,90.3,5,5.0,428.92,221.12,207.8,New,6
+2024-05-27,Service Plan B,North,In-Store,Rep-14,90.2,6,20.0,432.96,259.85,173.10999999999996,Returning,4
+2024-05-27,Premium Bundle,South,Online,Rep-09,361.45,4,0.0,1445.8,530.79,915.01,New,2
+2024-05-27,Widget Basic,Midlands,Online,Rep-08,72.18,4,15.0,245.41,158.53,86.88,Returning,4
+2024-05-27,Widget Basic,Wales,Online,Rep-05,89.69,4,20.0,287.01,121.1,165.91,Returning,3
+2024-05-27,Widget Pro,North,Online,Rep-02,176.7,4,20.0,565.44,322.91,242.53000000000003,Returning,2
+2024-05-29,Premium Bundle,Midlands,Online,Rep-15,315.56,7,0.0,2208.92,1232.52,976.4000000000001,New,6
+2024-05-29,Premium Bundle,Wales,In-Store,Rep-09,385.16,3,20.0,924.38,457.83,466.55,New,6
+2024-05-29,Service Plan B,Midlands,Online,Rep-12,113.65,6,10.0,613.71,342.76,270.95000000000005,Returning,1
+2024-05-29,Premium Bundle,North,Phone,Rep-03,297.47,7,5.0,1978.18,771.19,1206.99,Enterprise,2
+2024-05-29,Service Plan A,South,Phone,Rep-12,132.91,7,5.0,883.85,472.23,411.62,Returning,6
+2024-05-30,Widget Basic,London,In-Store,Rep-14,73.57,4,0.0,294.28,140.72,153.55999999999997,Returning,5
+2024-05-30,Starter Kit,South,Partner,Rep-11,51.18,4,0.0,204.72,80.7,124.02,New,9
+2024-05-30,Service Plan A,London,Online,Rep-10,168.44,6,10.0,909.58,352.19,557.3900000000001,Returning,7
+2024-05-30,Service Plan A,South,In-Store,Rep-11,166.38,5,0.0,831.9,495.66,336.23999999999995,Returning,4
+2024-05-30,Service Plan B,Scotland,Online,Rep-03,109.17,3,0.0,327.51,191.78,135.73,Returning,3
+2024-05-30,Starter Kit,South,Phone,Rep-14,62.62,4,0.0,250.48,147.22,103.25999999999999,Returning,5
+2024-05-30,Widget Pro,London,Phone,Rep-03,176.66,5,0.0,883.3,365.8,517.5,Returning,4
+2024-05-30,Service Plan B,Wales,Online,Rep-12,92.7,3,20.0,222.48,119.6,102.88,Returning,9
+2024-05-31,Widget Basic,London,Partner,Rep-09,68.02,2,0.0,136.04,69.99,66.05,New,1
+2024-05-31,Widget Pro,South,Phone,Rep-13,191.06,7,20.0,1069.94,693.28,376.6600000000001,New,1
+2024-05-31,Starter Kit,North,Partner,Rep-14,63.81,3,15.0,162.72,81.37,81.35,Returning,7
+2024-05-31,Widget Pro,North,Online,Rep-12,190.86,2,5.0,362.63,233.66,128.97,Returning,7
+2024-05-31,Starter Kit,London,Online,Rep-14,51.01,3,0.0,153.03,68.13,84.9,Returning,10
+2024-06-01,Widget Basic,Midlands,Online,Rep-04,89.22,5,20.0,356.88,133.22,223.66,Enterprise,7
+2024-06-01,Widget Basic,London,Phone,Rep-07,81.94,3,0.0,245.82,136.41,109.41,New,8
+2024-06-01,Widget Basic,London,In-Store,Rep-12,70.3,7,0.0,492.1,172.87,319.23,Enterprise,10
+2024-06-01,Service Plan B,Midlands,In-Store,Rep-03,106.63,2,15.0,181.27,73.09,108.18,Enterprise,8
+2024-06-01,Service Plan B,North,Online,Rep-13,95.57,3,15.0,243.7,149.63,94.07,New,2
+2024-06-01,Service Plan A,Midlands,Online,Rep-05,131.28,7,10.0,827.06,514.45,312.6099999999999,New,3
+2024-06-01,Widget Basic,Midlands,Partner,Rep-01,73.7,2,20.0,117.92,54.57,63.35,Returning,6
+2024-06-02,Service Plan B,London,Online,Rep-15,100.7,3,5.0,287.0,174.58,112.41999999999999,Returning,2
+2024-06-02,Premium Bundle,Wales,Partner,Rep-12,380.86,2,5.0,723.63,366.86,356.77,Enterprise,2
+2024-06-02,Widget Basic,London,In-Store,Rep-07,85.78,2,15.0,145.83,68.59,77.24000000000001,Returning,4
+2024-06-02,Widget Basic,London,Online,Rep-08,87.38,3,10.0,235.93,89.46,146.47000000000003,New,7
+2024-06-02,Service Plan A,South,Phone,Rep-08,148.3,4,0.0,593.2,244.77,348.43000000000006,Enterprise,6
+2024-06-02,Service Plan A,London,Online,Rep-14,155.49,6,15.0,793.0,449.57,343.43,Returning,6
+2024-06-03,Service Plan B,Scotland,Online,Rep-12,89.77,3,0.0,269.31,145.33,123.97999999999999,New,9
+2024-06-03,Starter Kit,South,Online,Rep-01,52.66,2,15.0,89.52,37.73,51.79,Returning,8
+2024-06-03,Accessory Pack,Wales,Partner,Rep-08,41.99,5,0.0,209.95,97.38,112.57,New,8
+2024-06-03,Widget Basic,Wales,Online,Rep-08,81.77,4,10.0,294.37,170.79,123.58000000000001,Enterprise,10
+2024-06-03,Premium Bundle,London,Online,Rep-03,369.04,11,0.0,4059.44,1502.9,2556.54,New,4
+2024-06-03,Accessory Pack,London,In-Store,Rep-09,42.03,4,0.0,168.12,83.2,84.92,Enterprise,5
+2024-06-03,Premium Bundle,North,Online,Rep-10,320.17,5,20.0,1280.68,613.64,667.0400000000001,Returning,7
+2024-06-03,Starter Kit,North,Online,Rep-11,65.77,4,10.0,236.77,137.35,99.42000000000002,Returning,6
+2024-06-04,Service Plan A,South,Phone,Rep-03,135.54,6,0.0,813.24,454.59,358.65000000000003,New,9
+2024-06-04,Service Plan A,South,In-Store,Rep-08,135.91,5,5.0,645.57,419.03,226.54000000000008,New,1
+2024-06-04,Widget Basic,Wales,Online,Rep-08,83.54,4,0.0,334.16,173.52,160.64000000000001,New,8
+2024-06-04,Widget Basic,Scotland,In-Store,Rep-15,90.78,3,20.0,217.87,139.37,78.5,Returning,10
+2024-06-05,Widget Basic,North,Online,Rep-15,83.84,7,15.0,498.85,231.99,266.86,Returning,4
+2024-06-05,Accessory Pack,London,Partner,Rep-06,42.16,4,0.0,168.64,96.32,72.32,Returning,10
+2024-06-06,Widget Pro,Midlands,Online,Rep-13,191.49,4,15.0,651.07,356.26,294.81000000000006,Returning,8
+2024-06-06,Premium Bundle,Midlands,In-Store,Rep-07,381.37,3,0.0,1144.11,682.09,462.01999999999987,Returning,3
+2024-06-06,Service Plan A,Scotland,Online,Rep-06,151.24,5,5.0,718.39,315.96,402.43,New,9
+2024-06-06,Starter Kit,London,Online,Rep-06,52.01,2,5.0,98.82,62.89,35.92999999999999,Returning,10
+2024-06-07,Service Plan A,Midlands,In-Store,Rep-10,137.22,2,5.0,260.72,169.17,91.55000000000004,New,8
+2024-06-07,Premium Bundle,South,Partner,Rep-09,299.25,3,10.0,807.98,365.45,442.53000000000003,Enterprise,4
+2024-06-07,Service Plan A,North,Online,Rep-07,150.79,2,0.0,301.58,180.84,120.73999999999998,New,8
+2024-06-07,Starter Kit,London,Online,Rep-01,62.91,4,10.0,226.48,83.64,142.83999999999997,Returning,5
+2024-06-07,Accessory Pack,North,Phone,Rep-12,41.69,5,5.0,198.03,112.16,85.87,Returning,8
+2024-06-07,Widget Pro,South,Online,Rep-14,211.1,5,0.0,1055.5,618.33,437.16999999999996,Returning,1
+2024-06-07,Starter Kit,North,In-Store,Rep-01,63.66,4,15.0,216.44,108.41,108.03,Returning,9
+2024-06-08,Service Plan A,Midlands,Partner,Rep-12,171.13,4,10.0,616.07,318.21,297.86000000000007,Enterprise,5
+2024-06-08,Service Plan A,Midlands,Online,Rep-01,152.76,3,20.0,366.62,228.56,138.06,Enterprise,1
+2024-06-09,Widget Pro,Midlands,Phone,Rep-11,180.0,3,5.0,513.0,270.7,242.3,Returning,7
+2024-06-09,Service Plan A,Wales,Online,Rep-15,163.12,8,20.0,1043.97,406.34,637.6300000000001,Returning,7
+2024-06-09,Premium Bundle,North,Online,Rep-06,375.49,4,0.0,1501.96,871.27,630.69,New,7
+2024-06-09,Service Plan B,London,Partner,Rep-09,106.5,4,5.0,404.7,197.2,207.5,Returning,10
+2024-06-10,Widget Basic,London,Online,Rep-07,87.75,6,10.0,473.85,241.98,231.87000000000003,Returning,2
+2024-06-10,Service Plan A,North,Online,Rep-01,144.1,4,10.0,518.76,245.83,272.92999999999995,Enterprise,10
+2024-06-10,Service Plan B,London,Online,Rep-07,87.44,3,0.0,262.32,127.48,134.83999999999997,Enterprise,5
+2024-06-10,Starter Kit,North,Online,Rep-08,58.39,7,0.0,408.73,235.59,173.14000000000001,Enterprise,6
+2024-06-10,Premium Bundle,Midlands,Phone,Rep-03,338.32,4,5.0,1285.62,689.46,596.1599999999999,Returning,1
+2024-06-10,Premium Bundle,Scotland,Phone,Rep-01,376.6,5,0.0,1883.0,1162.01,720.99,New,9
+2024-06-11,Premium Bundle,North,In-Store,Rep-10,360.91,4,0.0,1443.64,758.63,685.0100000000001,Enterprise,7
+2024-06-11,Service Plan A,Scotland,Online,Rep-07,138.08,3,0.0,414.24,256.55,157.69,New,5
+2024-06-11,Service Plan B,London,In-Store,Rep-05,112.76,2,0.0,225.52,85.96,139.56,New,7
+2024-06-11,Accessory Pack,Wales,Online,Rep-04,41.52,2,5.0,78.89,40.29,38.6,Enterprise,6
+2024-06-11,Premium Bundle,South,Phone,Rep-02,376.28,3,10.0,1015.96,620.34,395.62,Returning,8
+2024-06-12,Widget Pro,North,Online,Rep-11,196.25,3,0.0,588.75,219.49,369.26,Returning,3
+2024-06-12,Service Plan A,London,Online,Rep-10,167.33,3,0.0,501.99,308.85,193.14,New,1
+2024-06-12,Service Plan A,Scotland,Online,Rep-13,162.21,3,0.0,486.63,242.21,244.42,Returning,8
+2024-06-12,Service Plan A,North,Online,Rep-12,143.29,3,0.0,429.87,237.07,192.8,New,4
+2024-06-13,Premium Bundle,London,Online,Rep-06,371.68,3,0.0,1115.04,526.97,588.0699999999999,New,5
+2024-06-13,Widget Pro,Wales,Online,Rep-07,218.77,1,15.0,185.95,109.89,76.05999999999999,Returning,4
+2024-06-13,Starter Kit,North,Phone,Rep-08,57.13,2,20.0,91.41,57.29,34.12,Returning,9
+2024-06-13,Accessory Pack,Wales,Phone,Rep-09,43.01,4,15.0,146.23,69.82,76.41,New,6
+2024-06-14,Widget Pro,Wales,In-Store,Rep-03,210.17,3,0.0,630.51,304.14,326.37,Returning,7
+2024-06-14,Starter Kit,Wales,Partner,Rep-12,57.81,4,15.0,196.55,123.33,73.22000000000001,Enterprise,5
+2024-06-14,Premium Bundle,North,Phone,Rep-04,380.24,6,0.0,2281.44,1439.89,841.55,Returning,4
+2024-06-14,Service Plan A,Midlands,Online,Rep-08,133.85,5,10.0,602.33,276.78,325.55000000000007,New,4
+2024-06-14,Premium Bundle,North,Partner,Rep-13,313.23,6,0.0,1879.38,799.41,1079.9700000000003,New,5
+2024-06-14,Accessory Pack,North,Phone,Rep-04,35.83,5,0.0,179.15,99.46,79.69000000000001,Returning,2
+2024-06-14,Widget Pro,London,In-Store,Rep-11,219.47,1,0.0,219.47,103.51,115.96,New,7
+2024-06-15,Service Plan B,London,In-Store,Rep-13,84.24,6,15.0,429.62,206.52,223.1,Enterprise,2
+2024-06-15,Widget Basic,North,In-Store,Rep-07,90.83,4,0.0,363.32,171.8,191.51999999999998,Enterprise,3
+2024-06-15,Premium Bundle,Scotland,In-Store,Rep-05,386.71,2,20.0,618.74,381.2,237.54000000000002,New,8
+2024-06-15,Service Plan A,South,Partner,Rep-10,169.99,4,0.0,679.96,357.45,322.51000000000005,Enterprise,3
+2024-06-15,Premium Bundle,South,Partner,Rep-01,319.16,7,15.0,1899.0,1014.55,884.45,Enterprise,4
+2024-06-16,Service Plan A,Midlands,Online,Rep-05,155.78,2,0.0,311.56,180.43,131.13,Enterprise,6
+2024-06-16,Widget Basic,South,In-Store,Rep-07,70.63,3,15.0,180.11,79.22,100.89000000000001,Returning,6
+2024-06-16,Premium Bundle,London,Online,Rep-14,315.43,4,5.0,1198.63,685.88,512.7500000000001,Returning,8
+2024-06-16,Premium Bundle,North,In-Store,Rep-05,377.83,3,20.0,906.79,418.09,488.7,New,9
+2024-06-16,Service Plan A,South,Partner,Rep-03,159.83,2,0.0,319.66,157.75,161.91000000000003,New,1
+2024-06-16,Service Plan B,North,Partner,Rep-03,94.16,5,0.0,470.8,224.07,246.73000000000002,Returning,2
+2024-06-16,Service Plan B,London,Phone,Rep-12,92.47,2,20.0,147.95,87.37,60.579999999999984,Enterprise,4
+2024-06-17,Accessory Pack,Midlands,In-Store,Rep-15,38.73,2,0.0,77.46,37.23,40.23,Returning,8
+2024-06-17,Accessory Pack,London,Partner,Rep-01,43.34,3,15.0,110.52,64.17,46.349999999999994,New,8
+2024-06-17,Widget Pro,London,Phone,Rep-03,200.94,4,0.0,803.76,348.9,454.86,New,2
+2024-06-17,Widget Basic,Scotland,Online,Rep-02,74.13,3,20.0,177.91,65.42,112.49,New,3
+2024-06-17,Accessory Pack,Wales,In-Store,Rep-02,37.09,5,0.0,185.45,115.55,69.89999999999999,Returning,5
+2024-06-18,Widget Basic,London,In-Store,Rep-13,72.43,2,10.0,130.37,48.08,82.29,Returning,10
+2024-06-18,Widget Pro,Midlands,Partner,Rep-15,200.02,7,0.0,1400.14,829.3,570.8400000000001,New,10
+2024-06-18,Widget Basic,Midlands,Phone,Rep-09,88.1,3,0.0,264.3,111.92,152.38,Returning,9
+2024-06-18,Service Plan B,North,In-Store,Rep-04,85.69,4,15.0,291.35,136.06,155.29000000000002,New,1
+2024-06-19,Widget Pro,South,Partner,Rep-08,203.7,7,5.0,1354.6,689.2,665.3999999999999,Enterprise,7
+2024-06-19,Starter Kit,Midlands,In-Store,Rep-12,67.69,5,20.0,270.76,130.6,140.16,Returning,9
+2024-06-20,Widget Basic,London,Online,Rep-15,85.48,3,15.0,217.97,130.36,87.60999999999999,Returning,8
+2024-06-20,Accessory Pack,North,Online,Rep-04,44.15,5,0.0,220.75,93.76,126.99,New,3
+2024-06-20,Widget Pro,Wales,Partner,Rep-14,193.15,3,0.0,579.45,300.51,278.94000000000005,New,4
+2024-06-21,Widget Basic,Midlands,Partner,Rep-15,90.07,4,0.0,360.28,221.48,138.79999999999998,New,5
+2024-06-21,Widget Pro,South,Partner,Rep-09,210.36,4,15.0,715.22,278.46,436.76000000000005,Returning,8
+2024-06-21,Widget Pro,London,Partner,Rep-14,194.52,4,20.0,622.46,379.55,242.91000000000003,Returning,3
+2024-06-21,Accessory Pack,Scotland,Phone,Rep-05,43.54,4,5.0,165.45,106.78,58.66999999999999,New,9
+2024-06-21,Premium Bundle,London,Partner,Rep-09,374.5,2,15.0,636.65,397.4,239.25,Enterprise,1
+2024-06-22,Widget Pro,Midlands,In-Store,Rep-05,213.02,1,0.0,213.02,138.13,74.89000000000001,New,4
+2024-06-22,Widget Basic,London,Online,Rep-14,79.57,5,20.0,318.28,197.66,120.61999999999998,Returning,9
+2024-06-22,Starter Kit,Wales,Online,Rep-09,66.44,3,0.0,199.32,85.45,113.86999999999999,Enterprise,3
+2024-06-23,Service Plan B,North,Partner,Rep-11,103.68,4,0.0,414.72,214.51,200.21000000000004,Returning,10
+2024-06-23,Premium Bundle,South,Phone,Rep-15,330.92,4,15.0,1125.13,654.1,471.0300000000001,Returning,6
+2024-06-23,Widget Pro,Scotland,Online,Rep-06,206.6,4,20.0,661.12,352.0,309.12,New,9
+2024-06-23,Widget Basic,South,In-Store,Rep-13,82.35,4,15.0,279.99,101.16,178.83,Returning,4
+2024-06-23,Service Plan B,Wales,In-Store,Rep-10,96.15,1,0.0,96.15,41.05,55.10000000000001,Returning,2
+2024-06-23,Premium Bundle,Midlands,Partner,Rep-08,373.73,5,5.0,1775.22,952.93,822.2900000000001,Enterprise,7
+2024-06-23,Widget Pro,North,Online,Rep-14,209.2,6,15.0,1066.92,642.52,424.4000000000001,Enterprise,4
+2024-06-23,Accessory Pack,Wales,Phone,Rep-12,37.21,5,20.0,148.84,67.76,81.08,New,10
+2024-06-23,Widget Pro,London,Partner,Rep-03,207.8,5,15.0,883.15,364.62,518.53,New,1
+2024-06-24,Widget Basic,London,Online,Rep-11,67.84,4,20.0,217.09,129.12,87.97,Enterprise,10
+2024-06-24,Starter Kit,North,In-Store,Rep-09,67.27,3,0.0,201.81,97.92,103.89,Enterprise,3
+2024-06-24,Widget Pro,North,Online,Rep-11,201.99,4,15.0,686.77,344.52,342.25,Returning,7
+2024-06-24,Widget Pro,Midlands,Online,Rep-03,169.68,4,10.0,610.85,303.64,307.21000000000004,Enterprise,5
+2024-06-24,Widget Basic,South,Phone,Rep-14,76.93,3,0.0,230.79,142.82,87.97,Returning,2
+2024-06-24,Widget Basic,Midlands,Online,Rep-09,80.86,8,0.0,646.88,409.19,237.69,Enterprise,3
+2024-06-24,Starter Kit,Midlands,In-Store,Rep-10,55.64,2,0.0,111.28,40.25,71.03,New,10
+2024-06-24,Widget Basic,Midlands,Phone,Rep-12,85.46,5,0.0,427.3,169.49,257.81,New,3
+2024-06-24,Widget Basic,Wales,Partner,Rep-12,78.91,3,0.0,236.73,120.11,116.61999999999999,Returning,8
+2024-06-25,Widget Pro,Wales,Online,Rep-06,188.56,4,20.0,603.39,293.54,309.84999999999997,Returning,2
+2024-06-25,Premium Bundle,London,Phone,Rep-12,300.97,5,20.0,1203.88,540.6,663.2800000000001,New,6
+2024-06-25,Accessory Pack,Wales,Online,Rep-14,38.74,4,0.0,154.96,95.69,59.27000000000001,Returning,8
+2024-06-25,Premium Bundle,Midlands,Partner,Rep-02,392.19,2,15.0,666.72,386.27,280.45000000000005,New,8
+2024-06-25,Accessory Pack,Scotland,In-Store,Rep-06,37.27,3,0.0,111.81,45.7,66.11,Returning,3
+2024-06-25,Widget Pro,Wales,Phone,Rep-08,189.34,4,0.0,757.36,465.28,292.08000000000004,Returning,2
+2024-06-25,Premium Bundle,Midlands,Online,Rep-15,311.51,4,0.0,1246.04,446.03,800.01,Returning,7
+2024-06-25,Service Plan B,Scotland,In-Store,Rep-15,103.89,6,10.0,561.01,263.21,297.8,New,3
+2024-06-26,Premium Bundle,London,In-Store,Rep-12,334.0,7,0.0,2338.0,1199.11,1138.89,New,9
+2024-06-26,Widget Basic,Wales,Partner,Rep-09,78.73,2,10.0,141.71,85.66,56.05000000000001,Returning,1
+2024-06-26,Premium Bundle,North,Partner,Rep-13,349.53,3,0.0,1048.59,489.99,558.5999999999999,New,9
+2024-06-27,Accessory Pack,Midlands,Online,Rep-15,44.45,5,5.0,211.14,74.35,136.79,Returning,9
+2024-06-27,Starter Kit,Midlands,In-Store,Rep-09,61.56,2,10.0,110.81,55.25,55.56,New,4
+2024-06-27,Service Plan A,Wales,In-Store,Rep-07,161.91,3,0.0,485.73,194.41,291.32000000000005,Enterprise,1
+2024-06-28,Premium Bundle,Midlands,Partner,Rep-15,332.5,2,5.0,631.75,285.18,346.57,Returning,1
+2024-06-28,Premium Bundle,London,Online,Rep-15,335.53,5,5.0,1593.77,706.71,887.06,New,10
+2024-06-28,Starter Kit,Midlands,Online,Rep-15,63.69,4,0.0,254.76,113.87,140.89,New,8
+2024-06-28,Service Plan B,Midlands,Partner,Rep-12,104.45,3,0.0,313.35,116.41,196.94000000000003,New,2
+2024-06-29,Widget Pro,South,Online,Rep-11,175.53,2,10.0,315.95,124.28,191.67,Enterprise,3
+2024-06-29,Service Plan A,Midlands,Online,Rep-07,132.46,3,0.0,397.38,231.96,165.42,Returning,4
+2024-06-29,Accessory Pack,North,Partner,Rep-03,40.61,4,0.0,162.44,76.11,86.33,Enterprise,10
+2024-06-29,Service Plan B,South,Partner,Rep-15,87.58,5,0.0,437.9,177.79,260.11,Returning,5
+2024-06-29,Accessory Pack,Wales,Phone,Rep-05,40.34,2,0.0,80.68,36.24,44.440000000000005,Enterprise,8
+2024-06-29,Service Plan A,Scotland,In-Store,Rep-13,141.75,4,0.0,567.0,302.95,264.05,Returning,1
+2024-06-30,Accessory Pack,South,Online,Rep-03,41.45,4,5.0,157.51,96.49,61.019999999999996,Enterprise,8
+2024-06-30,Widget Basic,Midlands,Partner,Rep-11,89.79,5,0.0,448.95,275.09,173.86,Enterprise,3
+2024-06-30,Service Plan A,Scotland,Partner,Rep-04,166.44,5,10.0,748.98,462.91,286.07,New,4
+2024-06-30,Starter Kit,London,Partner,Rep-10,55.33,6,0.0,331.98,165.69,166.29000000000002,New,1
+2024-06-30,Widget Pro,London,Partner,Rep-10,228.55,5,15.0,971.34,349.35,621.99,New,9
+2024-06-30,Service Plan A,Midlands,In-Store,Rep-13,128.56,3,5.0,366.4,146.95,219.45,Returning,9
+2024-06-30,Premium Bundle,North,Online,Rep-09,314.76,7,5.0,2093.15,1247.65,845.5,Enterprise,7
+2024-07-01,Widget Pro,Midlands,In-Store,Rep-07,191.94,4,0.0,767.76,374.2,393.56,New,5
+2024-07-01,Widget Basic,North,Online,Rep-14,79.64,4,10.0,286.7,185.16,101.53999999999999,Enterprise,5
+2024-07-01,Service Plan A,Scotland,In-Store,Rep-10,136.71,5,10.0,615.2,310.39,304.81000000000006,Returning,2
+2024-07-01,Service Plan A,Wales,Phone,Rep-14,131.03,2,15.0,222.75,110.72,112.03,Returning,8
+2024-07-01,Service Plan A,Wales,Phone,Rep-14,170.26,2,0.0,340.52,200.6,139.92,New,5
+2024-07-01,Widget Pro,North,In-Store,Rep-02,182.67,6,0.0,1096.02,529.7,566.3199999999999,Enterprise,8
+2024-07-01,Widget Pro,Midlands,Partner,Rep-12,175.9,1,5.0,167.1,58.79,108.31,Returning,3
+2024-07-01,Service Plan A,Scotland,Phone,Rep-04,138.44,3,0.0,415.32,253.05,162.26999999999998,Returning,3
+2024-07-01,Widget Pro,Midlands,Online,Rep-12,189.16,5,15.0,803.93,361.21,442.71999999999997,Returning,8
+2024-07-01,Starter Kit,South,In-Store,Rep-02,60.19,3,15.0,153.48,94.21,59.269999999999996,New,1
+2024-07-01,Service Plan A,London,Phone,Rep-07,139.76,4,0.0,559.04,209.74,349.29999999999995,New,2
+2024-07-02,Service Plan B,Wales,Online,Rep-02,109.63,4,0.0,438.52,211.77,226.74999999999997,Enterprise,1
+2024-07-02,Premium Bundle,South,Partner,Rep-10,314.71,6,15.0,1605.02,739.9,865.12,Enterprise,9
+2024-07-02,Service Plan A,London,In-Store,Rep-05,145.97,5,15.0,620.37,325.2,295.17,New,8
+2024-07-02,Starter Kit,Midlands,Online,Rep-13,58.48,1,5.0,55.56,35.44,20.120000000000005,Returning,7
+2024-07-02,Widget Basic,London,In-Store,Rep-07,76.45,8,15.0,519.86,282.5,237.36,Enterprise,7
+2024-07-02,Widget Pro,North,Online,Rep-10,190.61,1,0.0,190.61,120.17,70.44000000000001,Enterprise,8
+2024-07-03,Service Plan A,Wales,In-Store,Rep-13,144.07,4,10.0,518.65,252.33,266.31999999999994,New,6
+2024-07-03,Premium Bundle,London,In-Store,Rep-08,313.29,4,15.0,1065.19,392.47,672.72,Enterprise,6
+2024-07-03,Accessory Pack,South,In-Store,Rep-14,42.46,3,15.0,108.27,69.26,39.00999999999999,New,8
+2024-07-03,Service Plan A,South,Partner,Rep-08,128.8,3,0.0,386.4,199.25,187.14999999999998,New,2
+2024-07-03,Service Plan B,Midlands,Online,Rep-02,86.2,3,0.0,258.6,123.18,135.42000000000002,Returning,3
+2024-07-03,Service Plan A,Wales,Partner,Rep-13,140.11,5,10.0,630.5,246.42,384.08000000000004,Returning,6
+2024-07-03,Premium Bundle,Wales,In-Store,Rep-11,364.49,4,0.0,1457.96,783.89,674.07,Enterprise,1
+2024-07-03,Starter Kit,North,Partner,Rep-01,53.84,3,15.0,137.29,71.34,65.94999999999999,Returning,2
+2024-07-03,Widget Pro,South,Online,Rep-10,170.14,5,5.0,808.16,520.83,287.3299999999999,Enterprise,10
+2024-07-04,Accessory Pack,North,Phone,Rep-05,40.22,4,5.0,152.84,85.86,66.98,New,1
+2024-07-04,Service Plan B,Wales,Online,Rep-03,107.96,5,0.0,539.8,346.2,193.59999999999997,Enterprise,8
+2024-07-04,Widget Basic,South,Phone,Rep-10,90.13,8,0.0,721.04,264.23,456.80999999999995,Enterprise,3
+2024-07-05,Widget Basic,South,In-Store,Rep-04,71.8,1,0.0,71.8,31.88,39.92,Enterprise,1
+2024-07-05,Premium Bundle,Wales,Online,Rep-03,369.1,4,0.0,1476.4,774.17,702.2300000000001,New,9
+2024-07-05,Service Plan B,South,Online,Rep-13,94.89,5,20.0,379.56,159.27,220.29,New,1
+2024-07-06,Widget Pro,Midlands,Online,Rep-06,193.39,2,20.0,309.42,151.63,157.79000000000002,New,4
+2024-07-06,Widget Pro,North,Partner,Rep-10,207.57,3,15.0,529.3,220.35,308.94999999999993,Returning,2
+2024-07-06,Service Plan B,London,Phone,Rep-02,106.69,4,0.0,426.76,152.05,274.71,New,5
+2024-07-06,Starter Kit,South,Online,Rep-04,56.3,3,20.0,135.12,86.9,48.22,Returning,8
+2024-07-07,Widget Basic,South,Online,Rep-03,78.18,4,0.0,312.72,129.35,183.37000000000003,Returning,7
+2024-07-07,Premium Bundle,Wales,In-Store,Rep-04,382.14,5,10.0,1719.63,890.04,829.5900000000001,Returning,2
+2024-07-07,Widget Basic,Wales,Online,Rep-01,71.68,2,10.0,129.02,63.83,65.19000000000001,Returning,3
+2024-07-07,Starter Kit,London,Phone,Rep-15,67.14,4,15.0,228.28,122.87,105.41,Enterprise,7
+2024-07-07,Widget Basic,South,Online,Rep-05,77.38,3,15.0,197.32,115.13,82.19,Enterprise,10
+2024-07-07,Premium Bundle,South,Online,Rep-13,340.44,4,5.0,1293.67,620.34,673.33,Returning,5
+2024-07-07,Widget Basic,London,Phone,Rep-01,88.0,6,20.0,422.4,270.15,152.25,Enterprise,10
+2024-07-07,Widget Pro,Midlands,Partner,Rep-14,214.35,7,20.0,1200.36,579.97,620.3899999999999,New,7
+2024-07-08,Accessory Pack,Midlands,Online,Rep-12,43.94,2,10.0,79.09,38.22,40.870000000000005,New,10
+2024-07-08,Accessory Pack,South,Partner,Rep-07,43.59,4,0.0,174.36,108.8,65.56000000000002,Returning,8
+2024-07-08,Accessory Pack,South,In-Store,Rep-04,40.86,6,10.0,220.64,95.21,125.42999999999999,Returning,3
+2024-07-08,Widget Basic,Midlands,Partner,Rep-13,83.34,7,0.0,583.38,287.8,295.58,Returning,4
+2024-07-08,Widget Basic,Wales,Online,Rep-03,73.41,4,0.0,293.64,119.44,174.2,New,4
+2024-07-08,Starter Kit,Scotland,Partner,Rep-03,52.44,3,5.0,149.45,84.28,65.16999999999999,New,6
+2024-07-08,Service Plan A,North,Partner,Rep-02,160.08,4,15.0,544.27,342.57,201.7,New,2
+2024-07-08,Accessory Pack,London,Phone,Rep-03,38.01,4,0.0,152.04,79.48,72.55999999999999,Returning,10
+2024-07-09,Service Plan B,London,Partner,Rep-12,113.16,6,5.0,645.01,396.73,248.27999999999997,New,3
+2024-07-09,Service Plan A,London,Online,Rep-11,136.7,3,0.0,410.1,189.59,220.51000000000002,Returning,4
+2024-07-09,Service Plan A,London,Online,Rep-09,139.53,4,0.0,558.12,211.03,347.09000000000003,Enterprise,3
+2024-07-09,Widget Pro,North,Online,Rep-07,209.55,4,20.0,670.56,428.97,241.58999999999992,Returning,8
+2024-07-09,Widget Basic,South,Partner,Rep-07,73.4,4,5.0,278.92,160.17,118.75000000000003,New,4
+2024-07-10,Starter Kit,South,Online,Rep-06,67.74,6,15.0,345.47,187.38,158.09000000000003,New,4
+2024-07-10,Widget Pro,London,In-Store,Rep-12,228.07,4,15.0,775.44,275.83,499.61000000000007,New,6
+2024-07-11,Widget Pro,Scotland,In-Store,Rep-13,187.49,3,20.0,449.98,182.22,267.76,Returning,10
+2024-07-11,Widget Pro,South,Phone,Rep-14,209.24,5,0.0,1046.2,663.37,382.83000000000004,Returning,6
+2024-07-11,Service Plan A,South,Online,Rep-10,163.09,4,15.0,554.51,248.59,305.91999999999996,Returning,3
+2024-07-11,Service Plan A,North,Phone,Rep-02,169.35,5,0.0,846.75,336.31,510.44,New,3
+2024-07-11,Widget Pro,South,Partner,Rep-10,172.48,4,20.0,551.94,276.94,275.00000000000006,Returning,2
+2024-07-11,Widget Basic,Midlands,Partner,Rep-10,88.52,4,10.0,318.67,166.16,152.51000000000002,Returning,1
+2024-07-11,Starter Kit,Midlands,Online,Rep-09,59.9,3,10.0,161.73,94.68,67.04999999999998,New,2
+2024-07-11,Widget Basic,Scotland,In-Store,Rep-06,85.82,3,10.0,231.71,109.15,122.56,New,2
+2024-07-11,Service Plan A,Scotland,Online,Rep-04,167.38,5,0.0,836.9,401.11,435.78999999999996,Returning,10
+2024-07-11,Premium Bundle,London,In-Store,Rep-07,325.21,1,15.0,276.43,140.04,136.39000000000001,Returning,6
+2024-07-12,Widget Basic,London,In-Store,Rep-01,75.12,7,0.0,525.84,305.7,220.14000000000004,New,8
+2024-07-12,Widget Basic,London,Partner,Rep-03,77.61,2,5.0,147.46,88.69,58.77000000000001,Returning,5
+2024-07-12,Service Plan B,Midlands,Partner,Rep-13,102.29,2,0.0,204.58,110.49,94.09000000000002,Enterprise,10
+2024-07-12,Accessory Pack,Wales,In-Store,Rep-15,35.84,6,5.0,204.29,126.77,77.52,New,6
+2024-07-12,Starter Kit,North,In-Store,Rep-08,67.51,6,0.0,405.06,162.3,242.76,Enterprise,3
+2024-07-13,Widget Pro,North,Online,Rep-13,221.08,5,0.0,1105.4,604.54,500.8600000000001,New,7
+2024-07-13,Premium Bundle,London,Phone,Rep-06,306.41,7,0.0,2144.87,1381.93,762.9399999999998,New,6
+2024-07-13,Widget Pro,Midlands,In-Store,Rep-05,187.06,4,10.0,673.42,295.72,377.69999999999993,Returning,5
+2024-07-13,Widget Basic,South,Online,Rep-07,78.15,3,10.0,211.01,124.77,86.24,New,1
+2024-07-13,Premium Bundle,Wales,Partner,Rep-09,390.72,2,5.0,742.37,364.66,377.71,Returning,10
+2024-07-14,Widget Pro,London,Partner,Rep-12,213.63,7,20.0,1196.33,735.47,460.8599999999999,Returning,3
+2024-07-14,Widget Basic,South,In-Store,Rep-04,75.24,4,5.0,285.91,106.97,178.94000000000003,Enterprise,1
+2024-07-15,Widget Pro,South,Online,Rep-11,173.02,4,0.0,692.08,359.47,332.61,New,2
+2024-07-15,Service Plan A,Scotland,Phone,Rep-14,128.83,3,0.0,386.49,223.45,163.04000000000002,Returning,10
+2024-07-15,Accessory Pack,Scotland,Partner,Rep-05,44.35,2,0.0,88.7,34.69,54.010000000000005,New,1
+2024-07-16,Premium Bundle,London,In-Store,Rep-03,397.44,5,0.0,1987.2,1031.84,955.3600000000001,Enterprise,1
+2024-07-16,Widget Pro,London,Online,Rep-06,192.81,6,15.0,983.33,628.93,354.4000000000001,New,10
+2024-07-16,Premium Bundle,South,Partner,Rep-12,339.86,4,0.0,1359.44,841.38,518.0600000000001,New,1
+2024-07-16,Service Plan A,Midlands,Phone,Rep-06,150.36,4,0.0,601.44,371.72,229.72000000000003,Returning,10
+2024-07-16,Accessory Pack,Midlands,Online,Rep-12,39.76,5,20.0,159.04,91.83,67.21,Returning,5
+2024-07-16,Premium Bundle,London,Online,Rep-15,397.57,4,20.0,1272.22,801.17,471.05000000000007,Returning,7
+2024-07-16,Widget Pro,South,Online,Rep-05,176.61,2,0.0,353.22,211.34,141.88000000000002,New,1
+2024-07-17,Widget Basic,North,Phone,Rep-04,89.37,9,0.0,804.33,501.8,302.53000000000003,New,6
+2024-07-17,Accessory Pack,North,Online,Rep-07,43.01,3,5.0,122.58,72.03,50.55,Returning,4
+2024-07-17,Widget Pro,Scotland,Phone,Rep-13,184.84,3,5.0,526.79,234.42,292.37,New,8
+2024-07-17,Premium Bundle,Wales,In-Store,Rep-06,349.2,7,0.0,2444.4,1076.75,1367.65,Returning,4
+2024-07-17,Starter Kit,North,In-Store,Rep-08,59.35,5,20.0,237.4,122.18,115.22,Returning,4
+2024-07-17,Premium Bundle,Wales,Online,Rep-11,307.75,6,15.0,1569.52,733.58,835.9399999999999,Enterprise,6
+2024-07-17,Accessory Pack,North,Partner,Rep-03,40.72,4,0.0,162.88,68.55,94.33,New,1
+2024-07-18,Starter Kit,South,Partner,Rep-02,66.11,4,15.0,224.77,102.66,122.11000000000001,Returning,4
+2024-07-18,Service Plan B,Midlands,Partner,Rep-01,103.37,3,0.0,310.11,169.32,140.79000000000002,New,3
+2024-07-18,Premium Bundle,London,Phone,Rep-15,320.66,3,0.0,961.98,542.02,419.96000000000004,New,2
+2024-07-18,Service Plan A,London,Partner,Rep-06,134.81,2,0.0,269.62,170.96,98.66,Enterprise,6
+2024-07-18,Widget Pro,North,In-Store,Rep-12,185.21,9,20.0,1333.51,508.84,824.6700000000001,New,3
+2024-07-18,Widget Basic,South,Online,Rep-11,70.86,6,5.0,403.9,182.28,221.61999999999998,New,5
+2024-07-19,Widget Basic,Midlands,Partner,Rep-04,79.24,2,20.0,126.78,73.2,53.58,New,2
+2024-07-19,Service Plan B,London,Phone,Rep-11,94.55,5,0.0,472.75,237.98,234.77,New,6
+2024-07-19,Widget Basic,Midlands,Partner,Rep-04,71.22,3,15.0,181.61,86.37,95.24000000000001,Returning,2
+2024-07-19,Starter Kit,Wales,Online,Rep-12,52.44,3,5.0,149.45,76.57,72.88,Returning,10
+2024-07-19,Service Plan A,London,Online,Rep-13,167.95,4,20.0,537.44,270.41,267.03000000000003,Returning,1
+2024-07-19,Starter Kit,Wales,Partner,Rep-15,52.97,1,20.0,42.38,24.72,17.660000000000004,Returning,1
+2024-07-20,Widget Basic,London,In-Store,Rep-03,70.24,3,20.0,168.58,92.9,75.68,Returning,7
+2024-07-20,Widget Pro,South,In-Store,Rep-10,220.03,2,0.0,440.06,238.75,201.31,Returning,4
+2024-07-20,Widget Basic,London,Online,Rep-14,80.46,5,10.0,362.07,230.56,131.51,Returning,2
+2024-07-21,Premium Bundle,South,Online,Rep-01,298.73,5,0.0,1493.65,529.36,964.2900000000001,New,10
+2024-07-21,Starter Kit,North,Online,Rep-01,56.15,4,5.0,213.37,123.31,90.06,Returning,7
+2024-07-21,Service Plan B,South,Phone,Rep-03,102.54,3,10.0,276.86,155.4,121.46000000000001,Returning,9
+2024-07-21,Service Plan A,London,Online,Rep-15,129.68,5,0.0,648.4,411.81,236.58999999999997,Returning,3
+2024-07-21,Accessory Pack,South,Partner,Rep-14,41.36,6,0.0,248.16,120.04,128.12,New,2
+2024-07-21,Service Plan A,London,In-Store,Rep-03,167.26,5,5.0,794.48,287.69,506.79,Enterprise,6
+2024-07-21,Widget Pro,London,Phone,Rep-12,174.98,2,0.0,349.96,133.44,216.51999999999998,Returning,8
+2024-07-22,Widget Pro,London,Partner,Rep-13,170.86,2,20.0,273.38,119.21,154.17000000000002,New,5
+2024-07-22,Premium Bundle,Midlands,Partner,Rep-05,328.61,3,15.0,837.96,408.75,429.21000000000004,New,2
+2024-07-22,Premium Bundle,South,Online,Rep-08,341.32,3,0.0,1023.96,500.62,523.34,Returning,7
+2024-07-22,Premium Bundle,Wales,In-Store,Rep-01,299.44,3,20.0,718.66,336.13,382.53,Returning,4
+2024-07-22,Widget Basic,Midlands,Partner,Rep-12,79.03,3,0.0,237.09,137.48,99.61000000000001,Enterprise,9
+2024-07-22,Widget Basic,Wales,Partner,Rep-11,90.54,4,0.0,362.16,143.34,218.82000000000002,Returning,2
+2024-07-23,Service Plan A,North,In-Store,Rep-07,154.72,2,5.0,293.97,190.5,103.47000000000003,Enterprise,2
+2024-07-23,Starter Kit,South,Partner,Rep-05,63.53,2,0.0,127.06,51.33,75.73,Enterprise,8
+2024-07-23,Service Plan B,North,In-Store,Rep-13,108.22,4,0.0,432.88,253.0,179.88,Enterprise,1
+2024-07-23,Accessory Pack,Wales,Online,Rep-07,41.53,5,20.0,166.12,86.93,79.19,Returning,3
+2024-07-23,Service Plan A,South,In-Store,Rep-01,127.4,5,0.0,637.0,293.43,343.57,Returning,2
+2024-07-24,Accessory Pack,South,In-Store,Rep-08,42.08,4,15.0,143.07,51.65,91.41999999999999,Returning,4
+2024-07-24,Widget Pro,London,Online,Rep-10,184.9,2,10.0,332.82,202.94,129.88,Enterprise,4
+2024-07-24,Widget Pro,Midlands,Online,Rep-10,223.98,5,15.0,951.91,371.96,579.95,Returning,6
+2024-07-24,Premium Bundle,Wales,Partner,Rep-12,373.74,5,5.0,1775.26,1108.14,667.1199999999999,Enterprise,4
+2024-07-24,Accessory Pack,North,Online,Rep-08,36.75,4,20.0,117.6,41.43,76.16999999999999,Enterprise,2
+2024-07-24,Starter Kit,London,Phone,Rep-04,51.67,4,5.0,196.35,107.16,89.19,Enterprise,4
+2024-07-24,Widget Pro,Midlands,Online,Rep-07,226.2,4,5.0,859.56,494.16,365.3999999999999,New,10
+2024-07-24,Service Plan B,London,Online,Rep-12,89.15,6,20.0,427.92,275.31,152.61,Returning,5
+2024-07-25,Service Plan A,London,In-Store,Rep-06,139.01,2,10.0,250.22,149.99,100.22999999999999,Returning,4
+2024-07-25,Accessory Pack,North,Phone,Rep-07,42.9,3,0.0,128.7,75.22,53.47999999999999,New,6
+2024-07-25,Premium Bundle,London,Partner,Rep-02,305.16,3,0.0,915.48,434.41,481.07,Enterprise,6
+2024-07-25,Widget Basic,Wales,In-Store,Rep-14,68.65,3,0.0,205.95,124.73,81.21999999999998,Returning,10
+2024-07-25,Service Plan A,South,Phone,Rep-07,134.81,3,0.0,404.43,247.26,157.17000000000002,Enterprise,10
+2024-07-25,Service Plan B,Scotland,Partner,Rep-05,112.0,6,5.0,638.4,322.14,316.26,Enterprise,9
+2024-07-25,Premium Bundle,South,Online,Rep-11,345.14,5,0.0,1725.7,666.13,1059.5700000000002,New,2
+2024-07-25,Widget Basic,South,In-Store,Rep-11,86.92,4,20.0,278.14,157.55,120.58999999999997,Returning,6
+2024-07-25,Premium Bundle,Scotland,Online,Rep-13,375.2,2,0.0,750.4,478.89,271.51,New,10
+2024-07-26,Service Plan B,London,Online,Rep-14,94.88,4,0.0,379.52,244.29,135.23,New,1
+2024-07-26,Accessory Pack,Wales,Partner,Rep-11,37.34,4,20.0,119.49,52.8,66.69,Enterprise,4
+2024-07-26,Service Plan A,Scotland,In-Store,Rep-12,164.55,3,15.0,419.6,176.91,242.69000000000003,Returning,9
+2024-07-26,Widget Basic,London,Online,Rep-01,70.9,3,20.0,170.16,61.99,108.16999999999999,Returning,3
+2024-07-26,Accessory Pack,Wales,Online,Rep-07,39.57,5,20.0,158.28,68.37,89.91,New,10
+2024-07-26,Widget Basic,North,In-Store,Rep-06,89.33,3,0.0,267.99,136.7,131.29000000000002,New,6
+2024-07-26,Starter Kit,Midlands,Online,Rep-08,52.75,4,0.0,211.0,86.24,124.76,Returning,9
+2024-07-26,Service Plan A,Midlands,Partner,Rep-11,155.82,4,0.0,623.28,342.41,280.86999999999995,New,4
+2024-07-26,Service Plan A,Scotland,In-Store,Rep-03,155.66,3,20.0,373.58,211.12,162.45999999999998,New,10
+2024-07-26,Widget Pro,London,In-Store,Rep-04,219.98,5,0.0,1099.9,706.12,393.7800000000001,Returning,2
+2024-07-26,Premium Bundle,Scotland,Phone,Rep-06,305.41,4,15.0,1038.39,430.61,607.7800000000001,New,2
+2024-07-27,Widget Basic,London,Phone,Rep-08,79.73,6,15.0,406.62,220.47,186.15,Returning,9
+2024-07-27,Accessory Pack,London,Partner,Rep-15,42.53,2,10.0,76.55,34.39,42.16,New,4
+2024-07-27,Widget Pro,South,Online,Rep-15,193.52,2,5.0,367.69,165.37,202.32,New,1
+2024-07-27,Service Plan A,South,Online,Rep-03,169.64,3,10.0,458.03,243.5,214.52999999999997,New,10
+2024-07-27,Widget Basic,North,Online,Rep-14,79.07,6,0.0,474.42,189.72,284.70000000000005,Enterprise,9
+2024-07-27,Premium Bundle,Midlands,In-Store,Rep-09,305.57,7,0.0,2138.99,1005.5,1133.4899999999998,Returning,10
+2024-07-27,Widget Basic,Scotland,In-Store,Rep-15,69.17,5,0.0,345.85,201.27,144.58,New,5
+2024-07-27,Service Plan B,Midlands,Online,Rep-12,98.53,4,15.0,335.0,176.27,158.73,Returning,10
+2024-07-27,Widget Pro,London,In-Store,Rep-08,202.71,2,20.0,324.34,174.13,150.20999999999998,New,8
+2024-07-27,Service Plan A,South,Online,Rep-15,142.14,7,10.0,895.48,429.12,466.36,New,7
+2024-07-27,Widget Pro,London,Online,Rep-12,220.33,2,10.0,396.59,240.62,155.96999999999997,Enterprise,4
+2024-07-28,Service Plan A,Scotland,In-Store,Rep-11,145.88,2,5.0,277.17,138.34,138.83,New,1
+2024-07-28,Widget Pro,South,In-Store,Rep-14,194.2,4,0.0,776.8,458.3,318.49999999999994,Enterprise,1
+2024-07-28,Premium Bundle,South,Phone,Rep-10,328.99,3,5.0,937.62,482.29,455.33,Enterprise,4
+2024-07-28,Widget Basic,South,Partner,Rep-10,78.75,2,20.0,126.0,66.49,59.510000000000005,Returning,7
+2024-07-28,Premium Bundle,Wales,In-Store,Rep-04,345.73,8,0.0,2765.84,1499.33,1266.5100000000002,New,8
+2024-07-28,Service Plan B,South,Partner,Rep-13,110.39,3,0.0,331.17,144.09,187.08,Returning,4
+2024-07-29,Widget Pro,Midlands,Online,Rep-07,183.33,3,15.0,467.49,206.34,261.15,New,1
+2024-07-29,Service Plan B,South,Online,Rep-11,106.91,3,5.0,304.69,108.51,196.18,Enterprise,10
+2024-07-29,Widget Basic,London,In-Store,Rep-15,77.29,5,5.0,367.13,185.86,181.26999999999998,Returning,1
+2024-07-29,Widget Basic,North,Online,Rep-09,79.16,5,0.0,395.8,186.04,209.76000000000002,New,9
+2024-07-30,Accessory Pack,Midlands,Online,Rep-06,43.14,3,15.0,110.01,60.58,49.43000000000001,New,5
+2024-07-30,Service Plan B,South,In-Store,Rep-08,85.2,6,15.0,434.52,161.33,273.18999999999994,New,1
+2024-07-30,Widget Pro,North,In-Store,Rep-06,179.34,3,0.0,538.02,219.85,318.16999999999996,New,10
+2024-07-30,Accessory Pack,Scotland,Partner,Rep-08,34.88,3,15.0,88.94,36.92,52.019999999999996,Enterprise,9
+2024-07-30,Widget Pro,Wales,In-Store,Rep-04,208.05,5,0.0,1040.25,530.36,509.89,Returning,9
+2024-07-31,Widget Basic,London,In-Store,Rep-15,73.6,4,0.0,294.4,153.07,141.32999999999998,Returning,10
+2024-07-31,Premium Bundle,London,In-Store,Rep-08,311.2,3,0.0,933.6,481.81,451.79,Returning,5
+2024-07-31,Service Plan A,London,Partner,Rep-07,149.96,6,0.0,899.76,455.27,444.49,Enterprise,10
+2024-07-31,Starter Kit,Wales,In-Store,Rep-11,50.19,4,10.0,180.68,116.19,64.49000000000001,New,9
+2024-07-31,Accessory Pack,Midlands,Partner,Rep-08,37.22,6,15.0,189.82,120.48,69.33999999999999,Enterprise,4
+2024-07-31,Service Plan A,Scotland,Online,Rep-04,166.1,2,5.0,315.59,202.51,113.07999999999998,Returning,8
+2024-07-31,Accessory Pack,London,In-Store,Rep-13,36.37,1,15.0,30.91,17.7,13.21,Enterprise,2
+2024-07-31,Widget Pro,London,Online,Rep-05,217.64,3,0.0,652.92,393.66,259.25999999999993,New,7
+2024-07-31,Service Plan A,North,In-Store,Rep-07,130.28,8,0.0,1042.24,594.15,448.09000000000003,New,2
+2024-08-01,Service Plan B,Scotland,Phone,Rep-10,84.25,5,0.0,421.25,149.17,272.08000000000004,New,5
+2024-08-01,Service Plan A,Scotland,Online,Rep-02,165.78,7,0.0,1160.46,450.08,710.3800000000001,Returning,8
+2024-08-01,Premium Bundle,Midlands,Online,Rep-03,379.47,3,0.0,1138.41,700.8,437.6100000000001,New,2
+2024-08-01,Widget Pro,London,In-Store,Rep-10,210.76,11,0.0,2318.36,1444.74,873.6200000000001,Enterprise,5
+2024-08-01,Service Plan B,Midlands,Online,Rep-09,99.5,1,15.0,84.58,33.4,51.18,Returning,8
+2024-08-02,Accessory Pack,London,Online,Rep-13,36.18,2,0.0,72.36,35.39,36.97,Enterprise,10
+2024-08-02,Accessory Pack,Midlands,Online,Rep-09,43.77,6,15.0,223.23,90.63,132.6,Enterprise,3
+2024-08-02,Service Plan A,South,Online,Rep-12,146.62,4,20.0,469.18,190.88,278.3,Enterprise,4
+2024-08-02,Service Plan A,Wales,Partner,Rep-01,170.25,4,0.0,681.0,340.85,340.15,Enterprise,6
+2024-08-03,Widget Pro,North,In-Store,Rep-10,211.95,5,0.0,1059.75,682.65,377.1,New,3
+2024-08-03,Premium Bundle,Midlands,In-Store,Rep-11,326.48,4,20.0,1044.74,604.14,440.6,New,8
+2024-08-03,Premium Bundle,South,Partner,Rep-04,309.97,4,20.0,991.9,436.05,555.8499999999999,Returning,2
+2024-08-03,Widget Basic,London,Online,Rep-07,72.9,1,20.0,58.32,31.81,26.51,Enterprise,4
+2024-08-04,Widget Basic,Wales,In-Store,Rep-13,73.28,5,0.0,366.4,130.6,235.79999999999998,Enterprise,2
+2024-08-04,Accessory Pack,Midlands,Online,Rep-14,35.48,2,0.0,70.96,28.4,42.559999999999995,Returning,7
+2024-08-04,Widget Basic,London,In-Store,Rep-09,88.44,4,0.0,353.76,210.96,142.79999999999998,New,2
+2024-08-04,Accessory Pack,London,In-Store,Rep-12,36.41,7,20.0,203.9,100.94,102.96000000000001,New,10
+2024-08-04,Service Plan B,North,Phone,Rep-06,103.87,3,0.0,311.61,188.61,123.0,Returning,7
+2024-08-04,Widget Basic,Midlands,Online,Rep-09,72.71,5,15.0,309.02,131.1,177.92,New,8
+2024-08-04,Service Plan B,London,In-Store,Rep-06,110.86,4,10.0,399.1,172.2,226.90000000000003,New,6
+2024-08-04,Widget Basic,Scotland,In-Store,Rep-05,70.48,5,0.0,352.4,169.72,182.67999999999998,New,4
+2024-08-05,Premium Bundle,Midlands,Online,Rep-10,339.04,3,15.0,864.55,318.04,546.51,New,3
+2024-08-06,Service Plan A,London,Phone,Rep-09,170.04,5,0.0,850.2,488.0,362.20000000000005,Enterprise,4
+2024-08-06,Starter Kit,Wales,Online,Rep-05,64.62,4,10.0,232.63,101.63,131.0,Enterprise,1
+2024-08-06,Widget Basic,North,Online,Rep-05,70.04,2,5.0,133.08,78.78,54.30000000000001,Enterprise,3
+2024-08-06,Widget Pro,London,In-Store,Rep-01,206.53,3,0.0,619.59,370.15,249.44000000000005,Returning,1
+2024-08-06,Widget Basic,North,Online,Rep-06,87.4,3,0.0,262.2,102.45,159.75,Enterprise,9
+2024-08-07,Widget Pro,Scotland,In-Store,Rep-05,197.15,4,5.0,749.17,404.61,344.55999999999995,Enterprise,5
+2024-08-07,Widget Basic,London,Phone,Rep-14,73.94,5,10.0,332.73,135.9,196.83,New,8
+2024-08-07,Widget Basic,North,In-Store,Rep-07,86.96,3,20.0,208.7,94.5,114.19999999999999,Enterprise,4
+2024-08-08,Service Plan B,Scotland,In-Store,Rep-14,98.53,2,15.0,167.5,77.16,90.34,Returning,7
+2024-08-08,Widget Basic,Scotland,Partner,Rep-06,70.5,3,15.0,179.78,98.63,81.15,Returning,8
+2024-08-09,Service Plan A,Scotland,Phone,Rep-02,158.46,3,5.0,451.61,202.0,249.61,New,1
+2024-08-09,Premium Bundle,Scotland,Partner,Rep-13,363.24,4,0.0,1452.96,645.62,807.34,Enterprise,7
+2024-08-09,Widget Basic,South,Online,Rep-06,75.48,1,0.0,75.48,37.27,38.21,New,9
+2024-08-09,Accessory Pack,Scotland,In-Store,Rep-14,35.81,5,15.0,152.19,65.13,87.06,New,10
+2024-08-09,Service Plan B,Midlands,Online,Rep-10,103.78,4,5.0,394.36,197.15,197.21,Returning,3
+2024-08-09,Service Plan B,Wales,Phone,Rep-05,84.22,5,0.0,421.1,161.14,259.96000000000004,Returning,6
+2024-08-09,Accessory Pack,London,In-Store,Rep-15,36.04,5,0.0,180.2,111.27,68.92999999999999,New,4
+2024-08-09,Widget Pro,South,Online,Rep-06,179.64,4,0.0,718.56,426.79,291.7699999999999,New,6
+2024-08-09,Accessory Pack,South,Partner,Rep-03,43.87,3,0.0,131.61,54.38,77.23000000000002,Returning,3
+2024-08-09,Widget Pro,North,Online,Rep-05,220.76,4,10.0,794.74,291.88,502.86,Returning,8
+2024-08-10,Widget Pro,Wales,Online,Rep-01,218.31,4,0.0,873.24,387.97,485.27,Returning,7
+2024-08-10,Widget Basic,Midlands,Partner,Rep-06,76.14,4,0.0,304.56,162.48,142.08,Enterprise,8
+2024-08-10,Widget Basic,Scotland,In-Store,Rep-05,80.13,10,15.0,681.1,369.72,311.38,Enterprise,8
+2024-08-10,Widget Pro,North,Online,Rep-02,219.28,5,0.0,1096.4,607.7,488.70000000000005,New,3
+2024-08-11,Widget Basic,London,Phone,Rep-12,84.77,4,0.0,339.08,162.16,176.92,New,2
+2024-08-11,Premium Bundle,Midlands,In-Store,Rep-05,365.82,3,0.0,1097.46,405.69,691.77,New,2
+2024-08-11,Service Plan B,North,Phone,Rep-08,111.2,3,0.0,333.6,191.46,142.14000000000001,Returning,9
+2024-08-11,Widget Pro,Midlands,In-Store,Rep-12,218.63,7,10.0,1377.37,835.49,541.8799999999999,Returning,6
+2024-08-11,Widget Pro,South,In-Store,Rep-12,174.81,2,0.0,349.62,141.65,207.97,Enterprise,8
+2024-08-12,Premium Bundle,South,Online,Rep-02,388.24,6,10.0,2096.5,1063.83,1032.67,Enterprise,9
+2024-08-12,Service Plan B,London,Online,Rep-13,88.88,3,20.0,213.31,131.65,81.66,Returning,10
+2024-08-12,Starter Kit,Wales,Online,Rep-07,53.71,3,10.0,145.02,57.14,87.88000000000001,Returning,2
+2024-08-12,Widget Basic,Wales,Online,Rep-09,81.69,8,15.0,555.49,309.74,245.75,New,10
+2024-08-12,Widget Pro,Midlands,Online,Rep-08,222.39,5,10.0,1000.75,517.8,482.95000000000005,Returning,5
+2024-08-12,Starter Kit,Scotland,Online,Rep-02,64.08,3,10.0,173.02,110.1,62.920000000000016,Returning,1
+2024-08-13,Premium Bundle,North,Online,Rep-11,348.01,6,0.0,2088.06,1004.99,1083.07,New,6
+2024-08-13,Service Plan B,London,Online,Rep-13,109.17,7,0.0,764.19,481.02,283.1700000000001,Enterprise,8
+2024-08-13,Widget Basic,London,Online,Rep-02,68.31,1,15.0,58.06,30.91,27.150000000000002,New,4
+2024-08-13,Accessory Pack,Midlands,Online,Rep-10,37.78,5,0.0,188.9,71.09,117.81,Enterprise,3
+2024-08-13,Service Plan B,Scotland,Online,Rep-09,87.7,4,10.0,315.72,118.19,197.53000000000003,Enterprise,1
+2024-08-13,Service Plan B,Wales,Online,Rep-05,98.75,3,0.0,296.25,129.44,166.81,New,3
+2024-08-13,Widget Basic,North,Online,Rep-02,68.07,8,0.0,544.56,276.67,267.88999999999993,Returning,9
+2024-08-13,Widget Pro,London,Phone,Rep-07,193.35,5,15.0,821.74,423.57,398.17,Returning,8
+2024-08-13,Service Plan B,North,In-Store,Rep-14,96.8,1,0.0,96.8,42.3,54.5,Returning,10
+2024-08-14,Widget Basic,South,Partner,Rep-12,90.78,2,0.0,181.56,91.66,89.9,Returning,10
+2024-08-14,Widget Basic,South,Online,Rep-06,78.01,6,0.0,468.06,268.41,199.64999999999998,New,1
+2024-08-14,Widget Basic,Wales,Online,Rep-15,77.19,4,15.0,262.45,153.4,109.04999999999998,New,1
+2024-08-14,Accessory Pack,Scotland,Online,Rep-03,41.98,3,0.0,125.94,58.01,67.93,Returning,7
+2024-08-14,Premium Bundle,North,In-Store,Rep-14,356.4,6,20.0,1710.72,928.64,782.08,New,6
+2024-08-14,Starter Kit,London,Online,Rep-02,51.23,4,0.0,204.92,111.33,93.58999999999999,Returning,3
+2024-08-14,Widget Pro,South,Partner,Rep-07,190.22,4,0.0,760.88,373.69,387.19,Enterprise,1
+2024-08-15,Starter Kit,Scotland,Partner,Rep-06,52.19,1,15.0,44.36,24.26,20.099999999999998,Returning,4
+2024-08-15,Service Plan A,South,Online,Rep-15,133.06,4,20.0,425.79,200.76,225.03000000000003,New,7
+2024-08-16,Widget Basic,London,Online,Rep-15,86.67,3,0.0,260.01,121.62,138.39,Returning,2
+2024-08-16,Service Plan A,Midlands,Partner,Rep-02,150.17,3,15.0,382.93,226.73,156.20000000000002,Returning,6
+2024-08-16,Premium Bundle,Wales,Online,Rep-12,341.7,7,10.0,2152.71,1053.09,1099.6200000000001,New,8
+2024-08-16,Premium Bundle,North,Online,Rep-04,338.58,4,20.0,1083.46,670.34,413.12,Returning,5
+2024-08-16,Service Plan A,North,In-Store,Rep-06,143.75,6,0.0,862.5,536.33,326.16999999999996,New,9
+2024-08-16,Accessory Pack,London,Partner,Rep-02,37.45,4,20.0,119.84,69.15,50.69,Returning,10
+2024-08-16,Service Plan A,London,Partner,Rep-04,139.75,5,5.0,663.81,403.54,260.2699999999999,Returning,6
+2024-08-16,Premium Bundle,London,Phone,Rep-13,334.89,8,15.0,2277.25,1464.44,812.81,Enterprise,6
+2024-08-16,Service Plan A,London,Online,Rep-06,167.35,6,15.0,853.48,318.01,535.47,Returning,8
+2024-08-17,Widget Pro,South,Partner,Rep-01,199.06,5,0.0,995.3,518.94,476.3599999999999,New,2
+2024-08-17,Widget Pro,North,Online,Rep-14,211.67,8,0.0,1693.36,625.45,1067.9099999999999,Returning,4
+2024-08-17,Premium Bundle,London,Partner,Rep-06,352.78,5,0.0,1763.9,831.26,932.6400000000001,New,6
+2024-08-17,Widget Pro,London,Online,Rep-05,173.02,4,0.0,692.08,308.83,383.25000000000006,Enterprise,6
+2024-08-17,Starter Kit,Scotland,Online,Rep-09,60.29,5,20.0,241.16,155.62,85.53999999999999,Returning,4
+2024-08-17,Service Plan A,Scotland,Online,Rep-14,151.46,1,10.0,136.31,52.12,84.19,Returning,7
+2024-08-17,Service Plan A,Midlands,Online,Rep-13,162.27,2,0.0,324.54,206.32,118.22000000000003,Enterprise,7
+2024-08-17,Widget Basic,Midlands,In-Store,Rep-05,67.97,7,0.0,475.79,294.3,181.49,Returning,2
+2024-08-18,Service Plan A,North,In-Store,Rep-14,126.92,4,15.0,431.53,211.75,219.77999999999997,New,3
+2024-08-18,Widget Basic,Scotland,In-Store,Rep-14,75.8,3,0.0,227.4,90.37,137.03,New,4
+2024-08-18,Accessory Pack,Scotland,Online,Rep-03,43.81,3,0.0,131.43,72.5,58.93000000000001,Enterprise,4
+2024-08-18,Starter Kit,London,In-Store,Rep-11,59.32,4,0.0,237.28,146.83,90.44999999999999,New,3
+2024-08-18,Service Plan B,London,In-Store,Rep-07,97.11,2,5.0,184.51,69.96,114.55,Returning,5
+2024-08-18,Premium Bundle,North,Online,Rep-14,318.72,3,0.0,956.16,451.6,504.55999999999995,New,5
+2024-08-18,Starter Kit,South,Phone,Rep-05,65.42,4,0.0,261.68,167.09,94.59,Enterprise,6
+2024-08-19,Widget Pro,London,Partner,Rep-09,177.41,5,10.0,798.34,425.86,372.48,New,10
+2024-08-19,Widget Pro,London,Partner,Rep-09,201.44,3,0.0,604.32,385.29,219.03000000000003,Returning,10
+2024-08-20,Widget Basic,South,Online,Rep-12,79.95,4,15.0,271.83,149.53,122.29999999999998,Returning,9
+2024-08-20,Service Plan B,North,Phone,Rep-05,113.0,5,0.0,565.0,261.87,303.13,Enterprise,2
+2024-08-21,Widget Pro,London,Online,Rep-02,209.85,6,0.0,1259.1,668.64,590.4599999999999,Returning,6
+2024-08-21,Widget Basic,London,Online,Rep-12,68.43,2,15.0,116.33,55.0,61.33,Enterprise,6
+2024-08-21,Service Plan B,South,Partner,Rep-13,108.61,1,5.0,103.18,44.23,58.95000000000001,New,3
+2024-08-21,Widget Pro,London,In-Store,Rep-09,200.24,2,20.0,320.38,206.13,114.25,Enterprise,10
+2024-08-22,Service Plan B,Midlands,Online,Rep-11,97.03,5,20.0,388.12,162.92,225.20000000000002,Returning,3
+2024-08-22,Widget Basic,South,Partner,Rep-10,90.26,2,10.0,162.47,82.13,80.34,Returning,2
+2024-08-22,Widget Pro,London,Online,Rep-02,215.85,3,0.0,647.55,320.43,327.11999999999995,Returning,6
+2024-08-22,Service Plan B,South,Online,Rep-12,92.88,1,0.0,92.88,38.03,54.849999999999994,Returning,4
+2024-08-22,Premium Bundle,London,Partner,Rep-05,303.62,6,0.0,1821.72,658.55,1163.17,Returning,4
+2024-08-23,Widget Pro,North,Online,Rep-14,221.2,4,10.0,796.32,360.94,435.38000000000005,New,5
+2024-08-23,Widget Pro,Midlands,In-Store,Rep-05,190.17,6,0.0,1141.02,472.33,668.69,New,9
+2024-08-23,Widget Pro,Wales,In-Store,Rep-12,196.37,3,20.0,471.29,301.39,169.90000000000003,New,2
+2024-08-23,Premium Bundle,Scotland,Partner,Rep-01,333.47,4,10.0,1200.49,735.68,464.81000000000006,Returning,7
+2024-08-23,Widget Basic,Wales,Online,Rep-03,84.63,6,0.0,507.78,196.34,311.43999999999994,Returning,1
+2024-08-24,Widget Pro,London,Phone,Rep-02,220.74,4,0.0,882.96,501.6,381.36,Enterprise,5
+2024-08-24,Widget Pro,Scotland,Online,Rep-02,219.29,6,0.0,1315.74,607.13,708.61,Returning,3
+2024-08-24,Service Plan A,London,Online,Rep-01,170.08,5,0.0,850.4,325.85,524.55,Enterprise,9
+2024-08-24,Premium Bundle,London,Online,Rep-02,300.85,4,0.0,1203.4,633.22,570.1800000000001,Returning,8
+2024-08-24,Premium Bundle,South,Phone,Rep-15,333.01,3,0.0,999.03,389.26,609.77,Enterprise,4
+2024-08-24,Premium Bundle,Midlands,Partner,Rep-02,370.58,2,15.0,629.99,375.81,254.18,Enterprise,9
+2024-08-24,Starter Kit,London,Partner,Rep-02,66.17,3,0.0,198.51,98.3,100.21,Enterprise,7
+2024-08-25,Service Plan B,Midlands,Online,Rep-04,98.27,2,15.0,167.06,98.76,68.3,Returning,1
+2024-08-25,Accessory Pack,London,Online,Rep-03,43.85,3,15.0,111.82,63.4,48.419999999999995,Returning,3
+2024-08-25,Service Plan A,South,In-Store,Rep-14,161.82,5,20.0,647.28,301.97,345.30999999999995,New,3
+2024-08-25,Widget Pro,Midlands,Online,Rep-13,222.34,4,10.0,800.42,314.43,485.98999999999995,New,1
+2024-08-25,Accessory Pack,Midlands,In-Store,Rep-03,36.68,2,0.0,73.36,28.03,45.33,Enterprise,10
+2024-08-26,Accessory Pack,Midlands,Phone,Rep-15,40.97,1,15.0,34.82,15.37,19.450000000000003,Enterprise,7
+2024-08-26,Service Plan A,London,Online,Rep-05,144.48,2,10.0,260.06,115.32,144.74,Returning,10
+2024-08-26,Widget Basic,London,Partner,Rep-10,75.38,5,0.0,376.9,132.58,244.31999999999996,Enterprise,4
+2024-08-26,Accessory Pack,London,In-Store,Rep-13,40.97,2,0.0,81.94,32.32,49.62,Returning,5
+2024-08-26,Widget Pro,North,Online,Rep-11,196.7,4,20.0,629.44,232.09,397.35,Returning,10
+2024-08-26,Premium Bundle,Wales,Online,Rep-02,371.3,1,20.0,297.04,112.9,184.14000000000001,Returning,7
+2024-08-26,Widget Pro,North,Online,Rep-08,188.88,5,15.0,802.74,489.5,313.24,Returning,7
+2024-08-26,Premium Bundle,South,Online,Rep-05,319.8,5,20.0,1279.2,749.93,529.2700000000001,Returning,3
+2024-08-27,Widget Pro,Scotland,Online,Rep-06,188.43,4,0.0,753.72,361.06,392.66,Enterprise,2
+2024-08-27,Accessory Pack,Midlands,Partner,Rep-05,41.16,2,0.0,82.32,35.99,46.32999999999999,Enterprise,10
+2024-08-27,Accessory Pack,Midlands,Phone,Rep-15,37.79,3,0.0,113.37,68.76,44.61,New,1
+2024-08-27,Premium Bundle,North,Online,Rep-09,330.78,4,0.0,1323.12,841.11,482.0099999999999,Returning,5
+2024-08-27,Service Plan A,Scotland,Online,Rep-12,149.46,4,0.0,597.84,341.95,255.89000000000004,New,4
+2024-08-27,Widget Pro,Scotland,Partner,Rep-15,181.63,4,15.0,617.54,308.84,308.7,Returning,6
+2024-08-27,Widget Pro,North,Online,Rep-01,216.21,7,5.0,1437.8,829.85,607.9499999999999,Returning,3
+2024-08-28,Widget Pro,Wales,Online,Rep-01,224.54,4,20.0,718.53,443.41,275.11999999999995,New,9
+2024-08-28,Accessory Pack,North,Online,Rep-05,40.35,5,20.0,161.4,82.86,78.54,Enterprise,3
+2024-08-28,Widget Basic,Wales,In-Store,Rep-01,68.43,4,0.0,273.72,108.38,165.34000000000003,Returning,5
+2024-08-28,Service Plan B,Scotland,In-Store,Rep-11,103.24,3,15.0,263.26,131.65,131.60999999999999,Returning,7
+2024-08-28,Widget Basic,South,Online,Rep-04,77.58,7,0.0,543.06,310.87,232.18999999999994,Returning,9
+2024-08-28,Accessory Pack,North,In-Store,Rep-07,36.49,6,0.0,218.94,111.36,107.58,Returning,9
+2024-08-28,Widget Pro,South,Online,Rep-01,220.5,7,10.0,1389.15,871.03,518.1200000000001,New,7
+2024-08-28,Service Plan B,Scotland,Online,Rep-15,97.19,5,0.0,485.95,315.69,170.26,Enterprise,6
+2024-08-28,Widget Basic,South,In-Store,Rep-01,74.03,6,20.0,355.34,134.07,221.26999999999998,New,10
+2024-08-29,Starter Kit,London,In-Store,Rep-01,52.5,2,10.0,94.5,37.72,56.78,Enterprise,1
+2024-08-29,Widget Pro,London,Partner,Rep-12,176.76,2,0.0,353.52,124.94,228.57999999999998,Returning,9
+2024-08-29,Accessory Pack,Midlands,Partner,Rep-13,41.66,4,10.0,149.98,57.92,92.05999999999999,New,10
+2024-08-29,Accessory Pack,Midlands,Partner,Rep-14,41.07,5,10.0,184.82,75.25,109.57,New,9
+2024-08-29,Service Plan B,Midlands,Partner,Rep-14,99.13,3,5.0,282.52,115.88,166.64,New,7
+2024-08-29,Widget Basic,Midlands,Online,Rep-08,73.3,3,0.0,219.9,100.63,119.27000000000001,Returning,4
+2024-08-29,Widget Pro,Scotland,Online,Rep-04,193.85,3,0.0,581.55,215.58,365.9699999999999,Enterprise,9
+2024-08-30,Widget Pro,South,In-Store,Rep-04,191.52,4,10.0,689.47,416.84,272.63000000000005,Returning,9
+2024-08-30,Accessory Pack,Scotland,Online,Rep-12,43.61,6,0.0,261.66,158.12,103.54000000000002,Returning,3
+2024-08-30,Premium Bundle,South,Phone,Rep-04,397.42,5,0.0,1987.1,1252.85,734.25,Enterprise,2
+2024-08-30,Premium Bundle,London,Phone,Rep-08,326.45,4,20.0,1044.64,500.7,543.94,Enterprise,7
+2024-08-30,Widget Pro,North,Online,Rep-10,228.75,5,0.0,1143.75,570.69,573.06,New,8
+2024-08-30,Premium Bundle,Midlands,Partner,Rep-15,334.79,2,0.0,669.58,305.96,363.62000000000006,Returning,6
+2024-08-30,Widget Pro,London,Online,Rep-10,207.66,4,5.0,789.11,361.79,427.32,New,9
+2024-08-30,Starter Kit,South,Online,Rep-12,51.88,7,0.0,363.16,210.25,152.91000000000003,Enterprise,3
+2024-08-31,Premium Bundle,Scotland,Phone,Rep-09,317.68,2,10.0,571.82,266.64,305.18000000000006,Enterprise,8
+2024-08-31,Service Plan B,London,In-Store,Rep-08,87.67,2,15.0,149.04,77.63,71.41,New,6
+2024-08-31,Service Plan B,North,Online,Rep-07,97.82,2,15.0,166.29,84.13,82.16,Returning,10
+2024-09-01,Service Plan B,London,Phone,Rep-12,96.52,3,20.0,231.65,109.61,122.04,Returning,3
+2024-09-01,Accessory Pack,Midlands,Online,Rep-09,37.12,4,20.0,118.78,43.1,75.68,Returning,1
+2024-09-01,Premium Bundle,Midlands,Online,Rep-12,357.07,4,15.0,1214.04,458.99,755.05,Enterprise,4
+2024-09-02,Premium Bundle,South,Online,Rep-10,319.44,3,0.0,958.32,347.04,611.28,Enterprise,1
+2024-09-02,Widget Pro,South,Partner,Rep-14,217.08,2,15.0,369.04,168.54,200.50000000000003,Returning,7
+2024-09-02,Service Plan A,Midlands,Online,Rep-04,132.19,1,10.0,118.97,69.87,49.099999999999994,Returning,4
+2024-09-02,Service Plan B,North,In-Store,Rep-13,89.8,7,0.0,628.6,362.66,265.94,Returning,9
+2024-09-02,Starter Kit,Wales,Online,Rep-10,51.16,4,5.0,194.41,101.47,92.94,Returning,10
+2024-09-02,Starter Kit,South,Online,Rep-03,52.91,4,10.0,190.48,96.62,93.85999999999999,Returning,10
+2024-09-03,Widget Basic,Midlands,Online,Rep-14,83.29,5,20.0,333.16,136.88,196.28000000000003,New,10
+2024-09-03,Starter Kit,Midlands,In-Store,Rep-01,58.82,4,10.0,211.75,129.71,82.03999999999999,New,9
+2024-09-03,Starter Kit,London,Phone,Rep-13,52.18,3,0.0,156.54,77.27,79.27,Returning,9
+2024-09-03,Widget Pro,London,In-Store,Rep-08,226.94,6,0.0,1361.64,598.93,762.7100000000002,Enterprise,1
+2024-09-03,Widget Pro,Midlands,Partner,Rep-13,215.07,5,5.0,1021.58,415.61,605.97,Returning,3
+2024-09-03,Starter Kit,North,Partner,Rep-07,59.59,3,0.0,178.77,81.46,97.31000000000002,Returning,5
+2024-09-03,Premium Bundle,Midlands,Online,Rep-11,303.01,7,0.0,2121.07,1202.45,918.6200000000001,Returning,9
+2024-09-04,Widget Pro,North,Phone,Rep-06,203.9,4,0.0,815.6,383.3,432.3,Enterprise,5
+2024-09-04,Widget Pro,Wales,Online,Rep-01,210.11,5,0.0,1050.55,375.18,675.3699999999999,Enterprise,4
+2024-09-04,Widget Pro,Midlands,Online,Rep-11,201.8,5,15.0,857.65,327.88,529.77,Returning,3
+2024-09-04,Starter Kit,Midlands,Partner,Rep-09,52.35,4,5.0,198.93,85.14,113.79,Returning,5
+2024-09-05,Service Plan B,South,Partner,Rep-13,94.57,4,5.0,359.37,160.87,198.5,Returning,9
+2024-09-05,Premium Bundle,London,Online,Rep-15,382.23,4,10.0,1376.03,881.54,494.49,Enterprise,2
+2024-09-05,Widget Basic,South,In-Store,Rep-01,85.42,3,10.0,230.63,87.6,143.03,New,4
+2024-09-05,Accessory Pack,Midlands,Partner,Rep-14,38.66,5,10.0,173.97,111.92,62.05,Enterprise,9
+2024-09-05,Service Plan B,Midlands,Partner,Rep-13,96.14,5,0.0,480.7,253.14,227.56,Enterprise,3
+2024-09-05,Starter Kit,London,Online,Rep-07,66.15,2,0.0,132.3,59.65,72.65,Enterprise,9
+2024-09-06,Widget Pro,Scotland,In-Store,Rep-08,215.16,4,5.0,817.61,431.0,386.61,Returning,6
+2024-09-06,Accessory Pack,Scotland,Phone,Rep-12,33.27,5,10.0,149.72,53.48,96.24000000000001,New,1
+2024-09-06,Widget Basic,Midlands,Phone,Rep-08,79.88,4,5.0,303.54,141.66,161.88000000000002,Returning,3
+2024-09-06,Widget Pro,London,In-Store,Rep-13,216.22,5,0.0,1081.1,649.19,431.90999999999985,Returning,5
+2024-09-06,Starter Kit,Wales,Phone,Rep-07,57.56,7,0.0,402.92,175.93,226.99,New,7
+2024-09-06,Accessory Pack,Scotland,Online,Rep-09,43.12,3,0.0,129.36,80.81,48.55000000000001,New,7
+2024-09-06,Widget Pro,London,Online,Rep-15,175.35,4,20.0,561.12,247.08,314.03999999999996,New,1
+2024-09-07,Service Plan A,Midlands,Online,Rep-09,160.91,3,15.0,410.32,163.28,247.04,Enterprise,8
+2024-09-07,Accessory Pack,Midlands,Phone,Rep-01,42.86,3,0.0,128.58,75.54,53.040000000000006,Enterprise,7
+2024-09-07,Accessory Pack,Midlands,Partner,Rep-07,37.56,4,10.0,135.22,52.38,82.84,Returning,9
+2024-09-07,Premium Bundle,Wales,Partner,Rep-07,383.2,7,0.0,2682.4,957.52,1724.88,New,8
+2024-09-07,Widget Pro,London,Partner,Rep-02,222.25,5,5.0,1055.69,470.1,585.59,New,10
+2024-09-07,Accessory Pack,London,In-Store,Rep-14,37.36,6,10.0,201.74,88.21,113.53000000000002,New,7
+2024-09-08,Widget Basic,Midlands,Online,Rep-01,81.31,4,20.0,260.19,167.62,92.57,Enterprise,3
+2024-09-08,Premium Bundle,South,Online,Rep-11,300.43,3,0.0,901.29,401.27,500.02,Enterprise,3
+2024-09-08,Widget Pro,Midlands,Online,Rep-10,190.25,3,15.0,485.14,252.89,232.25,New,8
+2024-09-08,Widget Pro,South,Online,Rep-01,213.74,3,15.0,545.04,220.87,324.16999999999996,Returning,9
+2024-09-08,Widget Basic,Scotland,In-Store,Rep-15,76.16,3,0.0,228.48,129.7,98.78,New,2
+2024-09-09,Service Plan B,North,Online,Rep-14,97.85,3,0.0,293.55,114.83,178.72000000000003,Returning,3
+2024-09-09,Widget Pro,Wales,Online,Rep-07,223.0,3,0.0,669.0,412.79,256.21,Returning,4
+2024-09-09,Widget Basic,Midlands,In-Store,Rep-04,76.74,3,0.0,230.22,139.77,90.44999999999999,Returning,7
+2024-09-09,Service Plan A,South,Phone,Rep-01,169.47,5,0.0,847.35,522.66,324.69000000000005,Returning,10
+2024-09-09,Widget Pro,Scotland,Phone,Rep-01,199.38,5,15.0,847.36,501.83,345.53000000000003,Returning,5
+2024-09-09,Widget Basic,Midlands,Partner,Rep-14,68.41,4,0.0,273.64,167.67,105.97,New,1
+2024-09-09,Service Plan B,Midlands,Online,Rep-14,112.95,2,20.0,180.72,77.27,103.45,Returning,8
+2024-09-09,Premium Bundle,North,In-Store,Rep-08,325.27,7,0.0,2276.89,934.09,1342.7999999999997,Returning,6
+2024-09-10,Widget Basic,London,In-Store,Rep-03,77.47,3,15.0,197.55,69.15,128.4,New,1
+2024-09-10,Widget Pro,Scotland,Online,Rep-11,194.33,6,0.0,1165.98,517.2,648.78,New,3
+2024-09-10,Service Plan B,North,Online,Rep-01,88.53,5,0.0,442.65,178.13,264.52,Returning,2
+2024-09-10,Widget Pro,Wales,Online,Rep-13,182.12,4,0.0,728.48,383.19,345.29,Enterprise,4
+2024-09-11,Service Plan B,Midlands,In-Store,Rep-14,102.0,4,15.0,346.8,176.26,170.54000000000002,Returning,1
+2024-09-11,Widget Pro,Scotland,Online,Rep-11,178.15,7,0.0,1247.05,700.47,546.5799999999999,Enterprise,8
+2024-09-11,Service Plan A,Midlands,In-Store,Rep-12,132.4,3,0.0,397.2,219.47,177.73,Enterprise,8
+2024-09-12,Widget Pro,Wales,Partner,Rep-12,202.15,4,5.0,768.17,386.69,381.47999999999996,New,4
+2024-09-12,Service Plan A,Midlands,In-Store,Rep-09,147.58,5,0.0,737.9,432.13,305.77,Enterprise,3
+2024-09-12,Premium Bundle,North,In-Store,Rep-15,326.19,3,10.0,880.71,429.15,451.56000000000006,New,4
+2024-09-12,Widget Basic,Scotland,Partner,Rep-11,68.44,3,15.0,174.52,75.76,98.76,New,6
+2024-09-12,Widget Pro,Scotland,Online,Rep-02,205.88,6,20.0,988.22,357.98,630.24,New,3
+2024-09-12,Accessory Pack,Wales,Phone,Rep-10,41.14,6,0.0,246.84,102.74,144.10000000000002,Returning,8
+2024-09-13,Accessory Pack,London,Online,Rep-01,43.16,3,0.0,129.48,52.15,77.32999999999998,Returning,1
+2024-09-13,Widget Basic,Wales,In-Store,Rep-05,78.0,5,0.0,390.0,196.22,193.78,Returning,10
+2024-09-13,Service Plan A,Scotland,Online,Rep-01,148.71,2,20.0,237.94,154.45,83.49000000000001,New,5
+2024-09-13,Widget Basic,Midlands,Partner,Rep-04,81.99,6,20.0,393.55,200.16,193.39000000000001,Returning,3
+2024-09-13,Widget Basic,Midlands,Online,Rep-07,73.79,3,15.0,188.16,110.96,77.2,New,7
+2024-09-13,Starter Kit,London,Online,Rep-12,53.27,2,0.0,106.54,65.64,40.900000000000006,New,3
+2024-09-13,Service Plan A,Scotland,In-Store,Rep-15,160.92,3,0.0,482.76,193.44,289.32,New,1
+2024-09-14,Widget Pro,London,In-Store,Rep-09,217.57,6,20.0,1044.34,588.87,455.4699999999999,Enterprise,8
+2024-09-14,Premium Bundle,London,Partner,Rep-02,325.05,1,20.0,260.04,138.87,121.17000000000002,Enterprise,9
+2024-09-14,Premium Bundle,London,In-Store,Rep-15,350.55,3,20.0,841.32,413.63,427.69000000000005,New,7
+2024-09-14,Widget Pro,Wales,In-Store,Rep-12,190.73,5,5.0,905.97,342.74,563.23,New,5
+2024-09-14,Starter Kit,North,Online,Rep-01,52.13,3,0.0,156.39,95.44,60.94999999999999,Enterprise,5
+2024-09-14,Starter Kit,London,Phone,Rep-15,67.1,3,0.0,201.3,81.52,119.78000000000002,Enterprise,3
+2024-09-14,Accessory Pack,London,In-Store,Rep-03,37.48,7,10.0,236.12,93.56,142.56,Returning,10
+2024-09-15,Widget Pro,South,Partner,Rep-09,194.86,2,0.0,389.72,230.66,159.06000000000003,Returning,10
+2024-09-15,Service Plan B,Midlands,Partner,Rep-07,96.98,1,15.0,82.43,34.92,47.510000000000005,New,5
+2024-09-15,Premium Bundle,London,Online,Rep-01,339.39,3,5.0,967.26,452.16,515.0999999999999,Enterprise,8
+2024-09-17,Service Plan A,South,Online,Rep-07,161.23,3,15.0,411.14,215.07,196.07,Returning,7
+2024-09-17,Widget Basic,London,Online,Rep-03,86.47,5,20.0,345.88,150.21,195.67,Returning,3
+2024-09-17,Service Plan A,London,Partner,Rep-15,147.49,4,20.0,471.97,250.13,221.84000000000003,Returning,6
+2024-09-17,Widget Basic,London,Partner,Rep-01,78.95,6,0.0,473.7,206.6,267.1,Returning,5
+2024-09-18,Service Plan A,London,In-Store,Rep-07,145.74,1,20.0,116.59,49.04,67.55000000000001,Enterprise,10
+2024-09-18,Service Plan B,Midlands,Phone,Rep-01,86.8,2,0.0,173.6,61.68,111.91999999999999,New,4
+2024-09-18,Widget Pro,London,In-Store,Rep-01,215.35,3,5.0,613.75,380.6,233.14999999999998,Returning,5
+2024-09-18,Service Plan A,London,Online,Rep-01,130.91,3,15.0,333.82,175.75,158.07,Returning,1
+2024-09-18,Accessory Pack,Scotland,Online,Rep-11,41.63,3,20.0,99.91,59.25,40.66,New,2
+2024-09-18,Widget Basic,Midlands,In-Store,Rep-05,86.46,5,0.0,432.3,197.7,234.60000000000002,Enterprise,2
+2024-09-19,Service Plan A,Midlands,Online,Rep-04,155.79,6,0.0,934.74,607.17,327.57000000000005,New,7
+2024-09-19,Accessory Pack,London,Partner,Rep-09,37.54,3,5.0,106.99,56.34,50.64999999999999,New,9
+2024-09-19,Service Plan A,London,Partner,Rep-09,142.36,3,5.0,405.73,224.28,181.45000000000002,New,9
+2024-09-19,Starter Kit,London,Partner,Rep-09,53.77,1,0.0,53.77,24.73,29.040000000000003,New,10
+2024-09-19,Premium Bundle,North,Online,Rep-12,333.5,4,0.0,1334.0,724.05,609.95,Returning,1
+2024-09-19,Service Plan A,Scotland,In-Store,Rep-12,169.66,4,10.0,610.78,335.51,275.27,Returning,8
+2024-09-20,Accessory Pack,Scotland,Partner,Rep-01,39.3,6,15.0,200.43,81.59,118.84,New,9
+2024-09-20,Premium Bundle,Wales,Online,Rep-08,326.33,3,20.0,783.19,374.8,408.39000000000004,New,1
+2024-09-20,Widget Basic,North,Online,Rep-13,77.64,4,20.0,248.45,145.83,102.61999999999998,Returning,10
+2024-09-20,Widget Pro,Wales,Online,Rep-15,181.76,3,0.0,545.28,244.57,300.71,Returning,7
+2024-09-20,Accessory Pack,Scotland,Online,Rep-01,40.88,6,0.0,245.28,110.49,134.79000000000002,Returning,4
+2024-09-21,Widget Basic,London,Online,Rep-03,83.15,5,15.0,353.39,145.2,208.19,Returning,3
+2024-09-21,Premium Bundle,Midlands,In-Store,Rep-08,387.84,3,0.0,1163.52,578.63,584.89,Enterprise,5
+2024-09-21,Widget Pro,South,In-Store,Rep-01,219.87,6,5.0,1253.26,609.8,643.46,Returning,5
+2024-09-22,Service Plan A,London,Online,Rep-10,159.44,7,10.0,1004.47,628.2,376.27,Returning,2
+2024-09-22,Service Plan A,South,In-Store,Rep-01,136.4,5,5.0,647.9,247.87,400.03,New,8
+2024-09-22,Service Plan B,North,Online,Rep-03,110.04,6,15.0,561.2,299.95,261.25000000000006,New,8
+2024-09-22,Widget Pro,London,In-Store,Rep-10,200.96,3,5.0,572.74,300.77,271.97,Returning,3
+2024-09-22,Service Plan B,Midlands,Online,Rep-09,86.33,9,0.0,776.97,325.79,451.18,Returning,9
+2024-09-23,Accessory Pack,Wales,Online,Rep-15,35.69,3,0.0,107.07,47.25,59.81999999999999,Returning,7
+2024-09-23,Widget Basic,North,Online,Rep-10,75.6,4,10.0,272.16,154.05,118.11000000000001,New,2
+2024-09-23,Service Plan A,Wales,Online,Rep-11,135.78,6,0.0,814.68,356.18,458.49999999999994,Returning,6
+2024-09-23,Widget Pro,London,Phone,Rep-11,184.62,4,20.0,590.78,275.61,315.16999999999996,New,4
+2024-09-23,Widget Basic,South,In-Store,Rep-06,73.8,6,0.0,442.8,207.17,235.63000000000002,New,9
+2024-09-23,Widget Pro,London,In-Store,Rep-10,220.34,7,0.0,1542.38,651.32,891.0600000000001,New,7
+2024-09-24,Accessory Pack,Wales,Online,Rep-06,33.37,4,0.0,133.48,58.22,75.25999999999999,Enterprise,6
+2024-09-24,Starter Kit,South,Partner,Rep-10,63.92,9,10.0,517.75,331.71,186.04000000000002,Returning,6
+2024-09-24,Service Plan B,Wales,Online,Rep-05,100.65,3,5.0,286.85,136.2,150.65000000000003,New,10
+2024-09-25,Widget Basic,South,Online,Rep-14,75.68,3,0.0,227.04,86.46,140.57999999999998,New,10
+2024-09-25,Widget Basic,London,Online,Rep-03,89.91,7,5.0,597.9,230.26,367.64,New,8
+2024-09-25,Service Plan B,Scotland,In-Store,Rep-12,113.5,3,15.0,289.42,120.1,169.32000000000002,Returning,9
+2024-09-25,Accessory Pack,Scotland,In-Store,Rep-10,37.94,2,0.0,75.88,32.58,43.3,Returning,1
+2024-09-25,Widget Basic,Midlands,Partner,Rep-11,88.95,5,0.0,444.75,261.17,183.57999999999998,Returning,8
+2024-09-25,Service Plan A,London,Partner,Rep-02,165.55,7,0.0,1158.85,534.36,624.4899999999999,New,4
+2024-09-25,Widget Pro,Midlands,In-Store,Rep-05,202.39,4,0.0,809.56,465.39,344.16999999999996,New,5
+2024-09-25,Widget Pro,South,In-Store,Rep-05,179.05,2,5.0,340.2,125.86,214.33999999999997,Enterprise,2
+2024-09-26,Premium Bundle,Midlands,In-Store,Rep-13,344.22,5,0.0,1721.1,748.59,972.5099999999999,Returning,8
+2024-09-26,Widget Pro,South,In-Store,Rep-09,198.24,2,10.0,356.83,176.6,180.23,New,5
+2024-09-26,Widget Pro,South,Online,Rep-14,210.77,3,10.0,569.08,282.91,286.17,Returning,10
+2024-09-26,Accessory Pack,Midlands,Online,Rep-02,37.02,2,0.0,74.04,40.48,33.56000000000001,New,4
+2024-09-26,Service Plan B,South,In-Store,Rep-04,98.66,4,20.0,315.71,115.19,200.51999999999998,Returning,4
+2024-09-26,Service Plan B,Midlands,In-Store,Rep-03,93.05,3,15.0,237.28,145.64,91.64000000000001,New,10
+2024-09-26,Widget Basic,London,Phone,Rep-13,89.86,1,0.0,89.86,46.72,43.14,New,5
+2024-09-27,Widget Basic,South,Phone,Rep-04,70.28,5,10.0,316.26,172.33,143.92999999999998,New,7
+2024-09-27,Service Plan A,Midlands,Phone,Rep-08,141.66,1,0.0,141.66,89.98,51.67999999999999,Returning,3
+2024-09-27,Widget Pro,North,Online,Rep-13,211.46,4,0.0,845.84,410.47,435.37,New,4
+2024-09-27,Premium Bundle,Wales,Partner,Rep-04,321.0,2,5.0,609.9,265.32,344.58,Enterprise,6
+2024-09-28,Widget Pro,Scotland,In-Store,Rep-10,187.26,4,0.0,749.04,342.03,407.01,New,9
+2024-09-28,Widget Basic,Midlands,Online,Rep-09,88.49,4,5.0,336.26,149.55,186.70999999999998,Returning,2
+2024-09-28,Service Plan B,South,Partner,Rep-03,86.0,3,20.0,206.4,91.68,114.72,New,10
+2024-09-29,Widget Pro,London,Partner,Rep-04,174.88,3,5.0,498.41,243.2,255.21000000000004,New,2
+2024-09-29,Widget Basic,London,Online,Rep-11,79.67,5,5.0,378.43,174.42,204.01000000000002,Returning,6
+2024-09-30,Accessory Pack,Midlands,In-Store,Rep-10,40.26,3,5.0,114.74,59.26,55.48,Returning,1
+2024-09-30,Widget Basic,North,Partner,Rep-14,84.14,2,0.0,168.28,86.69,81.59,New,5
+2024-09-30,Widget Pro,London,Online,Rep-12,182.46,5,0.0,912.3,474.39,437.90999999999997,New,5
+2024-09-30,Widget Basic,London,In-Store,Rep-05,90.24,4,10.0,324.86,130.26,194.60000000000002,Returning,8
+2024-09-30,Accessory Pack,Scotland,Online,Rep-07,41.57,3,10.0,112.24,51.15,61.089999999999996,Returning,7
+2024-09-30,Starter Kit,North,Online,Rep-15,60.39,3,0.0,181.17,111.13,70.03999999999999,New,2
+2024-09-30,Service Plan A,South,Phone,Rep-02,160.53,6,0.0,963.18,546.54,416.64,Returning,9
+2024-09-30,Premium Bundle,South,Partner,Rep-08,351.58,4,0.0,1406.32,772.9,633.42,Returning,8
+2024-10-01,Accessory Pack,North,Partner,Rep-03,37.85,4,0.0,151.4,97.48,53.92,New,5
+2024-10-01,Service Plan A,London,Online,Rep-02,159.97,4,5.0,607.89,375.93,231.95999999999998,Returning,7
+2024-10-01,Widget Basic,Scotland,In-Store,Rep-14,79.37,4,15.0,269.86,128.7,141.16000000000003,Enterprise,5
+2024-10-02,Widget Basic,London,Partner,Rep-14,72.39,5,15.0,307.66,150.71,156.95000000000002,Returning,7
+2024-10-02,Widget Pro,Midlands,Online,Rep-05,204.91,2,20.0,327.86,186.03,141.83,Enterprise,7
+2024-10-02,Service Plan A,Midlands,Partner,Rep-08,144.84,6,0.0,869.04,358.99,510.04999999999995,Returning,5
+2024-10-02,Service Plan A,North,Partner,Rep-09,138.2,2,0.0,276.4,167.0,109.39999999999998,New,2
+2024-10-02,Widget Basic,North,In-Store,Rep-05,73.5,5,0.0,367.5,184.33,183.17,Returning,1
+2024-10-02,Service Plan A,Scotland,Phone,Rep-03,140.64,2,0.0,281.28,170.09,111.18999999999997,Returning,7
+2024-10-03,Premium Bundle,London,In-Store,Rep-08,344.96,3,0.0,1034.88,421.5,613.3800000000001,Returning,4
+2024-10-03,Widget Basic,South,In-Store,Rep-06,67.66,5,20.0,270.64,173.58,97.05999999999997,Returning,3
+2024-10-03,Starter Kit,Wales,Online,Rep-13,51.67,5,20.0,206.68,83.58,123.10000000000001,Returning,5
+2024-10-03,Widget Pro,Midlands,Partner,Rep-08,201.52,3,0.0,604.56,258.66,345.8999999999999,Returning,10
+2024-10-03,Widget Pro,Scotland,Phone,Rep-13,218.28,8,0.0,1746.24,1068.61,677.6300000000001,Returning,4
+2024-10-04,Premium Bundle,Midlands,In-Store,Rep-08,311.6,2,5.0,592.04,257.73,334.30999999999995,Enterprise,6
+2024-10-04,Widget Basic,North,Online,Rep-09,71.02,3,20.0,170.45,101.11,69.33999999999999,Returning,2
+2024-10-04,Widget Pro,North,Partner,Rep-13,224.89,1,10.0,202.4,116.97,85.43,New,10
+2024-10-04,Accessory Pack,London,Partner,Rep-05,33.33,4,15.0,113.32,70.05,43.269999999999996,Returning,6
+2024-10-04,Widget Basic,South,In-Store,Rep-04,69.56,3,0.0,208.68,131.92,76.76000000000002,New,5
+2024-10-04,Widget Pro,South,In-Store,Rep-03,207.72,2,0.0,415.44,220.47,194.97,Returning,7
+2024-10-04,Starter Kit,London,Online,Rep-04,65.23,3,0.0,195.69,106.48,89.21,Returning,10
+2024-10-05,Service Plan B,Midlands,Phone,Rep-12,91.52,3,0.0,274.56,150.79,123.77000000000001,Enterprise,5
+2024-10-05,Accessory Pack,South,Phone,Rep-05,40.49,2,0.0,80.98,34.59,46.39,Enterprise,10
+2024-10-05,Widget Pro,North,Online,Rep-15,201.3,7,20.0,1127.28,678.46,448.81999999999994,Enterprise,4
+2024-10-06,Widget Pro,Scotland,Phone,Rep-06,192.92,7,0.0,1350.44,849.45,500.99,Enterprise,1
+2024-10-06,Starter Kit,Wales,Online,Rep-06,61.25,2,0.0,122.5,52.65,69.85,New,3
+2024-10-07,Accessory Pack,South,Online,Rep-03,35.64,2,10.0,64.15,22.84,41.31,Returning,1
+2024-10-07,Widget Pro,Midlands,Partner,Rep-07,178.21,3,0.0,534.63,278.2,256.43,Enterprise,3
+2024-10-07,Widget Basic,South,Online,Rep-08,86.83,6,20.0,416.78,244.74,172.03999999999996,Returning,2
+2024-10-07,Widget Pro,London,In-Store,Rep-01,185.91,5,20.0,743.64,365.43,378.21,Enterprise,5
+2024-10-07,Service Plan B,Wales,Phone,Rep-09,106.16,6,0.0,636.96,233.36,403.6,Enterprise,8
+2024-10-07,Widget Pro,London,Online,Rep-12,224.26,3,15.0,571.86,317.25,254.61,New,5
+2024-10-07,Service Plan A,Wales,Online,Rep-03,137.23,4,15.0,466.58,253.01,213.57,New,10
+2024-10-07,Service Plan B,Midlands,In-Store,Rep-13,87.43,6,20.0,419.66,231.62,188.04000000000002,Returning,7
+2024-10-07,Service Plan B,London,In-Store,Rep-08,108.09,4,15.0,367.51,183.18,184.32999999999998,New,3
+2024-10-07,Widget Basic,London,Partner,Rep-02,71.43,3,0.0,214.29,108.43,105.85999999999999,Returning,8
+2024-10-08,Service Plan B,South,Partner,Rep-15,104.11,1,0.0,104.11,61.17,42.94,Returning,7
+2024-10-08,Widget Basic,South,In-Store,Rep-09,78.96,2,10.0,142.13,81.0,61.129999999999995,Returning,4
+2024-10-08,Widget Pro,Midlands,Partner,Rep-01,172.26,3,0.0,516.78,319.17,197.60999999999996,Returning,10
+2024-10-08,Widget Basic,North,Partner,Rep-11,78.2,6,5.0,445.74,189.89,255.85000000000002,New,10
+2024-10-09,Widget Pro,South,In-Store,Rep-12,218.76,2,20.0,350.02,136.1,213.92,New,4
+2024-10-09,Widget Basic,Wales,Online,Rep-14,74.98,6,0.0,449.88,194.6,255.28,New,10
+2024-10-09,Starter Kit,Wales,Partner,Rep-11,61.75,5,0.0,308.75,134.1,174.65,New,4
+2024-10-09,Accessory Pack,Wales,Online,Rep-07,39.39,4,0.0,157.56,68.71,88.85000000000001,Returning,5
+2024-10-09,Starter Kit,London,Phone,Rep-03,52.66,6,0.0,315.96,178.56,137.39999999999998,Returning,2
+2024-10-09,Service Plan A,Midlands,In-Store,Rep-13,155.28,4,15.0,527.95,242.4,285.55000000000007,New,7
+2024-10-09,Widget Pro,South,Online,Rep-06,213.49,5,5.0,1014.08,430.26,583.82,Returning,4
+2024-10-09,Service Plan B,Scotland,Online,Rep-13,112.82,3,0.0,338.46,201.91,136.54999999999998,New,10
+2024-10-09,Starter Kit,South,In-Store,Rep-03,59.46,1,5.0,56.49,28.36,28.130000000000003,Returning,9
+2024-10-09,Premium Bundle,South,In-Store,Rep-14,390.53,5,0.0,1952.65,1022.02,930.6300000000001,New,8
+2024-10-09,Service Plan B,Midlands,Phone,Rep-15,110.79,4,0.0,443.16,269.72,173.44,New,7
+2024-10-10,Accessory Pack,North,Partner,Rep-03,33.78,2,0.0,67.56,32.28,35.28,New,7
+2024-10-10,Premium Bundle,Midlands,Online,Rep-11,375.64,6,20.0,1803.07,1088.75,714.3199999999999,New,1
+2024-10-10,Service Plan B,Scotland,Phone,Rep-13,100.58,6,5.0,573.31,343.32,229.98999999999995,New,7
+2024-10-10,Service Plan A,London,Online,Rep-15,128.41,5,5.0,609.95,350.83,259.12000000000006,Returning,6
+2024-10-10,Service Plan A,North,Online,Rep-08,166.25,4,0.0,665.0,362.06,302.94,Returning,8
+2024-10-11,Accessory Pack,London,Online,Rep-03,36.44,4,0.0,145.76,84.38,61.379999999999995,Returning,2
+2024-10-11,Widget Basic,Scotland,Online,Rep-13,82.15,4,10.0,295.74,161.67,134.07000000000002,Returning,3
+2024-10-11,Service Plan A,London,In-Store,Rep-13,147.48,2,10.0,265.46,125.29,140.16999999999996,Enterprise,5
+2024-10-11,Widget Basic,London,Online,Rep-10,81.31,3,0.0,243.93,99.61,144.32,New,1
+2024-10-12,Premium Bundle,Scotland,Online,Rep-06,343.88,5,0.0,1719.4,1027.82,691.5800000000002,Returning,7
+2024-10-12,Accessory Pack,Midlands,Phone,Rep-13,34.27,2,20.0,54.83,21.87,32.959999999999994,New,2
+2024-10-12,Widget Basic,Midlands,Online,Rep-15,86.41,3,5.0,246.27,124.47,121.80000000000001,Returning,9
+2024-10-12,Widget Basic,South,Partner,Rep-08,87.84,2,5.0,166.9,92.19,74.71000000000001,New,7
+2024-10-12,Widget Basic,Wales,Online,Rep-01,89.7,5,0.0,448.5,239.38,209.12,Returning,7
+2024-10-13,Widget Pro,South,In-Store,Rep-04,202.79,5,10.0,912.56,417.38,495.17999999999995,New,2
+2024-10-13,Service Plan A,North,In-Store,Rep-02,134.98,3,20.0,323.95,151.46,172.48999999999998,New,3
+2024-10-13,Widget Pro,Midlands,Phone,Rep-09,207.14,2,20.0,331.42,212.44,118.98000000000002,New,9
+2024-10-13,Accessory Pack,North,Partner,Rep-04,34.4,4,15.0,116.96,58.98,57.98,Returning,7
+2024-10-13,Accessory Pack,South,Phone,Rep-02,42.43,6,5.0,241.85,85.19,156.66,New,7
+2024-10-14,Starter Kit,Midlands,In-Store,Rep-02,56.82,5,10.0,255.69,154.3,101.38999999999999,Enterprise,1
+2024-10-14,Widget Basic,North,Online,Rep-02,69.81,5,10.0,314.15,178.43,135.71999999999997,Returning,9
+2024-10-14,Premium Bundle,London,Partner,Rep-08,337.92,7,10.0,2128.9,1332.53,796.3700000000001,Returning,5
+2024-10-14,Service Plan A,North,Online,Rep-03,148.19,4,10.0,533.48,225.19,308.29,Returning,6
+2024-10-15,Premium Bundle,South,In-Store,Rep-10,363.27,2,20.0,581.23,228.4,352.83000000000004,New,2
+2024-10-15,Accessory Pack,Midlands,Online,Rep-13,36.84,2,5.0,70.0,43.11,26.89,New,9
+2024-10-15,Premium Bundle,London,Phone,Rep-13,347.8,2,0.0,695.6,273.04,422.56,Enterprise,7
+2024-10-15,Widget Basic,London,In-Store,Rep-05,73.94,3,10.0,199.64,104.65,94.98999999999998,New,8
+2024-10-15,Accessory Pack,London,In-Store,Rep-04,40.65,2,0.0,81.3,30.44,50.86,Enterprise,6
+2024-10-16,Widget Basic,London,Online,Rep-02,82.22,4,0.0,328.88,138.11,190.76999999999998,Returning,2
+2024-10-16,Widget Pro,Wales,Online,Rep-10,204.82,4,0.0,819.28,452.13,367.15,New,1
+2024-10-16,Widget Basic,South,Online,Rep-01,89.34,2,0.0,178.68,62.9,115.78,Returning,3
+2024-10-16,Service Plan B,Midlands,In-Store,Rep-03,111.97,5,20.0,447.88,180.16,267.72,Enterprise,9
+2024-10-16,Accessory Pack,South,Online,Rep-15,40.88,6,15.0,208.49,122.51,85.98,New,10
+2024-10-16,Service Plan A,North,In-Store,Rep-02,168.43,4,10.0,606.35,392.0,214.35000000000002,Returning,4
+2024-10-16,Service Plan B,London,Partner,Rep-12,109.59,6,20.0,526.03,211.64,314.39,Returning,9
+2024-10-17,Service Plan A,London,Partner,Rep-10,128.68,7,0.0,900.76,327.5,573.26,Enterprise,3
+2024-10-17,Widget Basic,North,In-Store,Rep-09,80.15,6,5.0,456.86,168.54,288.32000000000005,New,9
+2024-10-17,Widget Basic,London,In-Store,Rep-11,67.89,2,15.0,115.41,55.15,60.26,Returning,9
+2024-10-17,Starter Kit,North,Online,Rep-07,63.79,4,15.0,216.89,135.12,81.76999999999998,Enterprise,5
+2024-10-17,Widget Basic,London,Phone,Rep-04,81.82,3,10.0,220.91,106.69,114.22,Returning,1
+2024-10-17,Service Plan A,South,Partner,Rep-08,130.64,6,0.0,783.84,499.65,284.19000000000005,Returning,9
+2024-10-17,Widget Pro,Midlands,Online,Rep-13,217.6,3,10.0,587.52,370.1,217.41999999999996,Enterprise,6
+2024-10-18,Accessory Pack,London,Online,Rep-05,42.1,5,0.0,210.5,113.46,97.04,Enterprise,3
+2024-10-18,Widget Basic,South,In-Store,Rep-10,81.4,3,15.0,207.57,105.38,102.19,Returning,6
+2024-10-18,Premium Bundle,South,Online,Rep-08,339.38,2,5.0,644.82,358.55,286.27000000000004,New,7
+2024-10-18,Service Plan A,South,Online,Rep-15,167.91,5,20.0,671.64,330.88,340.76,Returning,10
+2024-10-18,Service Plan B,London,Partner,Rep-13,101.6,6,5.0,579.12,278.19,300.93,Enterprise,8
+2024-10-18,Service Plan A,London,Online,Rep-06,135.26,4,0.0,541.04,319.89,221.14999999999998,Returning,8
+2024-10-19,Premium Bundle,Midlands,Online,Rep-11,300.87,2,20.0,481.39,260.23,221.15999999999997,New,10
+2024-10-19,Widget Pro,North,Partner,Rep-10,215.6,2,5.0,409.64,204.37,205.26999999999998,Returning,8
+2024-10-19,Service Plan B,Scotland,Online,Rep-15,109.48,2,0.0,218.96,77.42,141.54000000000002,New,9
+2024-10-19,Service Plan A,North,In-Store,Rep-08,133.03,6,20.0,638.54,392.08,246.45999999999998,Returning,2
+2024-10-19,Widget Pro,London,In-Store,Rep-12,201.84,1,0.0,201.84,76.85,124.99000000000001,Returning,8
+2024-10-19,Service Plan A,London,Online,Rep-09,155.72,5,0.0,778.6,488.85,289.75,Enterprise,8
+2024-10-19,Premium Bundle,Scotland,Phone,Rep-12,375.2,4,0.0,1500.8,838.13,662.67,Returning,2
+2024-10-19,Widget Basic,Midlands,Online,Rep-09,81.34,2,10.0,146.41,64.85,81.56,Returning,5
+2024-10-19,Service Plan A,London,Partner,Rep-13,168.46,1,0.0,168.46,103.35,65.11000000000001,New,10
+2024-10-20,Service Plan A,London,Online,Rep-09,160.7,3,10.0,433.89,180.02,253.86999999999998,Returning,1
+2024-10-20,Widget Basic,Wales,Online,Rep-09,89.76,7,0.0,628.32,350.4,277.9200000000001,Returning,10
+2024-10-20,Service Plan A,Wales,Partner,Rep-14,159.02,3,0.0,477.06,298.99,178.07,Returning,4
+2024-10-20,Starter Kit,South,In-Store,Rep-05,53.61,4,20.0,171.55,69.42,102.13000000000001,New,2
+2024-10-20,Widget Pro,North,Phone,Rep-08,201.34,5,0.0,1006.7,352.94,653.76,New,4
+2024-10-21,Accessory Pack,North,Online,Rep-11,34.14,10,10.0,307.26,119.98,187.27999999999997,Returning,3
+2024-10-21,Starter Kit,South,Online,Rep-10,51.24,5,5.0,243.39,97.81,145.57999999999998,Returning,8
+2024-10-21,Service Plan A,London,Online,Rep-13,156.09,2,0.0,312.18,164.81,147.37,New,5
+2024-10-21,Premium Bundle,Scotland,In-Store,Rep-13,320.71,3,20.0,769.7,309.51,460.19000000000005,Returning,2
+2024-10-21,Premium Bundle,Wales,Online,Rep-05,305.74,4,20.0,978.37,442.58,535.79,New,1
+2024-10-21,Service Plan A,Scotland,Online,Rep-05,145.14,6,5.0,827.3,326.5,500.79999999999995,Enterprise,4
+2024-10-22,Widget Basic,Midlands,Online,Rep-08,89.92,3,0.0,269.76,95.34,174.42,Returning,10
+2024-10-22,Widget Basic,North,Partner,Rep-11,83.43,4,0.0,333.72,136.69,197.03000000000003,New,4
+2024-10-22,Service Plan A,Scotland,Online,Rep-10,169.35,4,10.0,609.66,239.23,370.42999999999995,Returning,7
+2024-10-22,Accessory Pack,Scotland,Online,Rep-01,35.19,3,0.0,105.57,43.69,61.879999999999995,New,1
+2024-10-22,Starter Kit,Midlands,In-Store,Rep-14,66.25,5,0.0,331.25,170.18,161.07,New,10
+2024-10-22,Widget Basic,London,Online,Rep-01,83.84,4,0.0,335.36,207.5,127.86000000000001,Enterprise,4
+2024-10-22,Service Plan A,London,Partner,Rep-13,149.85,4,20.0,479.52,240.44,239.07999999999998,New,1
+2024-10-22,Widget Basic,London,In-Store,Rep-01,69.9,4,15.0,237.66,122.63,115.03,New,9
+2024-10-23,Service Plan B,Midlands,Partner,Rep-10,101.14,5,0.0,505.7,193.94,311.76,Returning,9
+2024-10-23,Widget Basic,South,Online,Rep-13,86.64,5,0.0,433.2,251.75,181.45,Enterprise,7
+2024-10-23,Service Plan A,South,Partner,Rep-07,168.13,9,0.0,1513.17,871.04,642.1300000000001,New,3
+2024-10-23,Widget Pro,London,In-Store,Rep-04,198.22,4,20.0,634.3,395.63,238.66999999999996,Enterprise,9
+2024-10-24,Widget Basic,South,Online,Rep-04,74.25,3,20.0,178.2,79.8,98.39999999999999,New,4
+2024-10-24,Service Plan A,Scotland,Online,Rep-10,132.21,5,20.0,528.84,204.16,324.68000000000006,Returning,5
+2024-10-24,Starter Kit,North,Partner,Rep-15,64.25,6,20.0,308.4,131.48,176.92,Enterprise,5
+2024-10-24,Service Plan A,Wales,Online,Rep-13,135.47,2,10.0,243.85,100.48,143.37,New,8
+2024-10-24,Widget Pro,South,In-Store,Rep-15,194.78,5,0.0,973.9,548.08,425.81999999999994,Returning,1
+2024-10-24,Premium Bundle,South,In-Store,Rep-14,357.02,6,15.0,1820.8,1049.53,771.27,New,4
+2024-10-24,Premium Bundle,London,Online,Rep-08,335.47,6,10.0,1811.54,985.78,825.76,Enterprise,1
+2024-10-24,Accessory Pack,Wales,Online,Rep-08,43.06,4,0.0,172.24,101.32,70.92000000000002,Returning,10
+2024-10-24,Premium Bundle,South,Online,Rep-14,318.59,2,15.0,541.6,196.89,344.71000000000004,New,4
+2024-10-24,Service Plan B,North,Online,Rep-01,99.54,8,0.0,796.32,289.45,506.87000000000006,New,4
+2024-10-24,Starter Kit,Scotland,In-Store,Rep-10,57.86,3,0.0,173.58,112.07,61.51000000000002,New,5
+2024-10-25,Service Plan A,North,In-Store,Rep-15,159.84,3,5.0,455.54,218.5,237.04000000000002,New,2
+2024-10-25,Service Plan B,North,In-Store,Rep-10,89.93,4,20.0,287.78,160.24,127.53999999999996,New,4
+2024-10-25,Service Plan A,Scotland,Phone,Rep-13,128.33,3,0.0,384.99,203.38,181.61,Returning,4
+2024-10-25,Widget Basic,South,Online,Rep-07,72.46,5,5.0,344.18,126.88,217.3,Returning,7
+2024-10-25,Service Plan B,London,Online,Rep-07,106.6,4,0.0,426.4,159.16,267.24,New,3
+2024-10-25,Accessory Pack,North,Partner,Rep-10,42.48,6,5.0,242.14,98.07,144.07,Returning,2
+2024-10-26,Widget Basic,Wales,Partner,Rep-02,72.58,4,0.0,290.32,146.04,144.28,Returning,10
+2024-10-26,Premium Bundle,North,Online,Rep-04,359.1,5,0.0,1795.5,966.89,828.61,Returning,6
+2024-10-26,Service Plan B,South,In-Store,Rep-14,103.17,4,15.0,350.78,138.43,212.34999999999997,Enterprise,1
+2024-10-26,Widget Pro,Wales,Online,Rep-03,185.15,4,15.0,629.51,292.77,336.74,Enterprise,10
+2024-10-26,Service Plan B,Wales,Phone,Rep-10,107.9,5,0.0,539.5,323.71,215.79000000000002,New,1
+2024-10-26,Service Plan B,North,Online,Rep-06,111.59,5,0.0,557.95,298.88,259.07000000000005,Returning,9
+2024-10-27,Service Plan A,North,Partner,Rep-12,136.23,3,0.0,408.69,159.15,249.54,New,1
+2024-10-27,Accessory Pack,Midlands,In-Store,Rep-14,34.38,5,0.0,171.9,88.02,83.88000000000001,New,1
+2024-10-27,Starter Kit,South,Online,Rep-05,66.75,3,0.0,200.25,123.06,77.19,Returning,10
+2024-10-27,Widget Basic,Scotland,In-Store,Rep-04,87.37,3,0.0,262.11,147.5,114.61000000000001,Returning,7
+2024-10-27,Service Plan B,North,In-Store,Rep-10,107.77,1,20.0,86.22,34.48,51.74,New,1
+2024-10-28,Widget Pro,North,Online,Rep-15,191.96,4,15.0,652.66,315.13,337.53,Returning,8
+2024-10-29,Premium Bundle,Wales,Phone,Rep-02,308.67,4,0.0,1234.68,705.22,529.46,Returning,5
+2024-10-29,Premium Bundle,London,Online,Rep-11,327.31,5,15.0,1391.07,688.68,702.39,Enterprise,5
+2024-10-29,Service Plan A,London,Online,Rep-03,148.04,5,5.0,703.19,369.59,333.6000000000001,Enterprise,1
+2024-10-29,Service Plan A,Scotland,Online,Rep-08,163.13,6,0.0,978.78,496.72,482.05999999999995,Returning,8
+2024-10-29,Service Plan B,Midlands,Partner,Rep-09,104.83,3,15.0,267.32,121.09,146.23,Returning,4
+2024-10-29,Starter Kit,London,Online,Rep-08,56.36,4,5.0,214.17,125.36,88.80999999999999,Returning,1
+2024-10-30,Service Plan B,London,Online,Rep-02,97.34,6,0.0,584.04,274.04,309.99999999999994,Returning,8
+2024-10-30,Service Plan B,Scotland,In-Store,Rep-14,105.8,4,0.0,423.2,210.9,212.29999999999998,Returning,1
+2024-10-30,Widget Pro,North,Online,Rep-08,183.12,4,10.0,659.23,346.51,312.72,New,1
+2024-10-30,Widget Basic,Wales,Online,Rep-05,73.99,6,15.0,377.35,143.61,233.74,Returning,10
+2024-10-30,Service Plan A,North,Online,Rep-03,136.94,6,10.0,739.48,456.97,282.51,Returning,4
+2024-10-30,Widget Basic,London,In-Store,Rep-05,72.22,4,0.0,288.88,135.4,153.48,Returning,9
+2024-10-31,Service Plan A,London,Online,Rep-08,155.07,4,5.0,589.27,354.38,234.89,Enterprise,6
+2024-10-31,Service Plan A,Wales,Online,Rep-02,139.57,3,0.0,418.71,173.64,245.07,New,3
+2024-10-31,Widget Pro,London,Online,Rep-08,222.41,2,10.0,400.34,189.79,210.54999999999998,New,5
+2024-10-31,Service Plan B,North,Online,Rep-13,103.25,6,20.0,495.6,291.44,204.16000000000003,Returning,1
+2024-11-01,Premium Bundle,North,Online,Rep-07,301.9,4,15.0,1026.46,493.39,533.07,Enterprise,2
+2024-11-01,Starter Kit,South,Partner,Rep-15,62.62,8,0.0,500.96,241.16,259.79999999999995,Returning,2
+2024-11-01,Widget Pro,South,Partner,Rep-12,220.15,7,15.0,1309.89,700.46,609.4300000000001,Returning,9
+2024-11-01,Widget Basic,South,Online,Rep-12,69.2,2,20.0,110.72,47.42,63.3,Enterprise,6
+2024-11-01,Widget Pro,North,Online,Rep-15,178.81,4,15.0,607.95,227.04,380.9100000000001,Returning,3
+2024-11-01,Premium Bundle,North,Online,Rep-14,358.31,4,0.0,1433.24,736.59,696.65,Enterprise,1
+2024-11-01,Widget Basic,London,Online,Rep-04,82.24,5,15.0,349.52,184.03,165.48999999999998,New,3
+2024-11-02,Starter Kit,Midlands,Online,Rep-05,60.72,2,15.0,103.22,47.15,56.07,New,8
+2024-11-02,Service Plan B,Wales,In-Store,Rep-02,88.73,4,5.0,337.17,139.14,198.03000000000003,Returning,10
+2024-11-02,Service Plan B,Wales,Online,Rep-15,103.67,4,10.0,373.21,132.56,240.64999999999998,New,6
+2024-11-02,Accessory Pack,London,In-Store,Rep-11,41.97,4,5.0,159.49,101.53,57.96000000000001,Returning,6
+2024-11-02,Accessory Pack,London,Online,Rep-02,36.8,4,0.0,147.2,65.77,81.42999999999999,New,7
+2024-11-02,Service Plan A,North,In-Store,Rep-10,137.93,3,20.0,331.03,201.56,129.46999999999997,New,10
+2024-11-03,Premium Bundle,Scotland,Online,Rep-14,304.02,4,20.0,972.86,391.53,581.33,Returning,4
+2024-11-03,Widget Pro,London,Online,Rep-06,186.62,4,5.0,709.16,260.35,448.80999999999995,Returning,10
+2024-11-03,Premium Bundle,London,Online,Rep-10,386.78,3,15.0,986.29,460.28,526.01,Returning,3
+2024-11-03,Service Plan A,South,Phone,Rep-10,149.42,3,15.0,381.02,174.43,206.58999999999997,Returning,1
+2024-11-03,Premium Bundle,Midlands,Partner,Rep-14,309.14,2,0.0,618.28,284.87,333.40999999999997,New,10
+2024-11-03,Widget Pro,Midlands,In-Store,Rep-04,171.94,4,0.0,687.76,446.0,241.76,New,4
+2024-11-03,Widget Basic,London,Partner,Rep-14,82.64,4,0.0,330.56,149.32,181.24,New,9
+2024-11-03,Widget Basic,Midlands,In-Store,Rep-06,73.53,1,0.0,73.53,43.04,30.490000000000002,Enterprise,4
+2024-11-04,Service Plan B,Scotland,Partner,Rep-11,96.19,4,0.0,384.76,215.69,169.07,Enterprise,5
+2024-11-04,Accessory Pack,North,In-Store,Rep-12,37.54,2,5.0,71.33,43.83,27.5,Returning,7
+2024-11-04,Starter Kit,South,Online,Rep-11,58.7,2,0.0,117.4,62.53,54.870000000000005,New,2
+2024-11-04,Widget Pro,North,Online,Rep-05,197.69,5,0.0,988.45,577.15,411.30000000000007,New,2
+2024-11-04,Widget Pro,London,Phone,Rep-06,222.3,5,20.0,889.2,518.16,371.0400000000001,Enterprise,5
+2024-11-04,Premium Bundle,London,Online,Rep-07,361.91,3,0.0,1085.73,485.42,600.31,Returning,4
+2024-11-04,Service Plan B,Scotland,Online,Rep-11,113.41,4,20.0,362.91,234.16,128.75000000000003,Returning,9
+2024-11-04,Accessory Pack,Midlands,Phone,Rep-03,38.25,3,20.0,91.8,50.94,40.86,Enterprise,7
+2024-11-04,Service Plan A,Wales,Partner,Rep-04,156.84,3,0.0,470.52,170.5,300.02,Enterprise,1
+2024-11-04,Accessory Pack,Wales,Online,Rep-13,38.38,4,0.0,153.52,93.87,59.650000000000006,New,8
+2024-11-05,Starter Kit,Midlands,Phone,Rep-12,51.14,1,5.0,48.58,20.26,28.319999999999997,Returning,4
+2024-11-05,Premium Bundle,Wales,Partner,Rep-11,360.0,7,10.0,2268.0,1361.1,906.9000000000001,New,2
+2024-11-06,Widget Pro,South,Partner,Rep-06,202.41,3,0.0,607.23,344.15,263.08000000000004,New,8
+2024-11-06,Service Plan B,Midlands,Online,Rep-07,113.01,5,20.0,452.04,258.17,193.87,New,2
+2024-11-06,Widget Pro,Midlands,In-Store,Rep-10,227.33,6,20.0,1091.18,428.26,662.9200000000001,New,8
+2024-11-06,Widget Basic,North,In-Store,Rep-13,87.84,2,0.0,175.68,87.9,87.78,New,3
+2024-11-06,Accessory Pack,Wales,Online,Rep-12,34.71,2,15.0,59.01,21.74,37.269999999999996,Returning,2
+2024-11-06,Premium Bundle,London,Online,Rep-05,393.3,4,0.0,1573.2,931.15,642.0500000000001,Enterprise,6
+2024-11-07,Starter Kit,Scotland,Partner,Rep-09,52.24,4,5.0,198.51,89.2,109.30999999999999,New,2
+2024-11-07,Premium Bundle,Midlands,Online,Rep-15,394.38,2,0.0,788.76,359.83,428.93,Returning,4
+2024-11-07,Starter Kit,North,Phone,Rep-10,56.49,5,5.0,268.33,143.16,125.16999999999999,Returning,1
+2024-11-07,Service Plan A,Wales,In-Store,Rep-03,143.24,4,10.0,515.66,232.03,283.63,New,3
+2024-11-07,Widget Pro,London,Partner,Rep-10,211.74,1,10.0,190.57,97.61,92.96,Returning,10
+2024-11-07,Premium Bundle,Midlands,Online,Rep-15,384.65,6,0.0,2307.9,1240.21,1067.69,Enterprise,7
+2024-11-08,Widget Basic,South,In-Store,Rep-04,78.44,6,20.0,376.51,190.35,186.16,Enterprise,1
+2024-11-08,Service Plan A,Wales,Online,Rep-01,170.42,3,15.0,434.57,192.8,241.76999999999998,Enterprise,2
+2024-11-08,Widget Basic,London,Online,Rep-15,71.71,4,0.0,286.84,134.18,152.65999999999997,New,5
+2024-11-09,Starter Kit,Wales,Online,Rep-07,55.25,7,0.0,386.75,180.71,206.04,Returning,8
+2024-11-09,Widget Pro,North,Online,Rep-02,180.56,2,0.0,361.12,198.12,163.0,New,4
+2024-11-09,Service Plan A,London,Partner,Rep-03,154.37,3,20.0,370.49,160.81,209.68,Returning,2
+2024-11-09,Service Plan A,London,Phone,Rep-14,147.98,5,5.0,702.9,247.74,455.15999999999997,Returning,6
+2024-11-09,Widget Basic,Wales,Online,Rep-03,88.76,3,0.0,266.28,147.98,118.29999999999998,New,3
+2024-11-09,Widget Basic,London,Online,Rep-14,67.45,5,10.0,303.53,153.72,149.80999999999997,Returning,4
+2024-11-09,Widget Basic,London,Partner,Rep-02,71.23,5,0.0,356.15,186.77,169.37999999999997,New,4
+2024-11-10,Widget Pro,North,Partner,Rep-15,212.1,6,0.0,1272.6,734.12,538.4799999999999,New,6
+2024-11-10,Widget Pro,Midlands,Phone,Rep-12,221.34,4,0.0,885.36,490.68,394.68,Returning,2
+2024-11-10,Widget Pro,Wales,Online,Rep-10,226.46,4,0.0,905.84,505.07,400.77000000000004,Returning,7
+2024-11-10,Widget Pro,North,In-Store,Rep-06,179.48,4,0.0,717.92,323.9,394.02,Returning,10
+2024-11-10,Starter Kit,Scotland,In-Store,Rep-06,66.71,6,20.0,320.21,176.3,143.90999999999997,New,1
+2024-11-10,Premium Bundle,London,In-Store,Rep-15,393.02,4,5.0,1493.48,797.13,696.35,Enterprise,2
+2024-11-11,Premium Bundle,North,In-Store,Rep-06,328.57,4,20.0,1051.42,402.24,649.1800000000001,Returning,6
+2024-11-11,Widget Pro,Midlands,Phone,Rep-06,171.56,3,0.0,514.68,190.4,324.28,Returning,3
+2024-11-11,Accessory Pack,South,Online,Rep-08,36.88,2,5.0,70.07,37.34,32.72999999999999,New,9
+2024-11-11,Premium Bundle,Midlands,Online,Rep-06,384.71,5,10.0,1731.2,929.1,802.1,New,3
+2024-11-11,Accessory Pack,London,Online,Rep-05,41.78,5,15.0,177.56,87.95,89.61,Returning,4
+2024-11-11,Widget Pro,Scotland,Online,Rep-03,189.49,4,5.0,720.06,283.53,436.53,New,10
+2024-11-12,Widget Basic,London,In-Store,Rep-05,74.23,4,0.0,296.92,164.22,132.70000000000002,Returning,5
+2024-11-12,Service Plan B,London,In-Store,Rep-11,87.22,3,10.0,235.49,117.79,117.7,Enterprise,5
+2024-11-12,Accessory Pack,Scotland,Partner,Rep-05,35.47,4,0.0,141.88,69.63,72.25,Returning,5
+2024-11-12,Premium Bundle,Wales,Partner,Rep-07,379.97,6,10.0,2051.84,953.6,1098.2400000000002,Returning,5
+2024-11-12,Premium Bundle,Scotland,Online,Rep-11,339.31,6,0.0,2035.86,950.79,1085.07,Returning,3
+2024-11-12,Widget Basic,Scotland,In-Store,Rep-08,87.47,2,20.0,139.95,74.71,65.24,Returning,9
+2024-11-12,Service Plan A,Scotland,In-Store,Rep-07,131.68,3,0.0,395.04,168.4,226.64000000000001,Enterprise,5
+2024-11-12,Starter Kit,London,Phone,Rep-08,59.88,5,20.0,239.52,104.12,135.4,Enterprise,9
+2024-11-12,Widget Pro,Wales,Online,Rep-14,225.67,4,10.0,812.41,380.66,431.74999999999994,New,4
+2024-11-12,Service Plan B,South,Partner,Rep-05,111.31,3,10.0,300.54,126.31,174.23000000000002,Returning,10
+2024-11-12,Accessory Pack,London,Online,Rep-14,39.78,6,5.0,226.75,102.67,124.08,New,5
+2024-11-12,Service Plan A,London,Phone,Rep-14,147.14,4,5.0,559.13,325.74,233.39,Returning,8
+2024-11-12,Accessory Pack,South,Phone,Rep-01,39.95,4,15.0,135.83,87.19,48.640000000000015,New,8
+2024-11-13,Premium Bundle,North,In-Store,Rep-13,318.66,5,5.0,1513.64,880.94,632.7,Returning,7
+2024-11-13,Starter Kit,Wales,In-Store,Rep-04,66.41,4,15.0,225.79,104.27,121.52,Returning,4
+2024-11-13,Widget Pro,Wales,Phone,Rep-07,182.71,2,0.0,365.42,187.96,177.46,New,1
+2024-11-13,Service Plan B,London,Phone,Rep-12,109.37,4,20.0,349.98,187.48,162.50000000000003,New,6
+2024-11-13,Widget Pro,London,Partner,Rep-12,182.02,3,5.0,518.76,278.86,239.89999999999998,New,7
+2024-11-14,Widget Basic,London,Phone,Rep-02,81.29,7,5.0,540.58,199.52,341.06000000000006,New,10
+2024-11-14,Service Plan B,Midlands,In-Store,Rep-09,84.26,2,0.0,168.52,103.8,64.72000000000001,Returning,8
+2024-11-14,Widget Basic,Midlands,Online,Rep-11,76.48,2,0.0,152.96,70.69,82.27000000000001,Returning,2
+2024-11-14,Service Plan B,Scotland,Online,Rep-13,109.97,2,15.0,186.95,112.94,74.00999999999999,Returning,4
+2024-11-15,Service Plan B,North,In-Store,Rep-02,87.25,5,10.0,392.62,228.9,163.72,New,6
+2024-11-15,Premium Bundle,North,Online,Rep-07,337.09,5,0.0,1685.45,851.31,834.1400000000001,Returning,10
+2024-11-15,Widget Basic,Midlands,Online,Rep-14,76.8,6,15.0,391.68,203.49,188.19,Returning,3
+2024-11-15,Widget Basic,Scotland,Online,Rep-12,72.67,4,10.0,261.61,128.42,133.19000000000003,Enterprise,2
+2024-11-15,Service Plan B,Wales,Partner,Rep-08,93.19,6,0.0,559.14,359.16,199.97999999999996,Enterprise,2
+2024-11-16,Service Plan B,Midlands,In-Store,Rep-07,94.7,3,0.0,284.1,136.16,147.94000000000003,New,8
+2024-11-16,Service Plan A,Scotland,Online,Rep-14,150.17,7,20.0,840.95,309.29,531.6600000000001,Returning,2
+2024-11-16,Accessory Pack,Wales,In-Store,Rep-08,34.66,2,0.0,69.32,39.13,30.18999999999999,New,4
+2024-11-17,Widget Basic,South,Phone,Rep-02,89.53,7,0.0,626.71,230.5,396.21000000000004,New,9
+2024-11-17,Widget Basic,North,Online,Rep-11,90.13,4,10.0,324.47,150.42,174.05000000000004,Enterprise,10
+2024-11-17,Accessory Pack,Scotland,Online,Rep-09,37.92,5,0.0,189.6,66.52,123.08,New,10
+2024-11-17,Widget Basic,Wales,In-Store,Rep-05,75.0,5,0.0,375.0,227.91,147.09,New,1
+2024-11-17,Premium Bundle,North,Online,Rep-06,362.71,9,0.0,3264.39,2039.85,1224.54,New,9
+2024-11-18,Service Plan B,Wales,Partner,Rep-05,98.55,6,20.0,473.04,214.11,258.93,Enterprise,4
+2024-11-18,Widget Pro,London,Partner,Rep-04,183.98,4,5.0,699.12,425.61,273.51,New,7
+2024-11-18,Service Plan A,Wales,Partner,Rep-12,165.87,4,10.0,597.13,296.68,300.45,Enterprise,10
+2024-11-18,Widget Pro,North,Phone,Rep-15,198.27,6,20.0,951.7,407.56,544.1400000000001,New,5
+2024-11-18,Starter Kit,Midlands,In-Store,Rep-13,67.68,2,5.0,128.59,46.73,81.86000000000001,Returning,1
+2024-11-18,Widget Basic,Midlands,Partner,Rep-11,87.11,5,5.0,413.77,190.86,222.90999999999997,New,2
+2024-11-18,Widget Basic,London,Online,Rep-11,76.88,3,0.0,230.64,103.89,126.74999999999999,Returning,8
+2024-11-19,Widget Basic,London,Partner,Rep-15,79.05,4,20.0,252.96,113.54,139.42000000000002,Returning,8
+2024-11-20,Widget Pro,London,Online,Rep-04,172.76,5,0.0,863.8,382.01,481.78999999999996,Returning,5
+2024-11-20,Starter Kit,Midlands,In-Store,Rep-10,66.28,5,0.0,331.4,201.09,130.30999999999997,Returning,5
+2024-11-20,Service Plan A,Wales,Online,Rep-01,160.34,5,0.0,801.7,316.79,484.91,Returning,5
+2024-11-20,Widget Basic,London,Phone,Rep-10,80.96,3,0.0,242.88,137.49,105.38999999999999,New,1
+2024-11-20,Premium Bundle,South,Online,Rep-14,315.15,2,0.0,630.3,307.36,322.93999999999994,New,3
+2024-11-20,Premium Bundle,Scotland,In-Store,Rep-05,378.57,3,5.0,1078.92,616.74,462.18000000000006,Returning,5
+2024-11-21,Starter Kit,Scotland,Online,Rep-06,53.53,2,0.0,107.06,44.04,63.02,New,8
+2024-11-21,Widget Pro,Scotland,Online,Rep-13,176.41,4,0.0,705.64,390.31,315.33,New,2
+2024-11-21,Premium Bundle,Scotland,In-Store,Rep-08,384.45,5,20.0,1537.8,601.1,936.6999999999999,Enterprise,8
+2024-11-21,Widget Pro,Midlands,Online,Rep-05,214.33,4,0.0,857.32,314.85,542.47,Enterprise,3
+2024-11-21,Starter Kit,South,Online,Rep-14,62.47,3,20.0,149.93,54.43,95.5,New,6
+2024-11-21,Accessory Pack,London,Online,Rep-02,34.3,4,10.0,123.48,49.45,74.03,New,2
+2024-11-22,Widget Pro,Wales,Online,Rep-05,218.34,7,0.0,1528.38,919.08,609.3000000000001,New,7
+2024-11-22,Widget Basic,South,Partner,Rep-09,84.4,5,10.0,379.8,167.7,212.10000000000002,Returning,5
+2024-11-22,Widget Basic,London,In-Store,Rep-01,72.49,1,5.0,68.87,38.01,30.860000000000007,New,8
+2024-11-22,Starter Kit,South,Online,Rep-11,51.47,2,15.0,87.5,53.02,34.48,Returning,8
+2024-11-23,Service Plan A,London,Partner,Rep-02,170.57,4,0.0,682.28,428.31,253.96999999999997,New,7
+2024-11-23,Starter Kit,South,Partner,Rep-11,57.1,6,0.0,342.6,189.4,153.20000000000002,Enterprise,4
+2024-11-23,Widget Pro,London,Online,Rep-01,217.51,2,5.0,413.27,187.41,225.85999999999999,New,1
+2024-11-23,Service Plan A,Midlands,Online,Rep-07,169.26,2,15.0,287.74,177.12,110.62,New,6
+2024-11-23,Service Plan B,North,Online,Rep-13,103.94,4,0.0,415.76,163.75,252.01,New,3
+2024-11-23,Premium Bundle,Scotland,Online,Rep-04,297.42,4,20.0,951.74,543.51,408.23,New,4
+2024-11-23,Widget Basic,Midlands,In-Store,Rep-09,68.24,3,0.0,204.72,119.66,85.06,New,2
+2024-11-24,Accessory Pack,Wales,Online,Rep-10,38.04,4,0.0,152.16,86.4,65.75999999999999,New,8
+2024-11-24,Widget Basic,South,Partner,Rep-08,84.1,5,10.0,378.45,153.98,224.47,New,2
+2024-11-24,Premium Bundle,North,In-Store,Rep-03,352.35,3,5.0,1004.2,439.29,564.9100000000001,Enterprise,6
+2024-11-24,Widget Pro,North,Partner,Rep-11,225.37,4,5.0,856.41,329.94,526.47,Enterprise,8
+2024-11-24,Widget Pro,North,Partner,Rep-08,194.85,3,0.0,584.55,208.85,375.69999999999993,Returning,6
+2024-11-25,Widget Pro,London,In-Store,Rep-03,204.38,5,5.0,970.8,377.63,593.17,New,6
+2024-11-25,Service Plan B,London,Online,Rep-03,103.63,3,0.0,310.89,132.17,178.72,Returning,9
+2024-11-25,Premium Bundle,Scotland,In-Store,Rep-02,379.99,3,0.0,1139.97,625.92,514.0500000000001,New,8
+2024-11-25,Widget Pro,South,Online,Rep-15,187.78,6,0.0,1126.68,394.5,732.1800000000001,Returning,4
+2024-11-26,Premium Bundle,London,In-Store,Rep-11,380.74,7,5.0,2531.92,1391.41,1140.51,New,2
+2024-11-26,Starter Kit,South,In-Store,Rep-14,61.99,2,15.0,105.38,60.51,44.87,Enterprise,10
+2024-11-26,Widget Pro,Wales,Online,Rep-08,194.72,8,15.0,1324.1,576.52,747.5799999999999,New,3
+2024-11-26,Service Plan B,Midlands,In-Store,Rep-11,90.18,3,20.0,216.43,100.26,116.17,Returning,2
+2024-11-26,Accessory Pack,Midlands,In-Store,Rep-05,43.15,3,0.0,129.45,53.12,76.32999999999998,Enterprise,1
+2024-11-26,Premium Bundle,North,In-Store,Rep-09,354.29,3,20.0,850.3,368.54,481.75999999999993,Returning,8
+2024-11-27,Widget Pro,North,Online,Rep-11,186.06,6,0.0,1116.36,392.02,724.3399999999999,Returning,6
+2024-11-27,Premium Bundle,North,Online,Rep-10,339.19,4,15.0,1153.25,502.94,650.31,Returning,7
+2024-11-27,Widget Pro,Wales,Partner,Rep-05,191.71,6,0.0,1150.26,582.14,568.12,Returning,2
+2024-11-27,Starter Kit,North,Online,Rep-05,54.05,3,0.0,162.15,85.57,76.58000000000001,Returning,8
+2024-11-27,Widget Pro,South,Online,Rep-08,207.08,4,15.0,704.07,332.31,371.76000000000005,New,2
+2024-11-27,Service Plan A,Midlands,In-Store,Rep-04,148.04,4,0.0,592.16,291.01,301.15,Returning,10
+2024-11-27,Starter Kit,London,Phone,Rep-10,54.48,4,0.0,217.92,90.37,127.54999999999998,New,6
+2024-11-28,Service Plan A,Midlands,In-Store,Rep-15,156.51,4,0.0,626.04,292.23,333.80999999999995,Enterprise,10
+2024-11-28,Starter Kit,London,In-Store,Rep-06,58.01,4,20.0,185.63,79.65,105.97999999999999,Enterprise,2
+2024-11-28,Accessory Pack,South,Partner,Rep-12,41.19,5,5.0,195.65,93.91,101.74000000000001,Returning,4
+2024-11-28,Service Plan B,Scotland,Online,Rep-02,108.42,3,5.0,309.0,115.64,193.36,New,7
+2024-11-29,Widget Pro,Scotland,Online,Rep-05,204.45,3,10.0,552.02,325.37,226.64999999999998,New,7
+2024-11-29,Service Plan A,London,In-Store,Rep-15,153.46,5,20.0,613.84,252.36,361.48,New,2
+2024-11-29,Widget Pro,Midlands,Online,Rep-07,179.16,3,0.0,537.48,219.56,317.92,New,4
+2024-11-29,Service Plan B,Wales,Partner,Rep-03,90.7,4,0.0,362.8,218.52,144.28,Returning,10
+2024-11-30,Widget Pro,North,In-Store,Rep-04,213.93,6,0.0,1283.58,579.52,704.06,Returning,3
+2024-11-30,Accessory Pack,North,Phone,Rep-08,33.38,1,20.0,26.7,15.09,11.61,New,7
+2024-11-30,Accessory Pack,London,In-Store,Rep-04,35.03,5,0.0,175.15,65.51,109.64,New,2
+2024-11-30,Starter Kit,South,Online,Rep-01,57.84,4,10.0,208.22,112.78,95.44,New,7
+2024-11-30,Service Plan A,London,In-Store,Rep-14,152.21,2,20.0,243.54,133.91,109.63,New,3
+2024-12-01,Widget Pro,Midlands,Phone,Rep-10,187.81,2,0.0,375.62,229.51,146.11,Enterprise,8
+2024-12-01,Widget Basic,Wales,Phone,Rep-10,79.66,8,0.0,637.28,405.73,231.54999999999995,Enterprise,8
+2024-12-01,Starter Kit,Scotland,Online,Rep-04,62.34,6,0.0,374.04,133.72,240.32000000000002,Enterprise,1
+2024-12-02,Service Plan A,North,Partner,Rep-11,136.31,1,20.0,109.05,59.6,49.449999999999996,Enterprise,2
+2024-12-02,Service Plan B,Midlands,Phone,Rep-07,107.43,1,5.0,102.06,61.38,40.68,Returning,5
+2024-12-02,Starter Kit,South,Online,Rep-10,61.93,4,10.0,222.95,120.0,102.94999999999999,Enterprise,6
+2024-12-02,Service Plan A,South,Partner,Rep-08,151.76,2,0.0,303.52,145.44,158.07999999999998,Returning,1
+2024-12-03,Widget Pro,South,Online,Rep-10,191.41,4,0.0,765.64,311.41,454.22999999999996,Returning,6
+2024-12-03,Starter Kit,Wales,Online,Rep-14,67.64,2,0.0,135.28,81.98,53.3,New,10
+2024-12-03,Widget Basic,North,Phone,Rep-15,74.28,7,20.0,415.97,264.59,151.38000000000005,New,4
+2024-12-03,Service Plan A,Midlands,In-Store,Rep-08,128.74,1,10.0,115.87,61.49,54.38,Returning,1
+2024-12-03,Widget Basic,North,Online,Rep-15,75.12,4,20.0,240.38,112.58,127.8,New,10
+2024-12-03,Premium Bundle,Midlands,Online,Rep-06,325.75,1,0.0,325.75,177.75,148.0,Returning,3
+2024-12-04,Widget Pro,South,Online,Rep-05,199.95,5,0.0,999.75,439.78,559.97,Returning,9
+2024-12-04,Premium Bundle,North,In-Store,Rep-11,388.03,4,15.0,1319.3,489.23,830.0699999999999,Returning,5
+2024-12-04,Widget Basic,Midlands,Online,Rep-10,76.96,5,0.0,384.8,205.15,179.65,Returning,10
+2024-12-05,Premium Bundle,Wales,Phone,Rep-14,313.77,3,20.0,753.05,415.41,337.63999999999993,Enterprise,10
+2024-12-05,Widget Basic,North,Online,Rep-02,83.62,9,0.0,752.58,321.28,431.30000000000007,New,10
+2024-12-06,Widget Pro,Scotland,Online,Rep-10,222.87,2,0.0,445.74,273.37,172.37,New,4
+2024-12-06,Widget Pro,London,In-Store,Rep-03,217.01,4,0.0,868.04,456.27,411.77,New,10
+2024-12-06,Accessory Pack,Wales,In-Store,Rep-03,36.79,9,10.0,298.0,138.0,160.0,Returning,5
+2024-12-07,Starter Kit,South,Online,Rep-11,51.32,3,15.0,130.87,52.21,78.66,New,3
+2024-12-07,Accessory Pack,South,In-Store,Rep-09,41.13,3,20.0,98.71,44.78,53.92999999999999,Enterprise,10
+2024-12-07,Widget Basic,South,Online,Rep-13,82.23,4,0.0,328.92,155.46,173.46,Returning,2
+2024-12-07,Premium Bundle,Wales,Partner,Rep-14,378.76,3,5.0,1079.47,619.28,460.19000000000005,Returning,10
+2024-12-07,Premium Bundle,Midlands,In-Store,Rep-14,400.8,3,0.0,1202.4,494.96,707.44,Returning,4
+2024-12-08,Service Plan B,North,Partner,Rep-02,85.59,6,10.0,462.19,209.09,253.1,New,2
+2024-12-08,Service Plan B,North,Online,Rep-06,105.55,3,0.0,316.65,161.61,155.03999999999996,New,10
+2024-12-08,Starter Kit,South,Phone,Rep-05,59.59,2,15.0,101.3,65.16,36.14,Returning,7
+2024-12-08,Premium Bundle,Wales,Online,Rep-06,393.41,3,15.0,1003.2,414.55,588.6500000000001,Enterprise,5
+2024-12-08,Widget Basic,Midlands,In-Store,Rep-09,79.81,2,20.0,127.7,79.18,48.519999999999996,New,7
+2024-12-08,Widget Pro,Midlands,In-Store,Rep-03,221.72,4,0.0,886.88,566.26,320.62,New,9
+2024-12-09,Service Plan A,Scotland,Online,Rep-02,145.53,2,0.0,291.06,133.05,158.01,New,5
+2024-12-09,Premium Bundle,Scotland,Phone,Rep-10,335.4,1,15.0,285.09,100.96,184.13,New,2
+2024-12-09,Starter Kit,London,Online,Rep-02,55.4,4,0.0,221.6,115.76,105.83999999999999,Returning,10
+2024-12-09,Premium Bundle,Wales,Online,Rep-05,363.08,5,0.0,1815.4,768.94,1046.46,New,2
+2024-12-10,Accessory Pack,Midlands,Partner,Rep-13,34.5,5,5.0,163.88,71.68,92.19999999999999,New,6
+2024-12-10,Premium Bundle,North,In-Store,Rep-05,383.52,5,0.0,1917.6,1069.63,847.9699999999998,New,7
+2024-12-10,Widget Basic,Wales,In-Store,Rep-06,82.69,8,10.0,595.37,242.37,353.0,Returning,1
+2024-12-10,Widget Basic,North,Phone,Rep-08,74.65,8,20.0,477.76,227.03,250.73,Returning,5
+2024-12-10,Service Plan A,Scotland,Partner,Rep-15,168.14,4,0.0,672.56,397.48,275.0799999999999,Returning,1
+2024-12-11,Premium Bundle,Wales,Partner,Rep-06,360.85,2,15.0,613.45,327.68,285.77000000000004,New,9
+2024-12-11,Widget Basic,South,Phone,Rep-12,87.19,3,0.0,261.57,115.69,145.88,Returning,8
+2024-12-11,Widget Basic,Midlands,Online,Rep-15,83.52,6,5.0,476.06,308.61,167.45,New,3
+2024-12-12,Accessory Pack,Midlands,Partner,Rep-12,34.19,5,0.0,170.95,94.82,76.13,Returning,1
+2024-12-12,Service Plan B,London,Phone,Rep-13,109.8,4,0.0,439.2,250.11,189.08999999999997,New,1
+2024-12-12,Widget Pro,Midlands,Phone,Rep-10,187.96,3,0.0,563.88,297.76,266.12,New,9
+2024-12-12,Accessory Pack,London,Online,Rep-03,36.99,2,20.0,59.18,29.18,30.0,Returning,3
+2024-12-13,Premium Bundle,London,Partner,Rep-12,305.46,6,0.0,1832.76,1183.75,649.01,Returning,9
+2024-12-13,Starter Kit,South,In-Store,Rep-12,64.52,4,0.0,258.08,144.0,114.07999999999998,Returning,8
+2024-12-13,Accessory Pack,London,Partner,Rep-12,34.9,2,5.0,66.31,28.66,37.650000000000006,Returning,8
+2024-12-13,Service Plan B,London,Online,Rep-02,87.75,4,15.0,298.35,152.95,145.40000000000003,Enterprise,8
+2024-12-13,Service Plan B,London,Online,Rep-01,89.97,5,15.0,382.37,167.72,214.65,New,8
+2024-12-14,Widget Basic,South,Partner,Rep-12,72.48,4,5.0,275.42,126.41,149.01000000000002,New,8
+2024-12-14,Widget Pro,London,Phone,Rep-08,193.6,2,15.0,329.12,150.64,178.48000000000002,Enterprise,5
+2024-12-14,Widget Basic,London,Online,Rep-14,88.09,7,20.0,493.3,318.07,175.23000000000002,Returning,9
+2024-12-14,Service Plan A,Wales,Online,Rep-01,135.9,6,0.0,815.4,386.22,429.17999999999995,Returning,7
+2024-12-14,Accessory Pack,South,Online,Rep-15,40.01,4,5.0,152.04,91.88,60.16,Returning,9
+2024-12-14,Premium Bundle,South,In-Store,Rep-08,366.79,1,15.0,311.77,154.39,157.38,Returning,5
+2024-12-14,Widget Pro,London,Online,Rep-12,182.62,2,20.0,292.19,181.13,111.06,New,6
+2024-12-15,Service Plan B,London,Online,Rep-01,111.06,4,10.0,399.82,152.09,247.73,New,6
+2024-12-15,Service Plan B,Midlands,Partner,Rep-06,111.37,4,10.0,400.93,158.95,241.98000000000002,Enterprise,2
+2024-12-15,Service Plan B,London,Partner,Rep-08,100.27,6,20.0,481.3,172.86,308.44,New,2
+2024-12-15,Widget Basic,London,Partner,Rep-15,85.16,5,0.0,425.8,209.26,216.54000000000002,Returning,9
+2024-12-16,Widget Basic,South,Partner,Rep-05,84.63,5,0.0,423.15,229.8,193.34999999999997,New,9
+2024-12-16,Widget Pro,Midlands,In-Store,Rep-05,178.99,6,0.0,1073.94,539.37,534.57,Enterprise,4
+2024-12-16,Starter Kit,Midlands,Online,Rep-13,57.06,6,0.0,342.36,205.08,137.28,New,8
+2024-12-16,Widget Basic,Scotland,Online,Rep-01,77.28,2,20.0,123.65,43.83,79.82000000000001,New,2
+2024-12-16,Service Plan A,South,Partner,Rep-01,166.9,2,0.0,333.8,136.64,197.16000000000003,Returning,4
+2024-12-16,Service Plan A,Scotland,Online,Rep-05,152.33,6,0.0,913.98,354.91,559.0699999999999,New,7
+2024-12-16,Service Plan B,Scotland,Online,Rep-07,101.99,2,10.0,183.58,92.58,91.00000000000001,Returning,9
+2024-12-16,Accessory Pack,Wales,Online,Rep-13,40.47,3,10.0,109.27,46.71,62.559999999999995,Returning,5
+2024-12-16,Service Plan B,Scotland,In-Store,Rep-12,96.04,3,5.0,273.71,147.77,125.93999999999997,Returning,4
+2024-12-16,Service Plan A,Midlands,In-Store,Rep-15,167.52,5,15.0,711.96,335.54,376.42,New,7
+2024-12-16,Widget Basic,South,Online,Rep-12,68.04,3,0.0,204.12,72.17,131.95,New,8
+2024-12-16,Starter Kit,North,Phone,Rep-15,55.03,5,5.0,261.39,138.0,123.38999999999999,New,3
+2024-12-17,Widget Pro,Midlands,In-Store,Rep-05,219.16,8,10.0,1577.95,689.18,888.7700000000001,Returning,7
+2024-12-17,Starter Kit,London,Online,Rep-12,60.51,3,10.0,163.38,93.79,69.58999999999999,Returning,3
+2024-12-17,Service Plan B,Midlands,In-Store,Rep-04,92.56,4,15.0,314.7,141.62,173.07999999999998,Returning,4
+2024-12-17,Widget Pro,North,Online,Rep-14,176.56,5,0.0,882.8,456.1,426.69999999999993,New,5
+2024-12-17,Widget Pro,Wales,Partner,Rep-15,186.96,6,0.0,1121.76,673.52,448.24,New,4
+2024-12-17,Widget Basic,London,In-Store,Rep-12,79.12,4,0.0,316.48,131.84,184.64000000000001,Returning,6
+2024-12-17,Service Plan B,London,Online,Rep-11,87.43,7,0.0,612.01,240.9,371.11,New,7
+2024-12-18,Widget Pro,Midlands,Online,Rep-06,189.6,4,0.0,758.4,299.17,459.22999999999996,Returning,5
+2024-12-18,Widget Pro,London,In-Store,Rep-04,185.05,5,0.0,925.25,423.86,501.39,Returning,1
+2024-12-18,Service Plan A,Wales,Phone,Rep-12,158.0,4,0.0,632.0,252.14,379.86,Enterprise,3
+2024-12-18,Widget Pro,London,Online,Rep-10,226.04,4,10.0,813.74,444.61,369.13,Enterprise,9
+2024-12-18,Widget Basic,London,Online,Rep-11,72.57,4,10.0,261.25,98.85,162.4,Returning,2
+2024-12-18,Service Plan B,South,In-Store,Rep-11,95.24,4,10.0,342.86,131.88,210.98000000000002,Enterprise,9
+2024-12-18,Premium Bundle,North,In-Store,Rep-11,330.62,3,10.0,892.67,368.01,524.66,Returning,6
+2024-12-19,Accessory Pack,London,Online,Rep-07,34.51,2,15.0,58.67,35.41,23.260000000000005,Returning,6
+2024-12-19,Widget Pro,London,Online,Rep-04,219.91,4,10.0,791.68,290.53,501.15,New,2
+2024-12-19,Widget Pro,London,In-Store,Rep-06,180.73,6,15.0,921.72,433.61,488.11,Returning,5
+2024-12-19,Accessory Pack,North,In-Store,Rep-12,34.0,6,5.0,193.8,113.75,80.05000000000001,New,8
+2024-12-19,Premium Bundle,Midlands,Partner,Rep-08,325.02,2,0.0,650.04,237.22,412.81999999999994,Returning,10
+2024-12-20,Service Plan A,Midlands,Online,Rep-07,155.56,4,20.0,497.79,322.32,175.47000000000003,New,2
+2024-12-20,Service Plan A,Scotland,Online,Rep-11,170.96,5,0.0,854.8,317.57,537.23,New,6
+2024-12-20,Service Plan A,South,In-Store,Rep-02,149.51,3,10.0,403.68,235.29,168.39000000000001,New,8
+2024-12-20,Accessory Pack,Scotland,Online,Rep-15,41.58,6,5.0,237.01,131.34,105.66999999999999,New,8
+2024-12-20,Widget Pro,Midlands,Online,Rep-04,189.48,4,0.0,757.92,423.59,334.33,New,4
+2024-12-21,Widget Basic,London,In-Store,Rep-14,89.34,4,0.0,357.36,228.66,128.70000000000002,Returning,9
+2024-12-21,Service Plan B,London,In-Store,Rep-02,92.46,4,15.0,314.36,193.33,121.03,Enterprise,1
+2024-12-21,Widget Pro,North,In-Store,Rep-07,186.95,3,5.0,532.81,296.11,236.69999999999993,Enterprise,1
+2024-12-22,Starter Kit,London,Online,Rep-03,65.54,3,5.0,186.79,86.79,99.99999999999999,Enterprise,10
+2024-12-22,Service Plan B,North,In-Store,Rep-13,86.84,5,15.0,369.07,224.04,145.03,Returning,1
+2024-12-22,Widget Basic,London,Online,Rep-06,68.89,8,15.0,468.45,166.53,301.91999999999996,Returning,1
+2024-12-22,Premium Bundle,Wales,In-Store,Rep-10,359.27,4,0.0,1437.08,742.77,694.31,New,9
+2024-12-22,Starter Kit,London,Online,Rep-06,56.13,3,10.0,151.55,91.75,59.80000000000001,Enterprise,2
+2024-12-23,Service Plan A,London,Online,Rep-02,128.53,6,10.0,694.06,286.61,407.44999999999993,New,2
+2024-12-23,Service Plan B,Scotland,Partner,Rep-09,90.45,2,0.0,180.9,79.86,101.04,Enterprise,9
+2024-12-23,Service Plan A,North,Online,Rep-01,158.03,5,0.0,790.15,442.88,347.27,New,9
+2024-12-23,Service Plan A,London,In-Store,Rep-14,128.15,1,0.0,128.15,47.49,80.66,New,6
+2024-12-23,Widget Pro,London,In-Store,Rep-11,215.55,3,0.0,646.65,248.75,397.9,Returning,7
+2024-12-23,Accessory Pack,North,In-Store,Rep-12,37.88,4,10.0,136.37,85.32,51.05000000000001,New,4
+2024-12-23,Widget Basic,Midlands,In-Store,Rep-11,81.73,2,0.0,163.46,61.67,101.79,New,2
+2024-12-24,Service Plan B,Midlands,In-Store,Rep-04,86.86,3,0.0,260.58,109.37,151.20999999999998,Enterprise,10
+2024-12-24,Starter Kit,Scotland,Phone,Rep-14,63.95,4,20.0,204.64,106.71,97.92999999999999,New,3
+2024-12-24,Premium Bundle,London,In-Store,Rep-06,354.7,7,0.0,2482.9,1279.61,1203.2900000000002,New,9
+2024-12-24,Widget Pro,South,Online,Rep-14,185.43,4,20.0,593.38,323.59,269.79,Returning,5
+2024-12-24,Widget Basic,North,Partner,Rep-09,73.53,4,15.0,250.0,144.77,105.22999999999999,New,8
+2024-12-24,Widget Pro,North,Partner,Rep-04,191.07,5,10.0,859.82,543.18,316.6400000000001,New,3
+2024-12-25,Service Plan B,Midlands,Online,Rep-02,98.31,2,15.0,167.13,61.16,105.97,Returning,10
+2024-12-25,Widget Basic,London,Online,Rep-03,69.98,5,10.0,314.91,188.35,126.56000000000003,Enterprise,2
+2024-12-25,Accessory Pack,Wales,In-Store,Rep-08,42.18,7,15.0,250.97,107.07,143.9,Returning,1
+2024-12-25,Service Plan A,London,Phone,Rep-08,165.75,5,10.0,745.88,375.82,370.06,Enterprise,8
+2024-12-25,Widget Basic,Midlands,In-Store,Rep-04,70.78,5,0.0,353.9,201.82,152.07999999999998,New,3
+2024-12-25,Widget Basic,London,Partner,Rep-10,82.57,6,5.0,470.65,246.16,224.48999999999998,Enterprise,6
+2024-12-25,Widget Pro,Wales,In-Store,Rep-07,183.82,4,0.0,735.28,402.63,332.65,Returning,9
+2024-12-25,Widget Pro,North,Phone,Rep-15,181.45,3,0.0,544.35,349.71,194.64000000000004,Returning,8
+2024-12-26,Service Plan B,Midlands,Phone,Rep-05,108.81,4,0.0,435.24,212.25,222.99,New,9
+2024-12-26,Widget Pro,South,Online,Rep-03,171.67,3,20.0,412.01,197.73,214.28,Returning,3
+2024-12-26,Service Plan B,Midlands,Partner,Rep-05,100.63,3,15.0,256.61,158.59,98.02000000000001,New,2
+2024-12-26,Service Plan B,Midlands,Phone,Rep-05,89.88,5,0.0,449.4,164.92,284.48,Enterprise,4
+2024-12-26,Accessory Pack,Wales,Online,Rep-13,40.57,2,0.0,81.14,32.75,48.39,New,8
+2024-12-27,Widget Pro,London,In-Store,Rep-02,219.8,3,0.0,659.4,292.05,367.34999999999997,New,10
+2024-12-27,Widget Pro,Midlands,Partner,Rep-13,176.64,3,5.0,503.42,212.35,291.07000000000005,Returning,1
+2024-12-28,Service Plan A,North,Partner,Rep-09,135.47,3,0.0,406.41,153.96,252.45000000000002,Returning,1
+2024-12-28,Premium Bundle,London,Online,Rep-11,395.85,4,20.0,1266.72,803.2,463.52,Returning,3
+2024-12-28,Service Plan A,North,Online,Rep-05,146.27,5,0.0,731.35,398.17,333.18,Returning,6
+2024-12-28,Widget Pro,London,Online,Rep-05,180.83,2,5.0,343.58,151.18,192.39999999999998,New,5
+2024-12-29,Widget Pro,South,Online,Rep-13,172.93,4,20.0,553.38,331.97,221.40999999999997,Enterprise,1
+2024-12-30,Service Plan A,London,Partner,Rep-09,164.86,3,0.0,494.58,275.13,219.45,New,1
+2024-12-30,Premium Bundle,Scotland,Partner,Rep-04,307.38,1,10.0,276.64,123.48,153.15999999999997,Returning,2
+2024-12-30,Accessory Pack,South,Partner,Rep-14,35.89,4,20.0,114.85,66.3,48.55,New,3
+2024-12-30,Widget Basic,North,Online,Rep-05,73.55,4,5.0,279.49,177.7,101.79000000000002,New,4
+2024-12-30,Starter Kit,North,Online,Rep-02,51.92,4,15.0,176.53,104.84,71.69,Enterprise,7
+2024-12-30,Widget Basic,Midlands,Online,Rep-10,81.33,3,15.0,207.39,95.04,112.34999999999998,New,6
+2024-12-30,Accessory Pack,Wales,Online,Rep-13,40.53,1,15.0,34.45,15.29,19.160000000000004,Returning,7
