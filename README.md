@@ -4,9 +4,16 @@
 
 A data analysis agent that answers plain-English business questions about a CSV file. Claude decides which analysis tools to call (inspect, query, metrics, anomaly detection), the tools run locally in pandas, and the results go back to Claude until it can answer.
 
-![Python](https://img.shields.io/badge/Python-3-blue)
-![Claude API](https://img.shields.io/badge/Claude_API-Tool_Use-blueviolet)
-![Licence](https://img.shields.io/badge/Licence-MIT-green)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude_API-tool_use-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Data](https://img.shields.io/badge/Data-synthetic-64748b?style=flat-square)
+![Licence](https://img.shields.io/badge/Licence-MIT-2ea44f?style=flat-square)
+
+<p align="center">
+  <a href="https://megghasharma.github.io/business-insights-agent/"><img src="docs/images/agent-walkthrough.png" alt="Walkthrough page: the agent calls inspect_data and query_data on the sales data, then answers which region has the highest profit margin" width="900"></a>
+  <br><sub>The <a href="https://megghasharma.github.io/business-insights-agent/">walkthrough page</a>. The tool calls and their outputs are real; the questions and the agent's wording are scripted.</sub>
+</p>
 
 ## What it does
 
@@ -28,6 +35,24 @@ Claude chooses the tools and their order. The loop ends when Claude replies with
 1. The question goes to the Claude API together with the tool definitions.
 2. Claude replies with tool calls, which run locally in Python and pandas.
 3. The tool results go back to Claude, and the loop repeats until Claude answers without calling a tool.
+
+```mermaid
+sequenceDiagram
+    actor U as User
+    participant A as agent.py
+    participant C as Claude API
+    participant T as DataTools (pandas)
+    U->>A: question and CSV path
+    A->>C: question and tool definitions
+    loop until Claude answers without a tool call (at most 10 turns)
+        C-->>A: tool calls
+        A->>T: run each tool on the data
+        T-->>A: results as JSON
+        A->>C: tool results
+    end
+    C-->>A: final answer
+    A-->>U: printed answer
+```
 
 ### Tools
 
@@ -98,6 +123,7 @@ Python, pandas, NumPy, Anthropic Claude API (tool use)
 ## Author
 
 **Megha Sharma**, MSc Management (Business Analytics), Swansea University
+- [Portfolio](https://megghasharma.github.io) · [LinkedIn](https://www.linkedin.com/in/megha-sharma-6a47861a9/)
 
 ## Licence
 
