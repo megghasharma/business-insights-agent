@@ -18,6 +18,13 @@
 
 A data analysis agent that answers plain-English business questions about a CSV file. Claude decides which analysis tools to call (inspect, query, metrics, anomaly detection), the tools run locally in pandas, and the results go back to Claude until it can answer.
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/cover-dark.svg">
+  <img src="docs/images/cover-light.svg" alt="Illustration: a friendly robot agent is asked which region has the highest profit margin, calls pandas tools on a sales table and answers with a bar chart of margin by region." width="760">
+</picture>
+</p>
+
 ## <img src="docs/images/icons/play.svg" width="26" height="26" align="absmiddle" alt=""> Demo
 
 <p align="center">
